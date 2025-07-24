@@ -284,8 +284,11 @@ export async function registerRoutes(app: Express): Promise<Server> {
       const { message, model } = chatRequestSchema.parse(req.body);
       const user = await getCurrentUser(req);
       
-      // Get conversation history for context
-      const chatHistory = await storage.getChatMessages();
+      // Create book-specific session key for causation document
+      const sessionKey = `causation_chat_${req.session.id}`;
+      
+      // Get conversation history for context with book-specific session
+      const chatHistory = await storage.getChatMessages(sessionKey);
       
       const fullResponse = await generateAIResponse(model, message, false, chatHistory);
       
@@ -303,7 +306,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         response: fullResponse,
         model,
         context: { documentContext: true }
-      });
+      }, sessionKey);
       
       res.json({ response, isPreview });
     } catch (error) {
@@ -348,7 +351,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Get chat history
   app.get("/api/chat/history", async (req, res) => {
     try {
-      const messages = await storage.getChatMessages();
+      // Create book-specific session key for causation document
+      const sessionKey = `causation_chat_${req.session.id}`;
+      const messages = await storage.getChatMessages(sessionKey);
       res.json(messages);
     } catch (error) {
       console.error("Chat history error:", error);
@@ -359,7 +364,9 @@ export async function registerRoutes(app: Express): Promise<Server> {
   // Clear chat history
   app.delete("/api/chat/clear", async (req, res) => {
     try {
-      await storage.clearChatMessages();
+      // Create book-specific session key for causation document
+      const sessionKey = `causation_chat_${req.session.id}`;
+      await storage.clearChatMessages(sessionKey);
       res.json({ success: true });
     } catch (error) {
       console.error("Clear chat error:", error);
