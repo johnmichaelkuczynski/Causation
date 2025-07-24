@@ -1,3903 +1,1166 @@
-export interface BookContent {
-  title: string;
-  author: string;
-  sections: Array<{
-    id: string;
-    title: string;
-    content: string;
-  }>;
-}
-
 export const bookContent: BookContent = {
-  title: "AI and Philosophy",
+  title: "Causality",
   author: "J.-M. Kuczynski",
   sections: [
     {
-      id: "chapter-1",
-      title: "AI Logic vs. Classical Logic: Discovery vs. Formalization",
-      content: `AI Logic vs. Classical Logic: Discovery vs. Formalization
+      id: "section-1",
+      title: "Section 1",
+      content: `1.0 The basics
 
-Abstract: This paper argues that classical logic fundamentally fails as a tool for reasoning because it requires more intelligence to recognize that an inference instantiates a logical law than to recognize the validity of the inference directly. Drawing on evidence from artiﬁcial intelligence systems, particularly large language models, we propose an alternative "System L" that better captures how both human and artiﬁcial minds actually reason. This system emphasizes pattern recognition, meta-reasoning templates, and defeasible inference rather than explicit rule application, suggesting a fundamental reconceptualization of logic's nature and purpose.
+Events cause other events to occur. Smith pulls the trigger, causing the gun to fire. Jones throws the vase against the wall, causing the vase to break. There are causes and there are effects.
 
-Part 1. The Fundamental Inadequacy of Classical Logical Systems
+Astonishingly, some philosophers have denied the existence of causation. Why? Because many philosophers are empiricists, and given an empiricist outlook, it is hard to accommodate the presumption that events make events happen. According to empiricism, all knowledge is strictly observation based. Thus, if you know it, one of two conditions is met: (a) you observed it (in other words, you saw it, heard it, felt it, etc.); or (b) you inferred it from what you observed, provided that you used no inference rules other than those of whose legitimacy direct observation apprised you. (See Chapter 13.) According to many empiricists, we cannot see or otherwise observe causal ties. We see events, but not forces. We see rocks strike windows, and we see windows shatter upon being thus struck. But we don’t see anything that, given such a collision, compels the window in question to shatter. Since we don’t observe causal connections, we don’t have good reason to believe them to exist.
 
-Logic, in its traditional conception, is supposed to tell us how to reason. Yet a careful examination reveals that it fails to fulﬁll this fundamental aim (Stenning & Van Lambalgen, 2008). This failure isn't merely a matter of technical limitations that could be overcome through reﬁnement or extension of classical methods. Rather, it reﬂects fundamental inadequacies in how classical logic conceives of reasoning itself.
+But this argument involves a major non-sequitur. We don’t observe electrons or quarks, but we have good reason to believe them to exist. How are causal ties different? Given that it’s methodologically permissible to posit unobservable viruses and particles, why isn’t it equally permissible to posit unobservable causal ties?
 
-Classical logic operates by explicitly stating laws that validate inferences we already know to be valid. In doing so, it creates a purely formal system that, paradoxically, cannot help us reason. The fundamental problem is this: More intelligence is required to recognize that a given inference is an instance of some law of logic than is needed to recognize the validity of that inference directly. In fact, recognizing an inference's validity is a precondition for knowing that there exists some law of logic that validates it.
+“Because,” we are told, “the concept of a causal tie, unlike that of a proton or a virus, is an incoherent one. For that reason, it wouldn’t do any good to posit causal ties. Causal ties, if they exist, are occupants of space-time, like rocks and vases and chairs; and they are therefore just as incapable as chairs and rocks of being the “glue” that, supposedly, keeps the universe from powdering into so many renegade events.” But notice that the second argument, unlike the first, isn’t an empirical argument at all. It’s a strictly logical one. It is to the effect that forces are in the same category as square circles and therefore couldn’t possibly exist and, therefore, couldn’t possibly be observed. Thus, the first empirical argument against the existence of causal ties is parasitic on a non-empirical, purely a priori argument, and is therefore only as good as the latter. (An a priori argument is one that has its basis, not in observational data, but entirely in considerations of coherence and logic.) And the latter argument isn’t a good one. The concept of persistence is itself a causal notion, and anything that persists is, for that very reason, a causal sequence. Thus, we observe causal sequences whenever we observe anything. And we knowingly observe them. That is, we don’t observe them only in the
 
-Consider the classic syllogism: "If all philosophers are mortal, and Socrates is a philosopher, then Socrates is mortal." To formalize this in classical logic, we must ﬁrst recognize that it instantiates a valid pattern of syllogistic reasoning. But this recognition requires more intelligence than simply grasping the validity of the inference directly. Someone who can't see that Socrates must be mortal given these premises cannot possibly beneﬁt from being told that this inference is validated by the law of syllogistic reasoning. Understanding that the law validates this inference requires both ﬁrst-order knowledge (recognizing the inference's validity) and second-order knowledge (understanding why it's valid). The formal system thus demands more intellectual work than direct reasoning, not less.
+attenuated sense in which we are observing H2O molecules when we look with the naked eye at bodies of water. This line of thought will be developed in Section 5.3.
 
-When this fundamental inadequacy became apparent, logicians attempted to redeﬁne their project. Logic, they argued, wasn't meant to help us reason but rather to reveal the foundations of mathematics (Russell & Whitehead, 1910/1962). Mathematical truths were reconceived as condensed logical truths, with logic purportedly both justifying and generating mathematical knowledge.
+Much of this chapter will be spent evaluating the contention that we don’t see or otherwise observe causal ties. Although it has been enormously influential, it’s of doubtful accuracy, it’s of questionable coherence, as we’ve just seen. And the more it’s scrutinized, the more incoherent it proves to be. For example, the very notion of spatial occupancy is a causal notion, since a given thing’s occupying a given region R ipso facto alters the trajectories and velocities of other would-be and soon-to-be occupants of that region.
 
-This pivot failed on multiple levels. First, Gödel (1931) demonstrated that not even arithmetic is recursively deﬁnable, making the reduction of mathematics to logic impossible in principle. More fundamentally, the pivot rested on a misunderstanding of logic's relationship to knowledge. If we already know that x follows from y, we can construct a logic that validates this inference. But if we don't already know it, we won't know to look for such a validation. Logic organizes existing knowledge about what entails what; it cannot generate new knowledge about entailment relationships.
+These points generalize. A “steel” object that lacked the requisite degree of malleability or thermal conductivity would ipso facto not be steel. Malleability and conductivity are causal properties. x is more malleable than y if, other things being equal, less force is needed to cause x’s shape to change than is needed to cause y’s shape to change. x has a higher degree of thermal conductivity than y if, other things being equal, less energy is needed to raise x’s temperature by a given amount than is needed to raise y’s temperature by that
 
-To understand why classical logic fails as a reasoning tool, we must distinguish between two types of inferential challenges:
+same amount. Thus, to describe a given object as being of made of steel is to say that, other things being equal, it will react to situations in ways in which it wouldn’t otherwise react.
 
-Performance-Demanding Inferences: These are difficult because they strain our computational or memory resources. For instance, checking whether a speciﬁc proposition is consistent with a million other propositions is hard not because it requires insight, but because it requires processing a vast amount of information.
+In describing something as “self-identical” or as “being such that 1 + 1 = 2,” one is not making a causally loaded claim. But those characterizations say nothing about anything. In being told that x is “self-identical,” one isn’t being told how x is different from, or similar to, water or steel or the planet Neptune or anything else. The same is true of all causally sterile characterizations. For that reason, anything that says anything about anything in the spatiotemporal world has causal content.
 
-Competence-Demanding Inferences: These require genuine insight rather than mere computational power. Consider the question: "Does the capacity for abstract thought necessarily entail the capacity for self-deception?" The difficulty here lies not in processing volume but in understanding deep conceptual relationships.
+2.0 Causation a relation between events, not objects
 
-Classical logic can assist with performance-demanding inferences (though often inefficiently). But it offers no help with competence-demanding inferences - the very kind that most require logical assistance. This limitation isn't accidental; it's inherent in classical logic's fundamental nature as a system of formalization rather than discovery.
+But before we enter these stormy and controversial waters, let us make some non-controversial points about the logic of the concept of causality.
 
-Part 2. System L: A New Approach to Logic
+First of all, it is only events that can be causes. Objects are not causes. The rock is not a cause. The rock didn’t cause the window to break. What did so was some event involving the rock (e.g., the rock’s striking the window at a certain time).
 
-These considerations point to the need for a radically different kind of logical system - one that actually helps us reason rather than merely cataloging known- valid inferences (Turing, 1950). Such a system already exists, embodied in certain forms of artiﬁcial intelligence. This system, which we call System L, represents a decisive break from classical logical frameworks.
+Sometimes the way we speak suggests that, in our view, it is objects, not events, that are causes. For example, people say “Carter was the cause of the recession in the late ‘70s,” “Hitler was the cause of World War II.” But these statements are elliptical for “such and such events involving Carter (Hitler) were responsible for the recession in the late ‘70s (World War II).
 
-System L's key innovation lies in its approach to competence-demanding inferences - those requiring genuine insight rather than mere computational power. It achieves this through three core mechanisms:
+In connection with this, we must distinguish between something’s being a cause, on the one hand, and its having causal properties, on the other. Non-causes may have causal properties. The rock isn’t a cause, as we discussed, but it has causal properties. The rock’s having a certain mass is among its causal properties, meaning that its having that mass is, or can be, a (partial) cause. (Not every property of the rock is a cause. The rock is such that it either is or is not identical with the number. But the rock’s having that property doesn’t cause anything to occur.)
 
-First, it employs a semantic network that represents concepts not as atomic symbols but as nodes in a vast web of relationships. These relationships capture not just formal logical connections but also probabilistic associations, causal links, and analogical mappings (Simon, 1996). For example, when considering whether "x is sapient" entails "x is at least sometimes conscious," System L doesn't just apply formal rules of inference. Instead, it traverses a network of related concepts: sapience implies information processing, information processing requires state changes, state changes in cognitive systems imply different levels of awareness, and consciousness is a form of awareness. This chain of associations, while not deductively certain, provides strong support for the entailment.
-
-Second, it utilizes "meta-reasoning patterns" - higher-order templates for generating new inferences that go beyond simple deductive rules. Consider the question: "Does the capacity for abstract thought imply the capacity for self-
-
-deception?" A human reasoner might struggle with this directly. System L, however, can apply the meta-pattern: "If capability X requires mechanism Y, and mechanism Y can malfunction in way Z, then X implies the potential for Z-type malfunctions." In this case: abstract thought requires self-modeling, self-modeling can be inaccurate, therefore abstract thought implies the potential for self-deception.
-
-Third, it incorporates defeasible reasoning, allowing it to make provisional inferences that can later be revised in light of new information. For instance, when evaluating "Does emotional intelligence require the capacity for empathy?", System L might initially infer yes based on typical cases, but then revise this upon considering edge cases like highly functioning individuals with autism who display emotional intelligence through learned rules rather than empathy. This better mirrors actual human reasoning while providing more practical utility than classical logic's requirement for absolute certainty.
-
-Part 3. System L in Practice: Three Key Examples
-
-To better understand how System L functions, let us examine three cases where it generates non-obvious inferences in different domains.
-
-Example 1: Mathematical Reasoning
-
-Consider the following question: Given that n is a positive integer, does the equation n² + n + 41 always yield a prime number? A human reasoner might test several cases and, ﬁnding that they all yield primes, be tempted to conclude the pattern holds.
-
-System L approaches this differently. Rather than testing individual cases, it:
-
-Recognizes that quadratic expressions grow faster than linear ones
-
-Observes that n² + n represents a factored form of n(n + 1)`
+We must also distinguish conditions from events. A condition is a relatively persistent state (e.g., the room’s having a certain temperature). An event is a change in conditions. But conditions themselves seem to be causes. For example, the water’s having a certain temperature is what caused the spaghetti in it to soften. At the same time, conditions appear not to be events. An event is, by definition, a change, whereas a condition is, it would seem, the absence of change. So if conditions are non-events and are also causes, then, contrary to what we earlier said, it isn’t events alone that are causes.`
     },
     {
-      id: "chapter-2", 
-      title: "How AI Falsifies the Enumerative Model of Induction",
-      content: `How AI Falsifies the Enumerative Model of Induction
+      id: "section-2",
+      title: "Section 2",
+      content: `This argument overlooks the fact that conditions consist of events. The water’s having a given temperature consists in its containing particles that have certain kinetic properties. There is no heat where there are no events. A person’s being healthy (i.e., being in a condition of health) consists in that person’s body doing what it should. There is no life, and therefore no health, where there are no metabolic events. And although events do necessarily constitute changes, those changes may be, and often are, internal to conditions of changelessness. For the water’s temperature to remain at 101° for 5 minutes is for the changes undergone by its constituent molecules to remain within certain limits; it is for their mean kinetic energy to stay within certain bounds. For the water’s temperature to change is for their behavior to exceed those limits. What we call “conditions” are patterns of constant change (i.e., of change that occurs in a uniform manner). What we call “events” are changes in the manner of change. When the water’s temperature increases, the way its constituent molecules move about changes. When the water’s temperature stays the same, they still move about—they still undergo change—but the way they do so doesn’t undergo change: those changes fall within certain limits. So conditions can be causes. But since conditions, far from being the absence of events, consist of them, this is in no way inconsistent with our contention that it is events, and events alone, that are causes.
 
-Notes that when n = 40, the equation becomes 40(41) + 41
+Nothing non-spatiotemporal can be a cause. There are causes only where there are changes, and changes happen in time. So universals, if they exist, are causally impotent. Many have concluded that, for this reason, they cannot be known and, therefore, that there is no legitimate reason to grant their existence. The idea is that there must be some kind of a causal connection between two things if one of them is to know of the
 
-Derives that this equals 41(40 + 1) = 41 × 41
+other. For me to see the rock, it is necessary that light rays bouncing off it affecting certain sensory surfaces of mine. For me to know of Socrates’ existence, I must be on the receiving end of testimony, the vehicle for which is always some causal process (noises, light rays bouncing off of ink marks), that can be traced back to some state of affairs involving Socrates. One obvious way to generalize this line of reasoning is to say that there is never awareness where there isn’t a causal nexus.
 
-Concludes that the 41st term is composite, providing a counterexample
+For reasons given in Chapters 8 and 9, this conception of conception is erroneous; under no circumstances does a causal connection between two things by itself mediate the one’s having an awareness of the other. There is always a non-causal component to awareness, even to sense-perception, which, of all the many forms of awareness, is the one in which a causal connection between subject and object is most obvious. Further, for reasons given in Chapter 2, we do have good reasons to countenance the existence of universals, and no good reasons not to.
 
-What's notable here is that System L doesn't arrive at this through brute-force calculation or pattern matching, but through a form of guided insight about the structure of the expression itself.
+3.0 Causes as INUS-conditions
 
-Example 2: Conceptual Analysis
+The things we describe as “causes” are really partial causes. Supposing it correct, the sentence “Smith’s drunkenness is what caused the accident” must really be elliptical for “Smith’s drunkenness is a part of what caused the accident.” Had he been driving a car with new tires on an open country road, instead of a car with bald tires on a busy city street, Smith might not have crashed even if he’d been drunker than he actually was. So it wasn’t Smith’s drunkenness or any other one thing that caused the crash, and was instead a confluence of circumstances. In some contexts—for example, those of a legal or ethical or psychological nature—the relevant partial cause might well be Smith’s drunkenness; and that seems to be what we mean when we say that it was the cause.
 
-Consider the question: "Is it possible for a being to be rational without being capable of error?" Traditional logic might struggle to establish the modal status of this statement deﬁnitively.
+The complete cause of anything is very hard to identify. It is a matter of philosophical and scientific debate whether, given an event E happening at t, anything other than the entire state of the universe just prior to t can be the complete cause of E. So for all intents and purposes, the expression “the cause of occurrence E” never refers to a sufficient condition for E.
 
-System L approaches it through the following steps:
+“Even though Smith’s being drunk wasn’t sufficient for his crashing the car,” it will be thought, “it was necessary for it. Had he not been drunk, he wouldn’t have crashed.” This is false. Smith’s being drunk wasn’t necessary for his crashing. If he had been sober, but had been driving too fast on an icy road, he might well have crashed.
 
-Analyzes the concept of rationality as involving the evaluation of beliefs and arguments
+J.L. Mackie (1917–1981) made it clear what is meant by “the cause of E,” as this expression is typically used. Smith’s being drunk wasn’t a necessary condition for his crashing. He could have crashed if sober. But his being drunk was a necessary condition for his crashing under the circumstances. Given that he wasn’t driving a high-performance car on a country road during a clear day, and given that he was driving a low-performance car on a rainy night on a busy street, Smith’s being drunk was, we may suppose, a necessary condition for his crashing. For it could be that, had he been sober, Smith would have narrowly avoided crashing, despite the rain, darkness, and faulty steering mechanism, and that it was only these things plus Smith’s drunkenness that led to the crash. So, if it is to be correct, the statement “Smith’s drunkenness was the cause of the crash” must be taken to mean Smith’s being drunk was under the operative circumstances necessary for his crashing.
 
-Notes that evaluation requires discrimination between valid and invalid reasoning
+There are just a few more points to make. First, given that Smith did crash the car, it follows trivially that a sufficient condition for his doing so was fulfilled. Second, whatever that sufficient condition was, it wasn’t necessary. Suppose that what led to the crash was Smith’s driving a low-performance vehicle on a dark, rainy night, while drunk. Even though, by hypothesis, that confluence of circumstance was sufficient for his crashing, it wasn’t necessary. Smith might have crashed even while, stone cold sober, he’d been driving a high-performance vehicle in broad daylight.
 
-Recognizes that the ability to discriminate between A and B requires the ability to recognize both A and B
+Thus, Smith’s being drunk was an insufficient but non-redundant part of an unnecessary but sufficient condition for his crashing. Smith’s being drunk was thus an “INUS-condition” for his crashing. For this reason, Mackie says that, if it is to express a true statement, “E was the cause of event E*” must be taken to mean that E is an INUS-condition for E*. In a word, “the cause” of an event is an INUS-condition for that event.
 
-Concludes that the capacity for error is not just contingently but necessarily connected to rationality
+4.0 Aristotle on causality
 
-This establishes not just that rational beings can make errors, but that the very possibility of rationality requires the possibility of error - a necessary truth discovered through conceptual analysis.
+Aristotle (384–322 B.C.) distinguished between four different kinds of causality: efficient, final, material, and formal.
 
-Example 3: Empirical Reasoning
+x is the efficient cause of y if x makes y happen.
 
-Consider a dataset showing respiratory illness rates spiking every winter, with spike magnitudes varying dramatically year to year (20% to 200%). Traditional statistical approaches might simply describe this variation without explaining it.
+x is the final cause of y if y is an action on the part of some creature and x is that creature’s objective in performing y. Final causes are goals or objectives.
 
-System L, however:
+x is the material cause of y if x is the material that y is made of.
 
-Notes that winter respiratory illnesses are typically viral
-
-Recognizes that viral spread follows exponential patterns
-
-Considers that small variations in initial conditions lead to large variations in exponential growth
-
-Hypothesizes that varying magnitudes might be explained by differences in early-season transmission rates
-
-Suggests that tracking early-season transmission rates could predict spike magnitudes
-
-The key insight here is that System L doesn't just ﬁnd correlations - it constructs causal hypotheses that explain both the regular pattern and its variations.
-
-Part 4. Discovery and Justiﬁcation in System L
-
-A potential objection immediately presents itself: System L frequently employs inductive and analogical reasoning to solve problems traditionally viewed as purely deductive. Isn't it fallacious to use inherently uncertain methods to establish conclusions that require certainty?
-
-This objection misunderstands L's operational structure. L maintains a crucial distinction between discovery procedures and veriﬁcation procedures. While it uses inductive methods to discover solutions, it employs deductive methods to verify them when working in deductive domains (Reichenbach, 1938).
-
-Consider how mathematicians actually work. They rarely proceed by pure deduction, instead:
-
-Noticing patterns in speciﬁc cases
-
-Drawing analogies to similar problems
-
-Following intuitions about promising paths
-
-Making educated guesses about what might work
-
-None of these are deductive processes, yet they're essential to mathematical discovery. The mathematician's insight about how to prove a theorem often comes through pattern recognition or analogy. But crucially, this insight isn't itself the proof
-
-- it's a guide to where the proof might be found.
-
-This methodology aligns with Reichenbach's distinction between the "context of discovery" and the "context of justiﬁcation." The context of discovery encompasses the processes by which we generate hypotheses and ﬁnd potential solutions, involving intuition, analogy, and pattern recognition. The context of justiﬁcation concerns how we verify these discoveries, requiring deductive rigor in deductive domains.
-
-Consider again L's treatment of n² + n + 41. L uses pattern recognition to identify n = 40 as a promising case to examine. But L's conclusion that this expression is not always prime doesn't rest on how it found this case. The conclusion rests entirely on the deductive proof that when n = 40, the expression equals 41 × 41. The pattern recognition served only to direct L's attention to a relevant case.
-
-Part 5. System L and the Challenge of Psychologism
-
-Another serious objection must be addressed: doesn't our description of System L commit the fallacy of psychologism - deriving normative principles of reasoning from descriptive facts about how humans actually reason?
-
-This objection fundamentally misunderstands our argument. We are not
-
-claiming that L's methods are valid because they resemble human reasoning. Rather, our reference to human mathematical practice serves to demonstrate the coherence and possibility of maintaining a strict separation between methods of discovery and methods of justiﬁcation.
-
-The mathematician's practice doesn't justify this separation - it merely illustrates it. The justiﬁcation comes from the fact that the methods of discovery (whether human or mechanical) never themselves establish the truth of conclusions in deductive domains. They only suggest hypotheses that must then be veriﬁed through independent deductive procedures.
-
-To make this distinction clearer, consider the difference between:
-
-"Mathematicians use intuition to ﬁnd proofs, therefore intuition is a valid way to prove things."
-
-"A system can use any search method it likes to ﬁnd potential proofs, as
-
-long as it independently veriﬁes them through deductive procedures."
-
-The ﬁrst statement commits the fallacy of psychologism. The second - which describes L's approach - does not.
-
-This points to a deeper insight: the real error of psychologism isn't the use of psychological or empirical insights in reasoning. The error is treating such insights as justiﬁcations rather than as tools of discovery. L never makes this error. It maintains a strict distinction between its search procedures (which can use any methods that prove helpful) and its veriﬁcation procedures (which must meet the standards of deductive rigor when working in deductive domains).
-
-Part 6. Formal Implementation Structures
-
-The principles of System L can be given precise mathematical deﬁnition. Let
-
-us formalize the key concepts:
-
-Deﬁnition 1: Search Space
-
-Let Ω be the space of all possible solutions to a given problem P. Deﬁne a metric d on Ω measuring the "distance" between potential solutions. For mathematical problems, this could be based on structural similarity of proofs. For empirical problems, it could measure similarity of explanatory mechanisms.
-
-Deﬁnition 2: Protocol
-
-A protocol is a tuple (S, R, T) where:
-
-S is a sequence of functions s₁, s₂, ..., sₙ where each sᵢ: Ω → 2^Ω
-
-R is a relation R ⊆ Ω × Ω deﬁning reachability between solutions
-
-T is a termination condition T: Ω → {0,1} Deﬁnition 3: Valid Protocol
-
-A protocol (S, R, T) is valid for problem P if:
-
-∀x,y ∈ Ω: if y ∈ sᵢ(x) for any sᵢ, then (x,y) ∈ R
-
-If x* is the true solution to P, then ∃ sequence x₁,...,xₙ where:
-
-x₁ is reachable from any starting point
-
-(xᵢ,xᵢ₊₁) ∈ R for all i
-
-- xₙ = x*
-
-T(x) = 1 if and only if x is a valid solution to P
-
-Deﬁnition 4: Human-Implementable Protocol
-
-A protocol π is human-implementable if there exists a valid implementation I
-
-= (M, F) where:
-
-|M| ≤ k (where k is human working memory capacity)
-
-F can be computed using only basic operations
-
-The implementation mapping can be computed mentally
-
-These formal deﬁnitions allow us to prove theorems about protocols and analyze their efficiency and correctness. Most importantly, they show that "human implementation" of L has a rigorous mathematical meaning: it refers to protocols that satisfy speciﬁc formal constraints while maintaining provable validity properties.
-
-Part 7. The Historical Evolution of Logical Systems
-
-A fundamental insight emerges when we examine the relationship between different types of logic and different types of information processing systems:
-
-Classical Logic and Classical Computing:
-
-Classical logic is characterized by:
-
-Explicit rules of inference
-
-Step-by-step deduction`
+x is the formal cause of y if x is y’s form. (To expedite discussion, we’ll henceforth omit the obvious qualifications relating to the fact that Aristotle didn’t use English words.) Sometimes Aristotle uses the word “form” to refer to shape. But sometimes he uses it to refer to what he elsewhere refers to as “essences.” Those properties that are essential to a given thing jointly constitute its essence; and a property is essential to a given thing if that thing could not lose that property without for that very reason ceasing to exist. The italicized phrase is intended to indicate that the dependence-relation in question is not of a causal nature, and is instead of a logical or constitutive nature. In other words, that relation is comparable to the dependence that triangles have on being three sided, not to the dependence that mammals have on air.`
     },
     {
-      id: "chapter-3",
-      title: "How AI Falsifies Popper's Theory of Scientific Discovery",
-      content: `How AI Falsifies Popper's Theory of Scientific Discovery
+      id: "section-3",
+      title: "Section 3",
+      content: `Aristotle’s belief that things have essences is an incoherent one, and it’s a special case of an incoherence that pervades Aristotle’s conception of causality. It is essential to a thing’s being triangle-shaped that it have three sides. But a given triangle-shaped object’s continued existence needn’t depend on its continuing to have three sides. Things change shape. It is essential to a thing’s being water that it consist of H2O molecules. But a given puddle’s continuing to exist needn’t depend on its consisting of such molecules. Things undergo chemical changes without ceasing to exist.
 
-Binary truth values
+Contrary to what Aristotle thought, dependence-relations don’t hold between objects. They hold between events or between statements, depending on whether they’re of a causal or a logical nature. To say that x’s having three sides is essential to x’s being a triangle is to say that “x is a triangle” entails that “x has three sides.” To say that x’s consisting of H2O molecules is essential to its being water is to say that “x consists of water” and “x doesn’t consist of H2O molecules” are incompatible statements. To say that treating children with kindness is essential to their becoming sane adults is to say that treating a child unkindly prevents them from becoming sane adults.
 
-Context-independence
+So-called formal causes don’t hold between events (or states of affairs) or statements; they hold between things. Thus, the concept of a formal cause is an incoherent one. So, for the same reason, is the concept of a material cause.
 
-Compositional semantics
+The concept of efficient causality clearly is a coherent one. There is such a thing as efficient causality. We’ll see in the next section that it isn’t the only bona fide form of causality. But it’s the most fundamental one.
 
-These properties match classical computing because:
+What about (so-called) final causes? If, as Aristotle seems to think, final causes are goals per se, he’s wrong to describe them as causes. Goals per se do nothing. Goals are abstract objects and therefore do no causal work. What does do causal work is a given person’s having a given goal. My having the goal that
 
-Programs need explicit instructions
+(*) I, JMK, get in shape
 
-Computation proceeds step-by-step
+obviously does causal work; it causes me to jog around the block for hours on end. But (*) per se does nothing. Like all other goals, (*) is a proposition. My having that goal is my intending to make that proposition come true. But my having a goal is a garden-variety efficient cause. In general, goals per se, being propositions, aren’t causes at all. A given person’s (or creature’s) having a given goal is a cause. But it’s a garden-variety efficient cause. So in saying there are such things as “final” causes, Aristotle is either making the trivial point that a person’s having a goal can have effects or he is making the deeply confused point that goals per se can have effects.
 
-Binary operations are fundamental
+4.1 The importance of the expression “in virtue of” in causal discourse
 
-Programs should work independently of context
+The expression “in virtue of” has an important place in philosophical discourse. (I will use “in virtue of” and “by virtue of” interchangeably.) Without this expression, or some equivalent, it would be very hard to say anything meaningful about causal explanation—or about non-causal explanation, for that matter. The meaning of this term is to be understood in terms of two parallel points, namely:
 
-Complex operations are built from simple ones System L and AI:
+(i) it is states of affairs (or events), not objects, that have effects;
 
-System L is characterized by:
+and
 
-Flexible search strategies
+(ii) it is propositions, not objects, that stand in dependence-relations.
 
-Pattern-based reasoning
+For reasons that will become apparent, (i) and (ii) can be condensed into:
 
-Degrees of plausibility
+(iii) dependence-relations hold between propositions, as opposed to objects.
 
-Context-sensitivity
+A story will help us explain what (i)–(iii) mean. Despite being intellectually mediocre, Smith never loses an argument. He wins arguments, not by addressing points with counterpoints, but by bullying his opponent into submission. In this way, Smith recently won an argument with Jones, who is Smith’s superior intellectually. Thus:
 
-Holistic processing
+(A) even though Smith won his argument with Jones, he did so not by virtue of making good points, but by virtue of bullying Jones.
 
-These properties align with AI systems because:
+What (A) means is that the cause of Smith’s winning was his being a bully, and not his being smart. (Cause: Smith’s being a bully. Effect: Smith’s winning. Smith wasn’t the cause of anything.) Thus, the occurrence of “by virtue of” in (A) is a way of encrypting a statement about states of affairs—of making them seem about objects, when in fact they are about states of affairs.
 
-AI requires efficient search through vast spaces
+Even if Smith did make good points in the course of the argument, it doesn’t follow that he won by virtue of making good points. It could be that his making good points had nothing to do with his winning and that it was his bullyism that was responsible for it. In that case,
 
-Pattern recognition is fundamental to AI
+(A*) even though Smith won his argument with Jones, and even though he made good points in the course of that argument, Smith won by virtue of his being a bully, and not by virtue of his making good points.
 
-AI deals with uncertainty and probability
+Importantly, Smith could have won both by virtue of being a bully and by virtue of winning good points. In other words, his bullyism and his making good points could have been co-factors.
 
-Context is crucial for AI understanding
+Let us now discuss (ii). Suppose that there are only three triangular objects in the world, x being one of them, and also that these three objects are the only green objects in existence. In that case, although “every triangle is green” is true, “x is green by virtue of its being triangle” is false. The right statement is:
 
-AI processes information holistically This reveals a historical progression:
+(B) “x is a triangle by virtue of its having three co-planar sides, each of them straight, such that any two of them intersect and such that not all of three of them intersect.”
 
-Ancient Logic (Aristotle):
+What (B) means is:
 
-Suited to systematic human reasoning
+(C) The proposition that x is a triangle entails, and is entailed by, the proposition that x has three co-planar sides, each of them straight, such that any two of them intersect and such that not all of three of them intersect.
 
-Based on categorical relationships
+In what follows, I will use the term “fact” to mean “spatiotemporal state of affairs.” So a “fact,” as I’ll be using this word, is a distribution of mass-energy.
 
-Focused on natural language arguments
+Suppose that, for reasons of physical law, nothing could be triangular without being green, and nothing could be green without being triangular. In that case, given some green/triangular object x, the fact in virtue of which x is green—in other words, the distribution of mass-energy in virtue of which x was green—would be spatially and causally indistinguishable from the fact in virtue of which x was triangular. Nonetheless, it wouldn’t be in virtue of its being a closed three-sided (etc.) figure that x was green—it would be in virtue of its having certain reflective properties. And it wouldn’t be in virtue of its having those reflective properties that x was triangular—it would be in virtue of its being a three-sided, straight-edged (etc.) figure. This shows that the meaning of (B) is (C). When occurring in statements affirming logical (as opposed to causal) dependencies, “in virtue of” denotes a relationship holding, not between things or even facts, but between propositions.
 
-Modern Mathematical Logic:
+Given that the occurrence in (A) of “by virtue of” does denote a relationship holding between states of affairs, what are we to say? One response, of course, is to say that it’s ambiguous. But, in addition to appearing very wrong, this response is unnecessary. (A) doesn’t express an entailment. But it does express a dependence-relation holding between statements. The truth of Smith won the argument is, in this context, dependent on the truth of Smith bullied his opponent. In general, “in virtue of,” when occurring in causal contexts, can be interpreted as denoting a form of interpropositional dependence; and we may therefore condense (i) and (ii) into
 
-Suited to mechanical computation
+(iii) Dependence-relations hold between propositions, as opposed to things.
 
-Based on mathematical functions
-
-Focused on formal languages
-
-L-type Systems:
-
-Suited to artiﬁcial intelligence
-
-Based on pattern recognition and search
-
-Focused on discovery and learning
-
-Each stage represents an adaptation to a different type of information processing:
-
-Stage 1: Human minds (limited working memory, good at categories)
-
-Stage 2: Classical computers (unlimited memory, good at step-by-step operations)
-
-Stage 3: AI systems (massive parallel processing, good at pattern
-
-recognition)
-
-Part 8. The Relationship Between Classical and AI-Based Logic
-
-A potential misconception must be addressed. It might be tempting to view the relationship between classical logic and System L as analogous to that between Newtonian and relativistic physics, where the former represents a limiting case of
-
-the latter. This analogy fails because it obscures a more basic distinction: classical logic and System L serve fundamentally different functions.
-
-Classical logic is essentially a formalization system. Its primary functions are:
-
-Explicitly representing known valid inference patterns
-
-Generating these patterns from minimal rules
-
-Providing formal foundations for mathematics
-
-Creating precise metalanguages for validity
-
-Supporting program veriﬁcation
-
-System L, by contrast, is genuinely an inference engine. Its functions are:
-
-Discovering what follows from what
-
-Generating new insights about relationships
-
-Guiding practical reasoning processes
-
-Finding non-obvious connections
-
-Consider how each approaches the question "Does being a living organism entail having a nervous system?"
-
-Classical Logic's Approach:
-
-Requires prior formalization of concepts
-
-Demands explicit axioms about biology
-
-Could verify a proof if given one
-
-Provides no guidance in ﬁnding the answer System L's Approach:
-
-Directly analyzes conceptual relationships
-
-Generates relevant considerations
-
-Identiﬁes critical cases and counterexamples
-
-Actually helps determine the answer
-
-The distinction between these approaches reveals two important principles for evaluating logical systems:
-
-The Prior Knowledge Principle:
-
-"If using a formal system requires us to already know what we're trying to ﬁnd out, that system fails as a tool of discovery."
-
-The Efficiency Principle:
-
-"If using a formal system to solve a problem is more difficult than solving that problem directly, that system fails as a tool of reasoning."
-
-Classical logic violates both principles because:
-
-Formalization requires understanding implications in advance
-
-Using formal rules is harder than direct reasoning
-
-System L satisﬁes both principles because:
-
-It works with natural concepts and discovers implications
-
-It makes reasoning easier rather than harder Conclusion: The Fundamental Distinctions
-
-Our analysis has revealed several essential differences between classical logic and AI-based logical systems:
-
-Ampliative Power:
-
-AI-logic is inherently ampliative, generating new knowledge
-
-Classical logic is purely transformative, rearranging existing knowledge
-
-This explains why only AI-logic can serve as a genuine discovery tool
-
-Organic Process Modeling:
-
-AI-logic can model counter-entropic processes
-
-Classical logic is limited to entropic processes
-
-This enables AI-logic to handle biological and social complexity
-
-Implementation Structure:
-
-AI-logic uses ﬂexible, parallel processing
-
-Classical logic requires step-by-step manipulation
-
-This makes AI-logic better suited to actual reasoning tasks
-
-Reﬂexivity and Paradox:
-
-AI-logic handles self-reference through probabilistic reasoning
-
-Classical logic falls into paradox or requires type restrictions
-
-This shows AI-logic's greater power in dealing with complex relationships
-
-These distinctions reﬂect fundamentally different approaches to reasoning itself. Classical logic attempts to codify valid inference patterns, while AI-logic actively assists reasoning. This explains both classical logic's historical utility for certain formal purposes and its limitations as a general reasoning tool, while showing why AI-logic represents not just a technical advance but a fundamental reconceptualization of what logical systems can be.
-
-Most importantly, this analysis suggests that the future of logic lies not in more sophisticated rule systems but in systems that better align with and augment natural reasoning processes. The transition from classical to AI-based logic marks not just a technical advancement but a fundamental shift in how we understand the nature and purpose of logical systems.
-
-References
-
-Gödel, K. (1931). Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I. *Monatshefte für Mathematik und Physik*, 38(1), 173-198.
-
-Reichenbach, H. (1938). *Experience and prediction: An analysis of the
-
-foundations and the structure of knowledge*. University of Chicago Press.
-
-Russell, B., & Whitehead, A. N. (1962). *Principia mathematica to *56 (2nd ed.). Cambridge University Press. (Original work published 1910)
-
-Simon, H. A. (1996). *The sciences of the artiﬁcial* (3rd ed.). MIT Press.
-
-Stenning, K., & Van Lambalgen, M. (2008). *Human reasoning and cognitive science*. MIT Press.
-
-Turing, A. M. (1950). Computing machinery and intelligence. *Mind*, 59(236), 433- 460.
-
-How AI Falsiﬁes the Enumerative Model of Induction
-
-Abstract: The operation of modern artiﬁcial intelligence systems provides empirical evidence against the traditional philosophical model of induction as purely enumerative. Examination of how AI actually performs inductive reasoning reveals that successful inference requires integrating statistical data with implicit theoretical frameworks concerning causation, continuity, and natural kinds (Tenenbaum et al., 2011). This aligns with and provides support for an alternative view of induction as inherently explanatory rather than purely enumerative. This case study demonstrates how empirical investigation of AI systems can help arbitrate between competing philosophical theories.
-
-Introduction
-
-The traditional philosophical account of inductive reasoning presents it as fundamentally enumerative: we observe that many X's are Y's, note the absence of contrary cases, and thereby infer that all X's are Y's (Hume, 1748/2007). This model,
-
-despite its dominance in philosophical literature, makes testable predictions about how any system capable of successful inductive inference must operate. The actual architecture and operation of modern AI systems falsiﬁes these predictions while conﬁrming an alternative view of induction as inherently explanatory.
-
-How AI Actually Reasons
-
-Modern AI systems, particularly large language models and neural networks, do not operate through pure enumerative induction (Pearl & Mackenzie, 2018). While they certainly incorporate statistical patterns from training data, their successful inferential processes involve several essential non-statistical components:
-
-Feature Correlation and Causal Networks`
+4.2 Functionalism, content-externalism`
     },
     {
-      id: "chapter-4",
-      title: "Reverse Brain Engineering: A New Philosophy of Science",
-      content: `Reverse Brain Engineering: A New Philosophy of Science
+      id: "section-4",
+      title: "Section 4",
+      content: `According to a doctrine known as “functionalism,” it is wholly in virtue of what its causes and effects are that a given brain-state (or physical entity of any kind) falls into a given mental category. Anything that has certain causes and certain effects is ipso facto a belief that snow is white or a desire for a world peace or a vitriolic dislike of a certain piece of music.
 
-Rather than simply counting occurrences, AI systems develop rich representational networks where properties are understood as parts of interconnected causal systems. When an AI learns that emeralds are green, it simultaneously learns that this color correlates with other physical and chemical properties, creating an implicit causal/explanatory network that inﬂuences predictions.
+Functionalism has no plausibility when it comes to sensations or, more generally, anything that has phenomenal content. But it’s widely taken to be correct when it comes to so-called “dispositional” mental entities such as beliefs and objectives. (I put the word “dispositional” in quotes because, for reasons that I’ll now give, I reject this way of characterizing the mental entities in question.)
 
-Temporal and Contextual Stability
+Thus restricted, functionalism may initially sound plausible. But it has some grisly problems that a story will help to expose. While standing right in front of you, Jones, a demented acquaintance of yours, puts what is clearly arsenic in a glass of water. He then tries to make you drink the water. Jones is very strong and is also a trained martial artist; so while holding the glass in one hand, without spilling any of it, he puts in you a joint-lock and tries to pour the contents of said glass down your throat. You shut your mouth, and you twist and squirm. Miraculously, you break free and run out the door.
 
-These systems develop strong biases toward properties that maintain stability across time and context (Lake et al., 2017). They "learn" to be suspicious of properties that would involve discontinuous changes without causal explanation. This is not programmed explicitly but emerges as necessary for successful inference.
+What caused all of this behavior? A good part of it was your belief that Smith was trying to make you drink arsenic. Another part of it was your belief that, were Smith to succeed in making you drink arsenic, you’d suffer some adverse consequence. Yet another part was your wish to not die. And, of course, other propositional attitudes of yours were determinative of your behavior. Supposing that x is the part of your brain that comprises the various physical structures and events that mediate these different propositional attitudes, it isn’t just x that makes you squirm and fight, and so on. Rather, it’s x’s being a belief that Jones is about to make you drink arsenic.
 
-Natural Kind Recognition
+But functionalism cannot accommodate this obvious fact. According to functionalism, it is in virtue of what x causes and what causes it that x is a belief that Jones is about to do that. The causal relations fix the content, not the other way around. This means that, if functionalism is right, x’s being a belief that Jones is about to make you drink arsenic does nothing. In general, given any entity O that mediates mental state M,
 
-AI systems automatically develop representations that cluster properties into "natural kinds." Properties that violate natural kind boundaries end up having lower probability in the model's predictions, reﬂecting an implicit understanding of explanatory coherence that pure enumeration cannot provide.
+O’s being an instance of M without effects. But this means that, if functionalism is correct, then the mental does nothing; it has no causal powers at all. Of course, functionalism is consistent with, and in fact depends on, the presumption that the brain-states that mediate mental states have causal powers. But since functionalism is inconsistent with the fact that in virtue of being mental states, brain-states are powerless, functionalism amounts to the denial that the mental (qua mental) has any causal powers at all. Given the fact that anything spatiotemporal ipso facto has causal powers, the reason being that occupancy of a time or a place is a form of causality, it follows that functionalism denies the very existence of minds.
 
-Hierarchical Pattern Recognition
+According to a doctrine known as “content-externalism,” two people, Smith and Twin-Smith, who are exactly the same, leaving aside the remote causes of their current conditions, can have thoughts with different contents. So, because Smith’s current visual perception was caused by light that bounced of Mary, whereas Twin-Smith’s current visual perception was caused by light that bounced off of Twin-Mary, otherwise identical Smith and Twin-Smith are now having thoughts with different truth-conditions and, therefore, different contents. (Smith is thinking that person—viz. Sally—is tall. Twin-Smith is thinking that person—viz. Twin-Sally—is tall.)
 
-Beyond simple statistics, AI systems recognize patterns at multiple levels of abstraction, developing implicit understandings of which properties are more fundamental than others. This creates a bias toward properties that ﬁt into coherent explanatory frameworks.
+To appreciate just what the content-externalist says, we must distinguish causal from constitutive necessity. Obviously people have different thoughts. And obviously differences in people’s personal pasts create many of the cognitive divergences between them. But the content-externalist is saying that, given two people who, like Smith and Twin-Smith, are now atom-for-atom duplicates of each other, and whose respective pasts haven’t so much as made a dent in the one person that they haven’t made in the other, those two people will think different things. They’ll have thoughts with different contents. One of them will think about Sally (gold, water, etc.), while the other thinks about Twin-Sally (fool’s Gold, etc.)
 
-Why This Falsiﬁes Traditional Enumerative Models
+This view is incoherent. If Smith and Twin-Smith were to switch places, but everything else were held constant, neither would behave or think differently from how he would otherwise do so. Thus, to the extent that Smith’s mental content is fixed by factors that aren’t operative in Twin-Smith’s case, Smith’s thinking isn’t at all different from Twin-Smith’s. Any differences between Smith’s and Twin-Smith’s thoughts have some basis other than the differences in their distal causes. So to the extent that mental content is to be understood along content-externalist lines, it is without any causal powers at all, and therefore doesn’t exist.
 
-The necessity of these non-enumerative components in AI systems demonstrates the inadequacy of pure enumerative induction. If the traditional philosophical model were correct, an AI system could succeed at inductive inference through pure statistical generalization. However, attempts to build such systems have consistently failed. Successful AI requires incorporating theoretical frameworks about causation, continuity, and natural kinds.
+As for the content-externalist’s contention that Smith is thinking that Sally is tall, whereas Twin-Smith is thinking Twin-Sally is tall, that is a non-starter. What Smith’s eyes tell him isn’t that Sally is tall. They tell him that a person who has certain features is tall. Given only what his eyes are telling him, Smith doesn’t know whether he’s seeing Sally or some Sally look-alike. To be sure, he may well know that he’s looking at Sally. But that knowledge won’t be based strictly on the content of visual perception. It will be based also on background knowledge that he brings to the present context.
 
-Consider Nelson Goodman's (1955) famous "grue" paradox. Deﬁne "grue" as meaning "green if examined before time t and blue if examined after t." All emeralds examined before time t are green, and therefore grue. If induction were purely
+Content-externalism embodies a failure to appreciate the concept meant by the phrase “in virtue of.” True-Smith and Twin-Smith aren’t doing the same things. Smith is one place; Twin-Smith is in another. Smith is looking at one person; Twin-Smith is looking at anther. But it isn’t in virtue of any differences in their respective mental content that Smith and Twin-Smith diverge in these respects. Since, therefore, no differences between Smith and Twin-Smith, or by obvious extensions of this argument, between any two people, are to be understood along content-externalist lines, mental content is causally important, and therefore non-existent, to the extent content-externalism is the right theory about it.
 
-enumerative, an AI system should have equal justiﬁcation for predicting that emeralds will be green after t and that they will be blue after t.
+Tyler Burge (1946–), a leading exponent of content-externalism, deals with this by arguing that the notion of causality should be revised, so as to accommodate content-externalism. Were two qualitatively identical objects x and y to switch places but everything were held constant, this switch would be experimentally undetectable. But Burge says that x and y nonetheless have different causal properties. By thus reanalyzing the concept of causality, he safeguards content-externalism from the objection to it just considered.
 
-However, AI systems, like humans, strongly favor the "green" prediction. This bias cannot be explained by the purely enumerative model. Instead, it emerges from the system's implicit theoretical frameworks:
+This position borders on incoherence. It’s brazenly ad hoc. And it’s unnecessary, since the data is easily modeled without it. (See Chapters 6, 8, 9, and 18.) A thorough discussion of content-externalism is found on pages 207–507 of my book (2007) Conceptual Atomism and the Computational Theory of Mind.
 
-Recognition that color properties don't change discontinuously without cause
+4.3 Program-causality
 
-Understanding that color is mediated by stable physical structures
-
-Bias against simultaneous, uncaused changes across natural kinds
-
-Support for the Explanatory Model
-
-The operation of AI systems aligns remarkably well with an alternative view of induction as inherently explanatory (Lipton, 2004). On this view, even apparently simple statistical generalizations incorporate implicit theoretical components about causation, continuity, and explanation.
-
-Consider how an AI system evaluates medical evidence. Finding that a medication has been lethal in 100 cases is not processed as pure statistical data. The system automatically integrates this information with understanding about:
-
-Chemical properties and their stability
-
-Biological mechanisms and their continuity
-
-Causal relationships between molecular structure and effects
-
-The implausibility of discontinuous changes in these relationships
-
-This mirrors human expert reasoning. A physician concludes a medication is categorically lethal not merely from statistical evidence but from understanding its mechanism of action - for instance, that it operates by necessarily liquefying vital organs through its chemical properties.
-
-Broader Implications
-
-This analysis has several important implications:
-
-First, it demonstrates how empirical investigation of AI systems can help resolve philosophical debates (Mitchell, 2019). The traditional model of enumerative induction makes testable predictions about how successful inference systems must operate. These predictions fail.
-
-Second, it suggests that successful inductive reasoning, whether by humans or machines, requires integrating statistical evidence with theoretical understanding. Pure enumerative induction is not merely incomplete but fundamentally inadequate.
-
-Third, it indicates that artiﬁcial intelligence systems, rather than implementing a simpliﬁed version of human reasoning, actually reproduce the sophisticated integration of statistical and theoretical reasoning that characterizes human cognition (Lake et al., 2017).
-
-Conclusion
-
-The operation of modern AI systems provides strong empirical evidence against the traditional philosophical model of induction as purely enumerative. Successful inductive inference, whether by humans or machines, requires integrating statistical evidence with theoretical frameworks about causation, continuity, and natural kinds. This case study demonstrates how examination of AI systems can help arbitrate between competing philosophical theories, in this case supporting a view of induction as inherently explanatory rather than purely enumerative.
-
-This is part of a broader pattern where empirical investigation of AI systems helps resolve longstanding philosophical debates (Thagard, 2019). By providing concrete, examinable implementations of cognitive processes, AI allows us to test competing theories about the nature of reasoning, knowledge, and intelligence.
-
-References
-
-Goodman, N. (1955). *Fact, ﬁction, and forecast*. Harvard University Press.
-
-Hume, D. (2007). *An enquiry concerning human understanding*. Oxford University
-
-Press. (Original work published 1748)
-
-Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building machines that learn and think like people. *Behavioral and Brain Sciences*, 40, E253.
-
-Lipton, P. (2004). *Inference to the best explanation* (2nd ed.). Routledge.
-
-Mitchell, M. (2019). *Artiﬁcial intelligence: A guide for thinking humans*. Farrar, Straus and Giroux.
-
-Pearl, J., & Mackenzie, D. (2018). *The book of why: The new science of cause and effect*. Basic Books.
-
-Tenenbaum, J. B., Kemp, C., Griffiths, T. L., & Goodman, N. D. (2011). How to grow a
-
-mind: Statistics, structure, and abstraction. *Science*, 331(6022), 1279-1285.
-
-Thagard, P. (2019). *Mind-society: From brains to social sciences and professions*. Oxford University Press.
-
-How AI Falsiﬁes Popper's Theory of Scientiﬁc Discovery
-
-Abstract: Karl Popper's inﬂuential account of scientiﬁc discovery in "The Logic of Scientiﬁc Discovery" makes several testable claims about the nature of hypothesis generation and justiﬁcation. This paper argues that the actual operation of modern AI systems falsiﬁes key elements of Popper's theory (Popper, 1959/2002). By examining how AI systems generate and evaluate hypotheses, we can see that discovery follows identiﬁable logical principles, that these principles are truth- tracking rather than merely psychological, and that the discovery process itself contains justiﬁcatory elements (Thagard, 2012). This provides empirical evidence against Popper's sharp distinction between contexts of discovery and justiﬁcation.
-
-Introduction
-
-In "The Logic of Scientiﬁc Discovery," Popper argues that examining the discovery process can only yield psychological insights, not logical ones, and that discovery and justiﬁcation are categorically distinct processes (Popper, 1959/2002). He further maintains that after a hypothesis has been generated, we can only attempt to falsify it, never verify it, even approximately. These claims, while inﬂuential, make testable predictions about how any system capable of scientiﬁc discovery must operate. The architecture and operation of modern AI systems falsiﬁes these predictions.
-
-Popper's View and Its Testable Implications Popper's account implies that:
-
-The process of hypothesis generation cannot follow truth-tracking logical principles (Reichenbach, 1938)`
+We obviously know of many cases of one event’s causing another. We are inclined to think that, in each such case, the one event is the efficient cause of the other. Working jointly, Frank Jackson (1943–) and Philip Pettit (1945–) have shown this to be false. Given almost any known instance of one event’s causing another to occur, the one event is the program-cause, not the efficient cause, of the other.`
     },
     {
-      id: "chapter-5",
-      title: "How AI Resolves Traditional Epistemological Debates",
-      content: `How AI Resolves Traditional Epistemological Debates
+      id: "section-5",
+      title: "Section 5",
+      content: `What does the term “program cause” mean? Some scenarios will help us answer this question. There is a kettle on the stove. You turn on the gas. The resulting flame flames underneath the kettle to heat up and thus causes the water to boil. Let F be the flame. We’re inclined to think that F caused the kettle to heat up.
 
-We cannot learn about legitimate inference by studying discovery processes
+(i) F (or, in any case, F’s having a certain temperature) caused the kettle to heat up.
 
-Discovery and justiﬁcation are categorically distinct activities
+But only a tiny part of F’s surface was in contact with the underside of the kettle. Had the events at those contact points been present, the effect on the kettle would have been the same.
 
-Scientiﬁc hypotheses could, in principle, be generated by lucky guesses
+Another example: statements such as:
 
-If these claims were correct, we would expect successful AI systems to either:
+(ii) high-inflation led to crime, which, coupled with xenophobia on the part of the populace, gave the government a powerful incentive to scapegoat a foreign nation and go to war with them.
 
-Generate hypotheses randomly and then test them, or
+But causes are much more specific than (ii) suggests. Crime doesn’t do anything, and neither does xenophobia. Things are caused by specific people, performing specific criminal or xenophobic acts.
 
-Use processes that cannot be analyzed for logical content
+Last example:
 
-Neither prediction is borne out by actual AI systems (Langley et al., 1987).
+(iii) The impact of the rock on the window caused the window to shatter.
 
-How AI Actually Generates Hypotheses
+This case is similar to the first. Only a small part of the surface of the rock came into contact with the window—and, in fact, those parts of the rock’s surface came into contact with specific parts of one of the window’s two surfaces. Had the events at those contact points happened, the effect on the window would have been the same, even if no rock had struck the window.
 
-Modern AI systems generate hypotheses through structured processes that combine pattern recognition with theoretical constraints (Pearl & Mackenzie, 2018). These processes:
+But if we say that (i)–(iii) are just wrong, our grounds being that a “cause” of an event E can only be an event that is directly responsible for E’s occurrence, then just about every single causal statement anyone makes will be wrong. But statements like (i)–(iii) obviously convey valuable information. So rather than say that they’re all just wrong, we should look for an interpretation of the word “cause” that validates those statements.
 
-Follow identiﬁable logical principles
+Jackson and Petit have done just that. The form of causality mentioned in (i)–(iii) is program-causality. x is a program-cause of y if x consists of events that, in their turn, are directly responsible for y. A country’s being poor consists of various specific states of affairs—various specific people being without funds in various specific situations. The specific situations that constitute a condition of wide-spread poverty will directly cause crimes. And so on. F heats up the pan in the sense that among the events constitutive of F are those that heat up the pan; and it is in the same sense mutatis mutandis that the impact of the rock shattered the window. Thus, Jackson and Pettit have successfully validated ordinarily causal statements.
 
-Incorporate domain knowledge
+They make other important points. One would think that high-resolution causal information is better than low-resolution causal information. But this isn’t always so. What caused the house to burn down?
 
-Respect causal and explanatory constraints
+(SA) Arson on Smith’s part was the cause. He threw several Molotov cocktails at the house and up in flames it went.
 
-Maintain internal coherence
+SA obviously doesn’t give us the micro-story. For argument’s sake suppose that some long sentence MS does give us the micro-story. MS will be worthless in terms of giving us information about Smith’s character, and it will be equally worthless in other, comparables respects. There are many principled regularities of which this particular incident is an instance, and we blind ourselves to all but a few of them if we reject any story that
 
-Importantly, these processes are not black boxes - we can examine exactly how AI systems move from data to hypotheses. This examination reveals that hypothesis generation is guided by truth-tracking principles, not mere psychological associations.
+isn’t the micro-story. So the macro-story—or, rather, the various different macro-stories—aren’t inferior versions of the micro-story; they aren’t precursors to it that we’ll chuck when we have it. They expose regularities, structures, and counterfactual truths omitted by the micro-story. This shows that biology isn’t just bad physics, that psychology isn’t just bad physiology—it shows that different disciplines are dealing with different program-causes, and therefore distinct and very possibly sui generis nomic connections—that happen at least sometimes to be instantiated by the same efficient (micro) causes.
 
-The Inseparability of Discovery and Justiﬁcation
+Predictions are almost always made on the basis of a knowledge of program-causes. To predict what’s going to happen, one must know of structures that can be depended on to yield certain outputs, given certain inputs. So far as one lacks such knowledge, one must make predictions on an ad hoc basis, and there are two reasons why this is a problem. First, sub-structural facts tend to be small—literally small. (Something is a structure only to the extent that it’s a cohesive aggregate of events. Something fails to be a structure only to the extent that it’s an isolated event. Thus, lone events tend to be smaller than structures by orders of magnitude.) And when they can be known, the process of learning about them tends to disrupt them in prediction-foiling ways. (See Chapter 14.) Also, structures comprise back-up mechanisms that ensure a certain outcome even if, because of some hidden variable, some rogue, structure-unfriendly event makes it through the gauntlet. If a salesperson working for megacorporation X unexpectedly quits, another takes his place. If one police officer doesn’t report for duty, another steps into the breach. It’s of the essence of structures that a certan amount of causal redundancy be incorporated into them. Where there isn’t such redundancy, predictions are easily foiled, since there is nothing to absorb the ripple-effects created by some rogue occurrence.
 
-In AI systems, the features that make a hypothesis worth considering are inherently connected to what justiﬁes it (Simon, 1973). When an AI generates a hypothesis, it does so because that hypothesis:
+Given the dependence of predictive knowledge on structures and, therefore, on program-causes, it follows that knowledge of explanations is comparably dependent. The reason is that explanation is reverse-prediction. One predicts X when one identifies current conditions that, given known mechanisms, make X’s occurrence likely. One explains X when one identifies past conditions that, given known mechanisms, resulted in X’s occurrence. The concept of a program-cause, which was, so far as I know, first clearly analyzed by Pettit and Jackson, is therefore central to the concepts of prediction and explanation and, thus, to the theory of knowledge.
 
-Fits existing patterns in meaningful ways
+5.0 Hume’s first analysis of causality: causality = regularity
 
-Respects established causal relationships
+According to David Hume, nothing makes anything happen. There are no forces or structures underlying the various events that occur. There are just the events.
 
-Shows explanatory coherence
+Why does Hume think this? Because he accepts a very strict form of empiricism, this being the doctrine that what is known is either (i) directly observed to be the case or (ii) is inferred from what is directly observed in accordance with inference-rules of whose legitimacy direct observation has apprised one.
 
-Maintains consistency with theoretical principles
+Do we observe connections between events, Hume asks? No—we only observe the events. Thus, Hume believes, so far as you have empirical grounds for saying that the collision of billiard balls B1 and B2 caused previously stationary B2 to start moving, it’s because you know the following three conditions to be fulfilled (let E1 be the collision and let E2 be the subsequent displacement of B2): (1) E1 immediately preceded E2; (2) E1 and E2 are adjacent; and (3) any event similar to E1 immediately precedes, and is adjacent with, some event similar to E3.
 
-This demonstrates that discovery and justiﬁcation are not categorically distinct processes but rather interrelated aspects of theoretical reasoning. The same features that guide hypothesis generation also provide initial justiﬁcation.
+Conditions (1) and (2) explained: If there were a spatial or temporal gap between the two events, we’d be unjustified in believing the first to be a direct cause of the second. Hence conditions (1) and (2). Condition (2) explained: If events similar to E1 weren’t typically adjacent with, and immediately followed by, events similar to E2, we’d have no reason to think that E1’s occurring had anything to do with E2’s occurring.
 
-The Complexity Argument
+Hume thus proposes the following analysis of causation:
 
-Popper's view that scientiﬁc theories could, in principle, be lucky guesses fails to account for the complex structure of actual scientiﬁc theories. Consider Darwin's theory of evolution or Freud's theory of psychodynamics. These theories involve intricate networks of interrelated claims, careful mapping of evidence to explanations, and complex causal mechanisms. The idea that such theories could be generated by guesswork is implausible.
+(HC1) E1 causes E2 to occur if E1 immediately precedes and is adjacent with E2, and any event similar to E1 immediately precedes and is adjacent with some event similar to E2.
 
-AI systems provide empirical conﬁrmation of this point (Thagard, 1988). When they generate complex theoretical structures, these structures:
-
-Involve numerous interrelated components
-
-Maintain internal logical consistency
-
-Respect domain-speciﬁc constraints
-
-Show explanatory coherence across multiple levels
-
-Such complex, structured hypotheses cannot arise from random guessing. Their generation necessarily involves principled reasoning guided by truth-tracking norms.
-
-Implications for Philosophy of Science
-
-This analysis has several important implications:
-
-First, it demonstrates that discovery processes can and do follow logical principles. These principles are not merely psychological but genuinely truth-tracking, as evidenced by the success of AI systems in generating valid hypotheses (Gillies, 1996).
-
-Second, it shows that examining discovery processes can teach us about legitimate inference. By studying how AI systems generate successful hypotheses, we learn about valid patterns of reasoning from evidence to theory.
-
-Third, it reveals that the sharp distinction between discovery and justiﬁcation is untenable. The same features that make a hypothesis worth considering provide initial justiﬁcation for it.
-
-Conclusion
-
-The operation of modern AI systems provides strong empirical evidence against key elements of Popper's theory of scientiﬁc discovery. We can now see that discovery follows logical principles, that these principles can be studied and understood, and that discovery and justiﬁcation are inherently connected processes (Nickles, 2021).
-
-This case study demonstrates how examination of AI systems can help resolve longstanding debates in philosophy of science.
-
-More broadly, this analysis suggests that we should revisit other philosophical theories that make empirical claims about reasoning and discovery. AI systems provide a unique opportunity to test such theories by examining how successful reasoning actually operates.
-
-References
-
-Gillies, D. (1996). *Artiﬁcial intelligence and scientiﬁc method*. Oxford University Press.
-
-Langley, P., Simon, H. A., Bradshaw, G. L., & Zytkow, J. M. (1987). *Scientiﬁc
-
-discovery: Computational explorations of the creative processes*. MIT Press.
-
-Nickles, T. (2021). Scientiﬁc discovery. In E. N. Zalta (Ed.), *The Stanford
-
-Encyclopedia of Philosophy* (Summer 2021 ed.). Stanford University.
-
-Pearl, J., & Mackenzie, D. (2018). *The book of why: The new science of cause and effect*. Basic Books.
-
-Popper, K. R. (2002). *The logic of scientiﬁc discovery*. Routledge. (Original work
-
-published 1959)
-
-Reichenbach, H. (1938). *Experience and prediction: An analysis of the foundations
-
-and the structure of knowledge*. University of Chicago Press.
-
-Simon, H. A. (1973). Does scientiﬁc discovery have a logic? *Philosophy of Science*, 40(4), 471-480.
-
-Thagard, P. (1988). *Computational philosophy of science*. MIT Press.
-
-Thagard, P. (2012). *The cognitive science of science: Explanation, discovery, and conceptual change*. MIT Press.
-
-Reverse Brain Engineering: A New Philosophy of Science
-
-Abstract: Traditional philosophy of science has largely avoided studying the discovery process, focusing instead on the analysis of existing theories (Salmon, 1970). When philosophers have addressed discovery, they've often relegated it to psychology, assuming that the generative aspects of scientiﬁc thinking cannot inform us about logical or normative principles. This paper argues that by building AI systems that successfully replicate scientiﬁc reasoning, we are effectively reverse- engineering the cognitive processes underlying scientiﬁc discovery (Langley et al., 1987). This approach provides a novel, empirically-grounded philosophy of science that can illuminate the actual logic of scientiﬁc discovery.
-
-Introduction
-
-Philosophy of science has long maintained a sharp distinction between the psychological process of discovery and the logical analysis of justiﬁcation (Reichenbach, 1938). This distinction has led to a striking gap: while we have sophisticated analyses of existing scientiﬁc theories, we have virtually no
-
-philosophical account of how such theories are generated. When philosophers do address the discovery process, they often offer oversimpliﬁed accounts, like Hume's (1748/2007) view that beliefs about the future are mere reﬂexes, or they dismiss the topic as belonging purely to psychology.
-
-AI as Reverse Engineering of Scientiﬁc Cognition
-
-Modern AI systems can now engage in sophisticated theoretical reasoning, generating hypotheses and models from complex data (Thagard, 2012). When such systems successfully replicate human-like scientiﬁc inference, this provides strong prima facie evidence about the principles underlying scientiﬁc cognition. While successful replication doesn't deﬁnitively prove that the AI system uses the same mechanisms as the human brain, it demonstrates that these mechanisms are at least sufficient to produce similar results.
-
-The strength of this evidence increases with:
-
-The complexity of the reasoning involved
-
-The comprehensiveness of the replication
-
-The consistency of results across different domains
-
-The similarity to human-generated theories
-
-From Mechanism to Logic
-
-A crucial insight emerges: the principles governing successful AI scientiﬁc reasoning, while mechanistic in nature, are not devoid of normative or logical validity (Simon, 1996). Their truth-conduciveness and discovery-conduciveness
-
-constitute evidence of their logical validity. After all, what stronger validation could a logical principle have than consistently leading to true conclusions and genuine discoveries?`
+5.1 Problem #1 with Hume’s analysis: It doesn’t distinguish between actual causation and pseudo-causation`
     },
     {
-      id: "chapter-6",
-      title: "How AI Vindicates Classical Theories of Meaning: Evidence from Large Language Models for the Semantics-Pragmatics Distinction",
-      content: `How AI Vindicates Classical Theories of Meaning: Evidence from Large Language Models for the Semantics-Pragmatics Distinction
+      id: "section-6",
+      title: "Section 6",
+      content: `This analysis is untenable. A story will help us identify one of the reasons why. Your dog Fido is an infallible earthquake detector. Whenever an earthquake is about to strike, he senses it, and barks hysterically and runs around in circles. One day, Fido starts barking hysterically and running around in circles. Sure enough, an earthquake strikes right then and there.
 
-This challenges the traditional view that we cannot derive logical principles from studying actual reasoning processes. When we examine AI systems that successfully generate scientiﬁc theories, we ﬁnd:
+Hume’s analysis entails that Fido’s antics causes the earthquake to strike. Fido’s antics immediately precede the earthquake. (So condition (1) is satisfied.) Fido’s antics are adjacent with it. (So condition (2) is satisfied.) And such antics on Fido’s part are always adjacent to an immediately ensuing earthquake. (So condition (3) is satisfied.) Given that Fido’s antics obviously didn’t cause the earthquake, Hume’s analysis is wrong.
 
-Structured inferential patterns
+The real cause of the earthquake presumably created some disturbance that Fido detected, that being why he engaged in his antics. Thus, some one thing was responsible both for Fido’s antics and for the earthquake. The two effects fulfilled the conditions described by Hume. For this reason, the sequence they formed mimicked a bona fide causal connection.
 
-Truth-preserving heuristics
+When some one thing E1 has two effects E2 and E3 that appear to be related as cause and effect, respectively, we say that the sequence consisting of E2 and E3 is a “pseudo-causal process” or, alternately, a case of “epiphenomenal causation.” Hume’s analysis cannot distinguish epiphenomenal causation from actual causation.
 
-Reliable discovery procedures
+5.2 Problem #2: Hume’s analysis entails that events can’t be space-time neighbors without one of them causing the other to occur
 
-Principled constraints on hypothesis generation
+If E1 and E2 are any two spatiotemporally adjacent events, it’s easy to find categories K1 and K2 such that E1 and E2 belong to K1 and K2, respectively, and such that any instance of K1 immediately precedes, and is adjacent with, some instance of K2. Though he doesn’t know it, Bob is due for a heart attack. Right before the heart attack, Sally gently hugs him. Given the almost certainly correct supposition that nobody who is exactly Sally’s height has ever hugged anyone who is exactly Bob’s height, it follows that any hug involving people with heights m (Sally’s height) and n (Bob’s height) immediately precedes and is adjacent with a case of somebody of height n having a heart attack. (So if K1 is the category of hugs involving people with heights m and n, and K2 is the category of people with heights n having heart attacks, any event E1 that belongs to K1 immediately precedes and is adjacent with some event E2 that is a member of K2.) So Hume’s analysis has the false consequence that the hug caused the heart attack. Given any two spatiotemporally adjacent events x and y, a similar argument shows that, if Hume’s analysis is right, x caused y. Since not all such pairs of events are related as cause and effect, Hume’s analysis is false.
 
-A New Philosophy of Science
+In response to this it will be said that:
 
-This suggests a fundamental reorientation of philosophy of science (Nickles, 2021). Instead of focusing solely on analyzing existing theories, we should study the generative processes that produce successful theories. By building AI systems that replicate scientiﬁc reasoning, we can:
+The categories in question must be relevant ones. K1 and K2 won’t do. They’re the wrong ones. All you’ve shown is that Hume’s analysis must be modified. Instead of:
 
-Identify the principles underlying successful theory generation
+(HC1) E1 causes E2 to occur if E1 immediately precedes and is adjacent with E2, and any event similar to E1 immediately precedes and is adjacent with some event similar to E2,
 
-Test different models of scientiﬁc discovery
+Hume should have said:
 
-Understand the relationship between discovery and justiﬁcation
+(HCI#) E1 causes E2 to occur if E1 immediately precedes and is adjacent with E2, and any event relevantly similar to E1 immediately precedes and is adjacent with some event relevantly similar to E2.
 
-Develop a genuine logic of discovery
+This proposal doesn’t work. Given any two spatiotemporally adjacent events, each of those two events will belong to many different categories. Hume’s analysis is powerless to tell us whether the one caused the other
 
-This new approach offers several advantages:
+until we select the relevant categories. But we can’t select the relevant categories until we have the very knowledge that Hume’s analysis is supposed to give us. It is only because we already know that the hug isn’t what caused the heart attack that we know that K1 and K2 aren’t relevant categories.
 
-It is empirically testable
+A related point is that HC1# is viciously circular. Supposing that E1 directly causes E2, for K1 and K2 to be the “relevant” categories is for it to be the case that it’s because E1 and E2 belong to them that those events are related as cause and effect. Thus, HCI# collapses into the viciously circular statement that:
 
-It produces concrete, implementable models
+(HC1+) E1 causes E2 to occur if E1 immediately precedes and is adjacent with E2, and anything like E1 causes something like E2 to occur.
 
-It bridges the gap between discovery and justiﬁcation
+5.3 Problem #3: Hume’s analysis is viciously circular
 
-It explains how scientiﬁc reasoning actually works
+According to Hume, x is a cause of y only if x and y are space-time neighbors. Thus, Hume analyzes the concept of causality in terms of the concepts of space and time. Were it to turn out that the concepts of space and time are themselves to be understood in terms of the concept of causality, Hume’s analyses would be viciously circular. He’d be analyzing causality and in terms of itself and thus not analyzing it at all.
 
-The Logic of Discovery
+In fact, the concepts of space and time are to be understood in terms of the concept of causality, and Hume’s analysis is viciously circular for this reason. According to modern physics, E1 precedes E2 iff it’s possible for a signal beginning with E1 to be sent to E2. E1 and E2 are simultaneous iff it isn’t possible for a signal beginning with either to be sent to the other. Order in time is thus to be understood in causal terms.
 
-Unlike traditional philosophy of science, which often declares a logic of discovery impossible, this approach can reveal the actual principles guiding successful scientiﬁc inference (Hanson, 1958). These principles might include:
+So is order in space. Events happen in different places if, and only if, something can affect the one that cannot affect the other. If x and y are in coincident places, nothing can affect the one without affecting the other. If x and y are not in coincident places, something can affect the one without affecting the other. Thus, x and y are in different places exactly if something affecting the one may fail to affect the other. So if one says that x and y occupy distinct but adjacent places, or that they occupy some one place, one is ipso facto making a causal statement. Thus, Hume’s analysis of causality is circular, given that it analyzes ‹x causes y to occur› in terms of ‹x is spatiotemporally adjacent with y.›
 
-Pattern recognition across multiple levels of abstraction
+Here is a similar line of thought. It would be meaningless to say that object x moved but that its causal liaisons to other object didn’t change for that very reason. If I approach you, my causal relations to you change, and so do your causal relations to me. But after those changes are set aside, there is nothing left. There is no “pure” change in position underlying all the causal changes.
 
-Integration of statistical and causal reasoning (Pearl & Mackenzie, 2018)
+Also, the concept of spatial occupancy is a causal concept. What is it for me to be occupying this place? It is for it to be harder than it would otherwise be for you to enter this place. It makes no sense to say: “x is occupying spatial region R, but x’s occupancy of R has no effect on what things besides x must do to occupy R.” To occupy a place is to make it harder, other things equal, than it would otherwise be for other things to enter that place.
 
-Maintenance of explanatory coherence
+Hume analyzes causality in terms of the concept of spatial occupancy. E1 causes E2 only if they occupy adjacent, or coincident, spaces. But since E1’s (or E2’s) occupancy of a place is itself to be understood in causal terms, Hume’s analysis analyzes causality in terms of itself and therefore doesn’t analyze it at all.
 
-Balance between conservation and innovation
-
-While we cannot guarantee that these are exactly the principles used by human scientists, we know they are sufficient to produce similar results. This gives us, at minimum, a working model of how scientiﬁc discovery could operate.
-
-Implications
-
-This approach has several important implications:
-
-First, it suggests that the traditional separation between psychology and logic of science is misguided. The mechanisms that enable successful scientiﬁc reasoning necessarily embody logical principles (Giere, 2010).
-
-Second, it provides a way to study the discovery process that is both empirically grounded and philosophically illuminating.
-
-Third, it offers a new understanding of scientiﬁc rationality based on actual successful reasoning rather than idealized models.
-
-Conclusion
-
-"Reverse Brain Engineering" represents a new approach to philosophy of science that can ﬁnally address the long-neglected question of scientiﬁc discovery. By building AI systems that successfully replicate scientiﬁc reasoning, we can understand the principles underlying theory generation and develop a genuine logic of discovery.
-
-This approach doesn't just offer philosophical insights - it provides concrete, testable models of scientiﬁc reasoning (Langley, 2000). While these models might not perfectly capture human scientiﬁc cognition, they demonstrate sufficient principles for successful scientiﬁc discovery. This gives us, for the ﬁrst time, a substantive and empirically-grounded philosophy of scientiﬁc discovery.
-
-References
-
-Giere, R. N. (2010). *Scientiﬁc perspectivism*. University of Chicago Press.
-
-Hanson, N. R. (1958). *Patterns of discovery: An inquiry into the conceptual foundations of science*. Cambridge University Press.
-
-Hume, D. (2007). *An enquiry concerning human understanding*. Oxford University
-
-Press. (Original work published 1748)
-
-Langley, P. (2000). The computational support of scientiﬁc discovery. *International Journal of Human-Computer Studies*, 53(3), 393-410.
-
-Langley, P., Simon, H. A., Bradshaw, G. L., & Zytkow, J. M. (1987). *Scientiﬁc
-
-discovery: Computational explorations of the creative processes*. MIT Press.
-
-Nickles, T. (2021). Scientiﬁc discovery. In E. N. Zalta (Ed.), *The Stanford
-
-Encyclopedia of Philosophy* (Summer 2021 ed.). Stanford University.
-
-Pearl, J., & Mackenzie, D. (2018). *The book of why: The new science of cause and effect*. Basic Books.
-
-Reichenbach, H. (1938). *Experience and prediction: An analysis of the foundations
-
-and the structure of knowledge*. University of Chicago Press.
-
-Salmon, W. C. (1970). *Statistical explanation and statistical relevance*. University of Pittsburgh Press.
-
-Simon, H. A. (1996). *The sciences of the artiﬁcial* (3rd ed.). MIT Press.
-
-Thagard, P. (2012). *The cognitive science of science: Explanation, discovery, and conceptual change*. MIT Press.
-
-How AI Resolves Traditional Epistemological Debates
-
-Abstract: The operation of modern artiﬁcial intelligence systems provides empirical evidence for resolving several longstanding epistemological debates (Bringsjord & Govindarajulu, 2020). By examining how AI successfully acquires and applies knowledge, we can evaluate competing epistemological theories based on their alignment with demonstrably successful cognitive systems. This paper shows how AI's actual operation supports a non-revisionist epistemology while falsifying various skeptical positions (Churchland, 1989). It demonstrates that successful cognition requires integrating empirical and rational components, validates the possibility of knowledge about unobservables and counterfactuals, and shows how modern technology transforms our understanding of knowledge acquisition and justiﬁcation.
-
-Introduction
-
-Traditional epistemology has often proceeded through abstract argumentation, leading to various skeptical positions that conﬂict with our obvious possession of knowledge (BonJour, 2010). The operation of modern AI systems provides a new way to evaluate epistemological theories: we can examine how successful cognitive systems actually work. This empirical approach reveals that many traditional skeptical problems are misconceived, while validating a more common-sense epistemology that aligns with how both human and artiﬁcial intelligence actually function.
-
-How AI Falsiﬁes Skepticism
-
-Modern AI systems demonstrate the untenability of various skeptical positions
-
-through their successful operation (Clark, 2015). Let's examine speciﬁc examples:
-
-External World Skepticism
-
-Consider how both humans and AI handle medical diagnosis (Topol, 2019):
-
-A doctor sees a patient with blue-tinged ﬁngertips and infers low blood oxygen
-
-An AI system processes images of the same symptoms and makes the same inference
-
-Both succeed not by maintaining skepticism about whether blue ﬁngertips "really" exist but by treating their perceptions as causally connected to external reality
-
-The AI's consistent success in such diagnoses (often matching or exceeding human accuracy) shows that treating perceptions as connected to external reality leads to reliable knowledge. If external world skepticism were correct, such success would be miraculous.
-
-Knowledge of Unobservables
-
-Example from particle physics (Carleo et al., 2019):
-
-Human physicists infer the existence of quarks from particle collision data
-
-AI systems analyzing the same data make the same inferences
-
-Both succeed by using theoretical frameworks to understand how observable patterns indicate unobservable entities
-
-Modern AI systems at CERN routinely identify particle properties they've never directly "observed," just as humans do. Their success shows that knowledge of unobservables is not only possible but routine when proper theoretical frameworks are in place.
-
-Future Knowledge
-
-Weather prediction provides a clear example (Reichstein et al., 2019):
-
-Humans predict tomorrow's weather by understanding atmospheric dynamics
-
-AI systems make similar predictions by recognizing patterns and applying physical models
-
-Both succeed not by assuming discontinuity but by understanding how present conditions evolve according to natural laws
-
-When an AI system predicts hurricane paths with increasing accuracy, it demonstrates that knowledge of the future is possible through understanding causal mechanisms and continuities. The success rate of these predictions shows that skepticism about future knowledge is misconceived.
-
-Counterfactual Knowledge`
+A corollary of the fact that spatiotemporal relations are causal relations is that, contrary to what Hume alleges, we do see causal processes and, moreover, we see them as causal processes. We see nothing instantaneous. Everything we see persists, if only for a short while. Anything that persists is, for that very reason, a causal process; and anything that is seen as persisting, which is everything that is seen, is, for that very reason, seen as a causal process.`
     },
     {
-      id: "chapter-7",
-      title: "How AI Vindicates Classical Theories of Grammar: Evidence from Large Language Models for the Syntax-Semantics Interface",
-      content: `How AI Vindicates Classical Theories of Grammar: Evidence from Large Language Models for the Syntax-Semantics Interface
+      id: "section-7",
+      title: "Section 7",
+      content: `There are two views as to what space and time are. According to the one view, space and time are not empty containers. Spatiotemporal positions are relations between events, and there thus couldn’t be a space-time empty of events. If this view is right, it’s meaningless to say some object just approaches some other. For x to precede y isn’t for x’s position to bear a certain relation to y’s position. Given any spatiotemporal relation R, for x to bear R to y is not for x’s position to bear R to y’s position. There are no event-independent positions. Relations between positions are mediated between relations between events, not vice versa. It thus
 
-Consider chess strategy (Silver et al., 2018):
+makes no sense to suppose that there could be bare spatiotemporal interrelations or, therefore, bare changes in such interrelations.
 
-A human player knows that moving their queen would lead to checkmate
+According to the other view, space and time exist independently of events. A consequence is that spatiotemporal positions exist independently of the events that might (or might not) occupy them. Spatiotemporal relations holding among events are to be understood in terms of spatiotemporal relations holding among positions in space-time. This means that there are absolute positions in space-time. If this view is right, it does make sense to say that one event just precedes some other event, or that one event just happens to be equidistant between two other events, and so on.
 
-An AI system identiﬁes the same winning move by understanding game mechanics
+Bearing these points in mind, consider the statement that:
 
-Both have genuine knowledge of what would happen in a situation that doesn't actually occur
+(IP) x immediately precedes and is adjacent with y,
 
-When AlphaGo defeated Lee Sedol by evaluating counterfactual game states, it demonstrated that counterfactual knowledge is really knowledge of existing rule systems and their implications. The system's success shows that knowledge of "what would happen if" is grounded in understanding actual causal mechanisms.
+and suppose IP to be true. If the first view is the right one, there are no event-independent positions. In that case, x’s being adjacent with y is a relation that holds directly between x and y, and to say that some position bears a certain relation to another position is to say that some event bears a certain relation to some other event.
 
-The Integration of Empirical and Rational Components
+If the second view is the right one, the fact described by IP consists in x’s occupying some position that bears a certain relation to a position that is, in turn, occupied by y. In other words, it is only because the positions they occupy are adjacent that x and y are adjacent. Thus, the second view presupposes that there are event-independent, and thus absolute, spatiotemporal positions.
 
-No Knowledge is Purely Observational
+Since Hume’s analysis presupposes the correctness of the second view, Hume’s analysis is refuted by the very empirical and philosophical arguments that show the concept of absolute position to be an untenable one.
 
-Language understanding provides a perfect example (Marcus & Davis, 2019):
+5.4 Hume’s denial of causality based on a pseudo-empirical, crypto-a priori argument
 
-A human hearing "The trophy doesn't ﬁt in the brown suitcase because it's too large" must use conceptual knowledge to determine whether "it" refers to the trophy or suitcase
+Hume says that we don’t observe forces. But this seems false. When you are trying to lift a heavy suitcase or trying to arm wrestle a much stronger person, you are, so it would seem, observationally aware of a force.
 
-An AI system resolving the same reference must similarly combine linguistic patterns with world knowledge
+Hume considers this very point. In response to it, he says that what you are aware of is a mere sequence of events. You have various perceptions. Some are visual—you see your opponent’s sweaty, determined face. Some are tactile—you feel your opponent’s increasingly sweaty hand. Some are kinesthetic—you feel your arm moving the wrong way. But, Hume says, you don’t perceive any force in all this—even though, because you are in the grips of some wrong theories, you think you do.
 
-Both show that pure observation without conceptual frameworks is insufficient for understanding
+But this seems very wrong. It’s a datum that you feel your arm being forced to move in a way you don’t want it to be. That doesn’t meant that this feeling is accurate. Maybe it’s an hallucination, like one’s visual perception of a pink elephant. But it’s a datum that you have such a feeling, even though it isn’t a datum that it’s accurate. Plus, this response of Hume’s is decidedly contrived. If, in describing your arm-wrestling experience, you left out the part about how you felt as though your arm was being moved the wrong way, you’d be seriously underdescribing your experience.
 
-Modern language models don't succeed through pure statistical analysis but by integrating patterns with conceptual understanding about objects, size relationships, and causation (Bommasani et al., 2021). This demonstrates that even apparently simple perceptual knowledge requires theoretical frameworks.
+Thus, if the observational evidence is taken at face value, there are forces. This doesn’t mean that the observational evidence should be taken at face value. But it means that Hume’s denial of causality cannot, if legitimate, be based on strictly empirical grounds. And this means that his empirical argument against causation is only as good as some other, purely a priori argument.
 
-Conceptual Frameworks Are Necessary
+That other argument, it will be recalled, is as follows. (What follows is not a quotation.) “The very concept of a force is an incoherent one. Were they to exist, forces would just be more constituents of the physical world. They would thus be no more capable than vases and rocks and so forth of constituting the ‘cement’ of the universe. The idea of a force that wasn’t that sort of cement—that didn’t glue events together—is a contradiction in terms. Therefore the concept of force is an incoherent one.” We saw that vases and rocks are such cement. Any given physical object is a series of events any two of which are “cemented” together. Therefore, this argument of Hume’s is no good. Therefore Hume’s analysis of causality is no good.
 
-Image recognition illustrates this principle (He et al., 2016):
+6.0 Hume’s second analysis of causality: the counterfactual analysis
 
-Humans recognize a partially obscured cat by using prior knowledge about cat anatomy
+Hume gives two analyses of causation. We’ve just discussed the first. According to the second, for E1 to cause E2 to occur is for it to be the case that E2 wouldn’t have occurred unless E1 had occurred. This is known as the counterfactual analysis of causality (CF).
 
-AI systems recognize the same image by combining visual patterns with learned
+The motivation for CF is clear. The elevator comes because somebody pushed the button. If the button hadn’t been pushed, the elevator wouldn’t have come. The gun went off because somebody pulled the trigger. If the trigger hadn’t been pulled, the gun wouldn’t have gone off. No cause, no effect. Thus, ‹E1 caused E2 to occur› seems to be equivalent with if ‹E1 hadn’t happened, E2 wouldn’t have happened.›
 
-object concepts
+CF must be distinguished from the related, but weaker claim that:
 
-Both require built-in or learned frameworks to interpret raw data
+(CF*) Given any two events E1 and E2, such that E1 precedes E2, E1 caused E2 to occur just in case E2 wouldn’t have occurred unless E1 had occurred.
 
-When an AI system recognizes a cat from a novel angle in poor lighting, it demonstrates that successful perception requires more than just processing sensory data. The system's ability to generalize shows that conceptual understanding is essential for knowledge.
+What is the difference between CF and CF*? For argument’s sake, let’s suppose that, given any mathematical truth T, Smith knows T, and that given any non-mathematical truth T*, Smith does not know T*. In that case,
 
-The Nature of Theoretical Knowledge
+(SM*) T is a mathematical truth iff Smith knows T.
 
-Causation and Continuity
+But it isn’t true that:
 
-Video analysis provides a clear example (Wu et al., 2021):
+(SM) For T to be a mathematical truth is for Smith to know T.
 
-Humans track a ball's movement by understanding continuous motion
+Similarly, given only that CF* is true, it doesn’t follow that CF is true. But if CF is true, it does follow that CF* is true.
 
-AI systems follow objects by identifying continuous transformations across frames
+CF and CF*, though different statements, are extensionally equivalent. In other words, given any two events x and y, if CF entails that x caused y, so does CF*, and vice versa. If CF is to be correct, it must be extensionally correct—that is, it must entail that x caused y just in case x did cause y. Given that CF and CF* are extensionally equivalent, the one is extensionally correct iff the other is as well.
 
-Both succeed by recognizing that objects follow continuous trajectories rather than teleporting randomly
+6.1 Why, even if it’s extensionally correct, CF is false
 
-When an AI system tracks multiple objects through occlusion, it demonstrates how understanding continuity enables causal knowledge. The system's success validates the view that causation and continuity are fundamentally linked.
+Jones drinks poison and dies (at time t) as a result. (From now on, we’ll leave the “at t” implicit.) It may well be true that:
 
-Statistical and Theoretical Components
+(SB) Jones wouldn’t have died if he hadn’t drunk poison.
 
-Medical diagnosis again provides an excellent example (Topol, 2019):
+SB obviously entails:
 
-A doctor doesn't just count symptom correlations but understands disease mechanisms
+(WB) In W, Smith didn’t die,
 
-An AI system combines population statistics with physiological models
+where W is any possible world in which Smith didn’t drink the poison but is otherwise just like ours (or, in any case, is as much like ours as Smith’s not drinking poison allows it to be).
 
-Both succeed by integrating patterns with causal understanding
-
-Modern medical AI systems outperform pure statistical approaches precisely because they incorporate theoretical understanding of disease mechanisms (Yu et al., 2018). This shows why successful cognition requires explanation, not just correlation.
-
-The Transformation of Epistemology
-
-The success of AI systems in these domains demonstrates several key points:
-
-Empirical Validation
-
-We can now test epistemological theories against actual successful cognitive systems (Pearl & Mackenzie, 2018). When an AI system successfully:
-
-Makes accurate predictions about unobserved phenomena
-
-Generates reliable counterfactual knowledge
-
-Combines empirical and theoretical understanding
-
-It provides empirical evidence for epistemological theories that allow for such knowledge and against theories that deny its possibility.
-
-Integration of Approaches
-
-Modern AI shows how different aspects of knowledge work together:
-
-Pattern recognition provides initial data
-
-Theoretical frameworks guide interpretation
-
-Causal understanding enables prediction
-
-Conceptual knowledge structures experience
-
-This integration validates non-reductionist approaches to epistemology while showing why purely empiricist or purely rationalist accounts fail (Clark, 2015).
-
-Conclusion
-
-The operation of AI systems provides strong empirical support for a non-revisionist epistemology that:
-
-Accepts the possibility of knowledge about unobservables, the future, and counterfactuals
-
-Recognizes the necessary integration of empirical and rational components
-
-Understands theoretical knowledge as based on causal mechanisms and
-
-continuity (Pearl & Mackenzie, 2018)
-
-Rejects pure empiricism while maintaining the importance of empirical evidence
-
-Rather than treating epistemological questions as purely philosophical puzzles, we can now examine how successful cognitive systems actually work. This empirical approach validates many common-sense epistemological assumptions while showing why various skeptical positions are misconceived (Dennett, 2017). The success of AI systems demonstrates that knowledge is possible precisely because reality has the kind of structure that traditional skepticism denies.
-
-References
-
-Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). On the opportunities and risks of foundation models. *arXiv preprint arXiv:2108.07258*.
-
-BonJour, L. (2010). *Epistemology: Classic problems and contemporary responses*. Rowman & Littleﬁeld.
-
-Bringsjord, S., & Govindarajulu, N. S. (2020). Artiﬁcial intelligence. In E. N. Zalta (Ed.), *The Stanford Encyclopedia of Philosophy* (Summer 2020 ed.). Stanford University.
-
-Carleo, G., Cirac, I., Cranmer, K., Daudet, L., Schuld, M., Tishby, N., ... & Zdeborová,
-
-L. (2019). Machine learning and the physical sciences. *Reviews of Modern
-
-Physics*, 91(4), 045002.
-
-Churchland, P. M. (1989). *A neurocomputational perspective: The nature of mind and the structure of science*. MIT Press.
-
-Clark, A. (2015). *Surﬁng uncertainty: Prediction, action, and the embodied mind*. Oxford University Press.
-
-Dennett, D. C. (2017). *From bacteria to Bach and back: The evolution of minds*.
-
-W.W. Norton & Company.
-
-He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. In *Proceedings of the IEEE conference on computer vision and pattern recognition* (pp. 770-778).
-
-Marcus, G., & Davis, E. (2019). *Rebooting AI: Building artiﬁcial intelligence we can trust*. Pantheon.
-
-Pearl, J., & Mackenzie, D. (2018). *The book of why: The new science of cause and effect*. Basic Books.
-
-Reichstein, M., Camps-Valls, G., Stevens, B., Jung, M., Denzler, J., & Carvalhais, N. (2019). Deep learning and process understanding for data-driven Earth system science. *Nature*, 566(7743), 195-204.
-
-Silver, D., Hubert, T., Schrittwieser, J., Antonoglou, I., Lai, M., Guez, A., ... & Hassabis, D. (2018). A general reinforcement learning algorithm that masters chess, shogi, and Go through self-play. *Science*, 362(6419), 1140-1144.
-
-Topol, E. J. (2019). *Deep medicine: How artiﬁcial intelligence can make healthcare human again*. Basic Books.
-
-Wu, Y., Kirillov, A., Massa, F., Lo, W. Y., & Girshick, R. (2021). Detectron2: A PyTorch-
-
-based modular object detection library. *arXiv preprint arXiv:2102.00756*.
-
-Yu, K. H., Beam, A. L., & Kohane, I. S. (2018). Artiﬁcial intelligence in healthcare.
-
-*Nature biomedical engineering*, 2(10), 719-731.
-
-How AI Vindicates Classical Theories of Meaning: Evidence from Large Language Models for the Semantics-Pragmatics Distinction`
+Question: Why doesn’t Smith die in W? Answer: because nothing causes him to. No cause, no effect. In our world, the cause is present. In W, it isn’t. WB’s truth is to be understood in terms of the fact that, in our world, Smith’s drinking the poison is what killed him. So SB no more constitutes an analysis of the statement “Jones died because he drank the poison” than “Smith believes that 3 + 3 = 6” constitutes an analysis of any fact about arithmetic. And just as Smith’s believing that 3 + 3 = 6 is to be understood in terms of the truth of`
     },
     {
-      id: "chapter-8",
-      title: "How AI Vindicates the Alignment of Grammar and Logic: Evidence from Large Language Models for the Unity of Form",
-      content: `How AI Vindicates the Alignment of Grammar and Logic: Evidence from Large Language Models for the Unity of Form
+      id: "section-8",
+      title: "Section 8",
+      content: `that statement, so WB is to be understood in terms of the truth of SB and thus in terms of the fact that Smith’s drinking poison is what killed him. In general, “E2 wouldn’t have occurred where E1 did not,” when true, is to be understood in terms of the fact that E1’s occurring is what caused E2. So even if CF is extensionally correct, it’s no analysis of the concept of causality.
 
-Abstract: This paper argues that the demonstrated capabilities of large language models (LLMs) provide surprising empirical support for classical theories of meaning, particularly the distinction between semantics and pragmatics and the reality of compositional literal meaning (Partee, 2018). While LLMs employ connectionist architectures rather than classical computational ones, their ability to systematically process novel sentences and distinguish between literal and contextual meaning suggests that key insights of classical semantic theory capture genuine features of linguistic understanding, even if the underlying mechanisms differ from those traditionally posited (Bommasani et al., 2021).
+6.1.2 The vicious circularity of CF, and an outline of a positive analysis of counterfactual truth
 
-Introduction
+CF assumes that the concept of counterfactual truth is not itself to be explained in terms of the concept of causality. But that may well be false. The statement:
 
-Classical theories of linguistic meaning, as exempliﬁed by philosophers and
+(SB) If Smith hadn’t fallen off the building, he wouldn’t have died
 
-linguists in the tradition of Russell (1905), Carnap (1947), Chomsky (1957), and
+seems to be equivalent, or nearly so, with:
 
-Fodor (1975), maintain several key distinctions and claims about the nature of linguistic understanding:
+(SB*) Falling off the building caused an otherwise unthreatened Smith to die.
 
-1. A fundamental distinction between semantics (literal meaning) and pragmatics (communicated meaning)
+Not all counterfactuals register causal facts. For example:
 
-The reality of compositional literal meaning distinct from contextual interpretation
+(SH) If 6-feet tall Smith were half his current height, he’d be 3-feet tall,
 
-The systematic nature of linguistic understanding, particularly in handling novel sentences
+is equivalent, or nearly so, with
 
-These views have faced signiﬁcant challenges from multiple directions. Speech-act theorists like Grice (1989) and Searle (1969) argue for the primacy of speaker intentions in determining meaning, while philosophers like Wittgenstein (1953) and proponents of discourse theory contend that meaning is inherently contextual. Both camps suggest that the classical view incorrectly posits unnecessary mental machinery and problematic Platonic entities. This paper argues that the demonstrated capabilities of large language models provide surprising empirical support for key aspects of the classical view, even while potentially requiring revisions to traditional assumptions about implementation.
+(SH*) Smith is 6-feet tall entails anything that is 3-feet tall is half Smith’s height.
 
-2. Evidence from Novel Sentence Processing
+Notice that SH is analytically true, whereas SB is non-analytically true. It thus seems to me that counterfactuals are just disguised causal or logical assertions and that, consequently, alternative worlds have no place in any decent analysis of them. In any case, these cases provide us with evidence that counterfactual truth is itself to be understood in terms of causality and, therefore, that CF is guilty of vicious circularity.
 
-Consider the sentence: "There exists a colorless green dream and it sleeps furiously" (adapting Chomsky's famous example). Despite its semantic anomalousness, LLMs can systematically:
+6.2 Why CF isn’t extensionally correct
 
-Draw valid inferences from this premise (e.g., "there exists a dream," "something is both colorless and green")
+CF assumes that that there’s no causal redundancy in the world—that, were a given mechanism to fail, nothing would step into the breech. But sometimes there are back-up mechanisms. If, for some strange reason, electrocuting condemned criminal Smith didn’t kill him, the state would have found some other way to do so. Thus, the statement “the cause of Smith’s death was electrocution” isn’t equivalent with “if Smith hadn’t been electrocuted, he would not have died.” And this seems to show that CF is wrong.
 
-Identify sentences that would entail it
+Admittedly, CF has little trouble dealing with this case, and with many others of its ilk. Smith didn’t just die; he died in a very specific way. And he wouldn’t have died that way if, instead of being electrocuted, he’d been shot. This suggests that it’s only when events are seriously underdescribed that there appear to be counterexamples to CF.
 
-Process its logical and grammatical structure independently of its semantic coherence
+But this maneuver doesn’t always work. A and B are both trying to push the same doorbell button. Since neither is aware of the other’s presence, each acts exactly as he would have in the other man’s absence. The button only has room for one finger. Both fingers get there at the same time, but A’s finger, being the bigger one, crowds out B’s. The requisite electrical signal is sent at time t. Had A been absent, B’s would have struck the same doorbell; and, given the rapidity with which B’s arm was moving, the electrical signal would have been sent at precisely t.
 
-This capability with novel sentences cannot be explained purely through statistical pattern matching of complete sentences, as the system has never encountered this exact formulation (Manning et al., 2022). Instead, it demonstrates understanding of:
+It may be that, were it not for A’s presence, B wouldn’t have pushed the doorbell in exactly the same way as A. (Our story may even require this.) But the signal is sent at the right time. And that’s all that matters. It doesn’t matter how exactly B pushed the doorbell. Doorbells are binary systems. The signal is either sent or it isn’t.
 
-Component meanings
+“But maybe the laws of physics don’t validate your point,” one might protest. “Maybe it’s a matter of physical law that nothing happens in quite the same way in a world where its actual cause is absent and some standin has to take its place.” (Let’s refer to this point as “LF”—short for “laws of physics.”) If correct, LF is a complete disaster for CF. First of all, LF is an empirical point. Empirical investigation might or might not bear it out. But even if it did bear it out, the mere fact that empirical research was needed to verify LF is enough to show that LF has no place in a philosophical analysis of counterfactuals. Such an analysis is supposed to identify what, as a matter of logic, is meant by statements like SB. It’s obviously an interesting question what the correct physical analysis of SB is. But here we’re doing logical, not physical, analysis; we’re making it clear what SB means. And surely what SB means doesn’t include some as-of-yet undiscovered laws of physics.
 
-Grammatical structure
+We may conclude that the counterfactual analysis of causation is a failure.
 
-Compositional rules for combining these elements
+6.3 David Lewis’ analysis of counterfactual truth and his concomitant defense of the counterfactual analysis
 
-This provides evidence for some form of compositional understanding, even if implemented differently than in classical computational models (Lake & Murphy, 2021).
+Should it turn out that the concept of counterfactual truth has no logical integrity, it would follow that CF had no logical integrity. But we can’t know whether that concept has any integrity until we have an answer to the question: what does it mean to say that, if P had been the case, Q would have been the case?
 
-Convergent Paths to Compositional Understanding: Human and AI Language Acquisition
+The most famous analysis of counterfactual truth is due to David Lewis (1941–2001). His analysis is beautifully clear and straightforward. According to Lewis, the meaning of:
 
-First Language Acquisition in Humans
+(KN) “if kangaroos didn’t have tails, they would fall over”
 
-Consider how a person X acquires their ﬁrst language. Since X has no prior language to map new expressions onto, they must begin with direct encounters with language in use. The process appears to proceed as follows (Tomasello, 2003):
+is this: “given any world W where kangaroos don’t have tails, kangaroos fall over, provided that W is as much like our world as is permitted by the fact that, in it, kangaroos don’t have tails.”
 
-Initial Phase: X begins by grasping approximate communicated meanings in
+In general, the right analysis of counterfactual truth, according to Lewis, is this:
 
-speciﬁc contexts.
+(LA) “given any world W where P is the case, Q is the case, provided that W is as much like our world as is permitted by the fact that, in it, P is the case.”
 
-Pattern Recognition: X notices systematic variations in:
+6.3.1 The role of other worlds in Lewis’ analysis
 
-How the same sentence means different things in different contexts
+Lewis’ analysis obviously assumes that other “worlds” exist. This raises the question: what does Lewis mean by the term “world”? There are two options. Option 1: Like our world, these other worlds are space-time manifolds that are populated by objects and events. Option 2: These other “worlds” are representations of some kind or other (sets of statements, presumably). Let’s consider each option.
 
-How similar sentences relate to each other
+For argument’s sake, assume that these worlds are sets of statements. In that case, if LA is correct, counterfactuals merely register interpropositional relations. In other words, KN merely registers the fact that the statement “kangaroos don’t have tails” bears some sort of relation (presumably, one of confirmation) to the statement “kangaroos fall over.” But if that’s the right analysis, then until this relation is identified, LA fails to say what counterfactuals are. And once it does identify that relation, it won’t be necessary to talk about other worlds at all.
 
-How structurally analogous sentences function
+Lewis sees this and, for this very reason, he holds that the worlds in question are real worlds—space-time manifolds populated by events and objects. Lewis is thus a realist about other worlds.
 
-Triangulation: Through exposure to an expanding set of sentences and their contextual meanings, X begins to develop increasing grasp of compositional structure (Bloom, 2000).
+6.3.2 Some consequences of modal realism
 
-Emergence of Literal Meaning: Eventually, X develops the ability to ﬁrst assign a context-independent "default" meaning based on compositional structure, then modify this based on contextual factors (Pinker, 2007).
+As you might predict, the standard objection to Lewis’ analysis is that:
 
-Language Learning in AI Systems
+We don’t know if there are other worlds. What we do know is that, even if there are other worlds, we don’t know anything about them. So nothing happening in these other worlds, if they even exist, justifies these beliefs or, therefore, provides the basis for our counterfactual knowledge.
 
-AI systems like large language models learn language quite differently (Brown et al., 2020):
+That may be true. But let’s start out by granting Lewis’ assumption that counterfactuals, when true, hold in virtue of states of affairs that obtain in veritable alternative worlds. If we show that given this assumption, LA fails, then we’ve shown that it fails relative to its own terms and that there is thus no hope for it.
 
-Training exclusively on text data
+Let W be our world—the real world. In W, Smith intentionally shoots Jones, killing him. There were no other threats to Jones’ life; therefore:
 
-No direct access to situational contexts
+(SK) If Smith had not shot Jones, Jones would be alive.
 
-Learning purely from expression-to-expression patterns
+If LA is right, SK means the following:
 
-Massive parallel exposure rather than sequential development
-
-Convergent Development of Compositional Understanding
-
-Despite these profound differences in learning conditions and data sources, both humans and AI systems appear to develop similar capabilities (McClelland et al., 2020):
-
-Different but Related Data Sets:
-
-Humans learn from correlations between expressions and situations
-
-AI learns from extensive patterns of expression-to-expression relationships
-
-Both are fundamentally statistical learning processes
-
-Triangulation to Compositionality:
-
-Both eventually develop ability to process novel sentences compositionally
-
-This suggests literal meaning is real but emergent, rather than primary
-
-Statistical Learning and Compositionality
-
-Two Types of Statistical Data
-
-Human language learners work with two distinct types of statistical patterns
-
-(Saffran et al., 2018):
-
-Expression-to-expression patterns (correlations between linguistic elements)
-
-Expression-to-situation patterns (correlations between expressions and contexts
-
-of use)
-
-Emergence of Compositional Understanding
-
-The fact that LLMs develop compositional capabilities through statistical learning suggests that compositionality need not require classical computational implementation (Potts, 2019). This indicates that the key insights of classical semantic theory about the nature of meaning can be separated from speciﬁc claims about implementation.
-
-Addressing Critics
-
-The Speech-Act Challenge
-
-Grice (1989) takes the radical position that sentence meaning is reducible to speaker meaning. Searle (1969) advances a similar but less extreme view, emphasizing the primacy of speaker intentions in determining meaning.
-
-The evidence from AI systems strongly counters this view (Bender & Koller, 2020):
-
-LLMs can systematically process and understand novel sentences without any access to speaker intentions
-
-They demonstrate stable compositional understanding across contexts
-
-They can distinguish between literal content and contextual implications
-
-Wittgenstein and Discourse Theory
-
-Wittgenstein (1953) and discourse theorists raise additional objections to classical views. However, the LLM example shows how systematic, compositional understanding can emerge without requiring classical computational architecture (Clark, 2019).
-
-Synthesizing the Evidence
-
-The capabilities of LLMs suggest a middle path that preserves key classical insights
-
-while acknowledging critics' valid points (Pelletier, 2017).
-
-Implications for Semantic Theory
-
-The evidence from LLMs suggests several important conclusions (Potts, 2019):
-
-Some form of the semantics-pragmatics distinction captures real features of linguistic understanding
-
-Compositional literal meaning is real, even if implemented differently than traditionally assumed
-
-Statistical learning can give rise to systematic understanding
-
-Classical insights about the nature of meaning can be separated from classical claims about implementation
-
-Conclusion
-
-While AI systems may process language differently than humans and may learn through different mechanisms than those posited by classical theories, their demonstrated capabilities provide surprising support for key classical distinctions in semantic theory (Manning et al., 2022). This suggests that while traditional views may need revision, their core insights about the nature of linguistic meaning capture genuine features of language understanding.
-
-References
-
-Bender, E. M., & Koller, A. (2020). Climbing towards NLU: On meaning, form, and understanding in the age of data. In *Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics* (pp. 5185-5198).`
+(LASK): Let W* be a world where Smith doesn’t shoot Jones but that is as much like our world as that fact lets it be: in W*, Jones is alive.`
     },
     {
-      id: "chapter-9",
-      title: "The Cognitive Architecture of Music: New Insights from Artificial Intelligence",
-      content: `The Cognitive Architecture of Music: New Insights from Artificial Intelligence
+      id: "section-9",
+      title: "Section 9",
+      content: `In W, Smith doesn’t just shoot Jones. That event has a cause. (It actually has a plurality of causes. But for the sake of simplicity, we’ll just speak of “the cause” of that event.) Let E be that cause. Presumably E has as at least one of its ingredients Smith’s intention to kill Jones. But whatever E is, it can’t occur in W*, at least not in its entirety. So, in W*, either Smith doesn’t intend to kill Jones and therefore doesn’t shoot Jones; or he does shoot Jones, but Jones is wearing a bulletproof vest. It could be anything. To fix our ideas, let’s suppose that, in W* Smith’s hand seizes up just before he pulls the trigger; the gun drops; Jones gets away. Let E* be the event that, in W*, makes Smith’s hand seize up.
 
-Bloom, P. (2000). *How children learn the meanings of words*. MIT Press.
+What we said about E is true of E*. E* didn’t just come out of nowhere; it itself had a cause. Let E*2 be that cause. And E*2 had a cause—and E*2’s cause had a cause, and so on. So, in W*, we have a long chain of events (E*1....E*n) not a single one of which occurs in W. Depending on how far back this chain has to go, it could make W* very different from W. In fact, W* might be so different that it might not be able to contain a Smith or Jones to begin with; and even if it did, there’s no guarantee that Smith would shoot Jones or that, if he did, Jones wouldn’t be wearing a bulletproof vest, etc.
 
-Bommasani, R., Hudson, D. A., Adeli, E., Altman, R., Arora, S., von Arx, S., ... & Liang, P. (2021). On the opportunities and risks of foundation models. *arXiv preprint arXiv:2108.07258*.
+Events have causal roots. Two worlds cannot differ with respect to a single event unless they differ with respect to all of the causal antecedents of those events. But, given that those go back to the beginning of time, that means that they’ll differ a lot—so much the one world becomes unable to validate the counterfactuals of the other.
 
-Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., ... & Amodei,
+It may be that some events are completely and entirely uncaused. But, in W, that happens only where micro-events are concerned. Smith’s shooting Jones (in W) is an extremely complex event, involving innumerably causally cohesive parts and having deep roots in the past. So even if some events in our world are uncaused, Smith’s shooting Jones isn’t one of them.
 
-D. (2020). Language models are few-shot learners. *arXiv preprint
+And even if it is one of them, it’s useless as far as LA is concerned. A logical analysis of LASK can’t assume the results of empirical facts not in evidence and, therefore, cannot assume that Smith’s shooting Jones is totally uncaused. In fact, such an analysis, being of a logical as opposed to an empirical kind, can’t make any empirical assumptions.
 
-arXiv:2005.14165*.
+6.3.3 Some consequences of modal realism
 
-Carnap, R. (1947). *Meaning and necessity: A study in semantics and modal logic*. University of Chicago Press.
+But even if it could assume this, LA would still be in trouble. First of all, we can’t say that, in W*, Smith’s not shooting Jones is just as uncaused as uncaused as the event his doing so in W. In other words, we can’t say that,
 
-Chomsky, N. (1957). *Syntactic structures*. Mouton.
+in W*, Smith’s hand just seized up—that, in other words, there was no causal basis for it. For, to the extent that this event was uncaused, any other event could have happened instead of it. We could, of course, just stipulate that, in W*, Smith’s hand seizes up. But that won’t help. If, in W*, Smith’s hand just seizes up, then there will be at least one other world—call it W#—such that W# is just like W* except that, in W#, Smith’s hand didn’t seize up or, if it did, something else happened that led to Jones being killed. In which case, LASK will be false. For, contrary to what LASK says, there would be a world satisfying the relevant conditions in which Jones dies. It’s not a good idea, in general, to posit causal slack in the worlds we want to validate our counterfactuals, since that same policy makes those very worlds unreliable in the way of validating our counterfactuals.
 
-Clark, A. (2019). *Surﬁng uncertainty: Prediction, action, and the embodied mind*. Oxford University Press.
+Lewis’ own way of dealing with the problem is different from those just considered. In his view, some miracle happens in W* that prevents E from occurring there. So even though the natural laws in W* demand that E happen there (or, at any rate, demand it no less than the laws of our world demand it here), a “miracle” suspends these laws, and Jones lives.
 
-Fodor, J. A. (1975). *The language of thought*. Harvard University Press. Grice, H. P. (1989). *Studies in the way of words*. Harvard University Press.
+Lewis is saying that, if a world validates LASK, there is some miracle in it (at a certain time, in a certain place). So W*, by virtue of being able to validate LASK, also validates the following counterfactual:
 
-Lake, B. M., & Murphy, G. L. (2021). Word meaning in minds and machines.
+(MLASK) If Smith had not shot Jones, then a miracle would have happened.
 
-*Psychological Review*, 128(3), 509-539.
+W* is, by hypothesis, a world where Smith doesn’t shoot Jones but is otherwise maximally like our world. In W*, there’s a miracle (at a certain time and a certain place). So W* makes MLASK true if it makes LASK true. But MLASK isn’t a true counterfactual. And, of course, if a miracle is needed to validate MLASK, then a miracle will be needed to validate any counterfactual. What we just said about MLASK is true of “if Jones hadn’t driven drunk, he wouldn’t have crashed his car,” “if Brown hadn’t been so diligent in college, he wouldn’t have gotten into a reputable graduate program,” and so on. So assuming these counterfactuals were true, the same would hold of (e.g.): “if Brown hadn’t been so diligent, a miracle would have happened,” which is obviously a preposterous counterfactual.
 
-Manning, C. D., Clark, K., Hewitt, J., Khandelwal, U., & Levy, O. (2022). Emergent
+Also, Smith’s (actually) shooting Jones is an enormously complex event, involving trillions upon trillions of mass-energy displacements. In W*, those events can’t happen. Which means that, in W*, it isn’t just one miracle that has to happen: it’s trillions upon trillions of them. Which, in its turn, makes W*’s relevance in this context extremely questionable. We’re finding that, in order to get W* to validate LASK, we have to doctor it—to mutilate it. But the very fact that we have to tamper with it—that we must employ such artifices to find a world that, in keeping with LA, can validate LASK—practically proves that LA is wrong. A theory that only doctored data supports is a bad theory, and Lewis’ analysis of counterfactuals is untenable or, at the absolute least, grossly undersupported.
 
-linguistic structure in artiﬁcial neural networks trained by self-supervision.
+6.4 How Lewis’ realism about possible worlds almost saves the day for the Humean
 
-*Proceedings of the National Academy of Sciences*, 119(30), e2115730119.
+If we’re right, counterfactuals are identical with causal statements. According to David Hume, nothing makes anything happen. If Hume is right, it’s hard to see how anything could, in any real sense, cause anything to happen. But this seems a little strange.
 
-McClelland, J. L., Hill, F., Rudolph, M., Baldridge, J., & Schütze, H. (2020). Placing language in an integrated understanding system: Next steps toward human-level performance in neural language models. *Proceedings of the National Academy of Sciences*, 117(42), 25966-25974.
+David Lewis accepts Hume’s analysis. This is because, like Hume, Lewis is a hardcore empiricist and, for the same reasons as Hume, rejects the idea that there are forces. But Lewis rightly thinks that denying the existence of causality is going too far. He sees that, given a realistic attitude towards other worlds along with an acceptance of the counterfactual analysis of causality, the presumption that events cause other events to occur can be reconciled with Humeanism. (By “Humeanism” I mean the view that nothing makes anything happen.) For these reasons, Lewis says that:
 
-Partee, B. H. (2018). *Formal semantics: Origins, issues, early impact*. The Baltic
+(LC) In our world, event x causes y to occur if, given any world W where x doesn’t happen but is otherwise as much like our world as that fact permits, y doesn’t occur.
 
-International Yearbook of Cognition, Logic and Communication.
+But we’ve already seen why this stratagem fails. Given that x occurs in our world, a world W in which x doesn’t occur will bear so little resemblance to our world that it won’t be able to validate the target-counterfactual (viz. “if x hadn’t happened, y wouldn’t have happened”).
 
-Pelletier, F. J. (2017). Compositional semantics. In *Oxford Research Encyclopedia
+6.5 The basic problem with Lewis’ analysis (LA)
 
-of Linguistics*.
+We obviously can’t see or otherwise sense-perceive what is going on in other worlds; nor can we can sense-perceive evidence of what is going on in such worlds. Any knowledge that we have of what is going on in them is parasitic on our knowledge of counterfactual truths. So even if
 
-Pinker, S. (2007). *The stuff of thought: Language as a window into human nature*. Penguin.
+(i) had x not happened, y wouldn’t have either
 
-Potts, C. (2019). A case for deep learning in semantics: Response to Pater.
+is true just in case
 
-*Language*, 95(1), e115-e124.
+(ii) given an x-free world W that is otherwise just like ours, y doesn’t happen in W,
 
-Russell, B. (1905). On denoting. *Mind*, 14(56), 479-493.
-
-Saffran, J. R., Werker, J. F., & Cohen, L. B. (2018). The development of language: An integrative perspective. *Wiley Interdisciplinary Reviews: Cognitive Science*, 9(4), e1389.
-
-Searle, J. R. (1969). *Speech acts: An essay in the philosophy of language*. Cambridge University Press.
-
-Tomasello, M. (2003). *Constructing a language: A usage-based theory of language acquisition*. Harvard University Press.
-
-Wittgenstein, L. (1953). *Philosophical investigations*. Macmillan.
-
-How AI Vindicates Classical Theories of Grammar: Evidence from Large Language Models for the Syntax-Semantics Interface
-
-Abstract: This paper argues that the demonstrated capabilities of large language models (LLMs) provide surprising empirical support for classical theories of grammar, particularly regarding the relationship between syntax and semantics (Manning et al., 2022). While LLMs employ connectionist architectures rather than classical computational ones, their ability to process structural relationships independently of meaning while maintaining systematic syntax-semantics mappings suggests that key insights of classical grammatical theory capture genuine features of language, even if the underlying mechanisms differ from those traditionally posited (Linzen & Baroni, 2021).
-
-Introduction
-
-Classical theories of grammar, as exempliﬁed by linguists and philosophers in the tradition of Chomsky (1957, 1965), Montague (1974), and their successors, maintain several key claims about the relationship between syntax and semantics:
-
-The autonomy of syntax - grammatical structure operates according to its own principles, independent of meaning
-
-Systematic mapping between syntax and semantics - grammatical structures systematically determine possible meanings
-
-Compositionality - the meaning of complex expressions is determined by their syntactic structure and the meanings of their parts
-
-These views have faced signiﬁcant challenges. Cognitive linguists like Langacker (2008) and Lakoff (1990) argue that grammar is inherently meaningful and emerges from general cognitive patterns. Construction grammarians (Goldberg, 2006) contend that form-meaning pairings are primitive and that abstract syntax is unnecessary. Both camps suggest that the classical view incorrectly separates form from meaning and posits unnecessary levels of structural abstraction.
-
-Evidence from Structural Processing
-
-Consider how LLMs handle sentences like "Colorless green ideas sleep furiously" or "The dog who the cat who the rat bit chased barked." Despite their semantic oddness or processing difficulty, LLMs can systematically (Futrell et al., 2019):
-
-Process their hierarchical structure independently of meaning
-
-Generate grammatically parallel sentences preserving structural relations
-
-Identify valid syntactic transformations regardless of semantic coherence
-
-This capability demonstrates:
-
-Processing of abstract structural relationships
-
-Independence of syntactic and semantic processing
-
-Systematic mapping between structure and possible interpretations
-
-The fact that LLMs can process structure independently of meaning, while maintaining systematic form-meaning mappings, suggests some separation of syntactic and semantic levels, even if implemented differently than in classical models (Hawkins et al., 2020).
-
-Convergent Paths to Structural Understanding
-
-Grammar Learning in Humans
-
-Human language acquisition appears to involve (Tomasello, 2003):
-
-Initial holistic learning of form-meaning pairs
-
-Gradual abstraction of structural patterns
-
-Development of separate but linked syntactic and semantic competencies
-
-Emergence of ability to process structure independently of meaning
-
-Structure Learning in AI Systems LLMs learn differently (Brown et al., 2020):
-
-Training on pure text data
-
-Massive parallel exposure
-
-No explicit structural rules
-
-Learning purely from distributional patterns
-
-Convergent Capabilities
-
-Despite these differences, both humans and LLMs develop similar abilities
-
-(McClelland et al., 2020):
-
-Processing of abstract structure
-
-Separation of form and meaning
-
-Systematic form-meaning mappings
-
-Compositional interpretation
-
-This convergence suggests these properties reﬂect fundamental features of
-
-language rather than artifacts of particular learning mechanisms (Bisk et al., 2020).
-
-Statistical Learning and Structural Knowledge
-
-Emergence of Abstract Structure
-
-The fact that LLMs develop abstract structural knowledge through statistical
-
-learning suggests that (Linzen et al., 2016):
-
-Structural abstraction need not be innate
-
-Statistical learning can give rise to systematic knowledge
-
-Form-meaning separation can emerge from usage patterns
-
-Implementation-Independent Insights
-
-LLMs demonstrate that key classical insights about syntax-semantics relations can be vindicated without commitment to speciﬁc claims about (Potts, 2019):
-
-Innate knowledge
-
-Classical computational architecture
-
-Particular formal representations
-
-Addressing Critics
-
-The Cognitive Grammar Challenge
-
-Cognitive grammarians argue that (Langacker, 2008):
-
-Grammar is inherently meaningful
-
-Abstract syntax is unnecessary
-
-Structural patterns emerge from meaning and use
-
-However, LLMs demonstrate (Tenney et al., 2019):
-
-Processing of structure independent of meaning
-
-Systematic structural generalizations
-
-Form-meaning mappings mediated by abstract structure
-
-Construction Grammar
-
-Construction grammarians contend that (Goldberg, 2006):
-
-Form-meaning pairs are primitive
-
-Abstract syntax is an unnecessary intermediary
-
-Structural patterns are learned directly from usage
-
-LLM evidence suggests (Manning et al., 2020):
-
-Abstract structural patterns emerge even from pure usage data
-
-These patterns operate semi-autonomously
-
-They systematically constrain interpretation
-
-Synthesizing the Evidence
-
-LLMs suggest a middle path (Bender & Koller, 2020):
-
-Abstract structure is real but emergent
-
-Syntax and semantics are separable but linked`
+our knowledge of (i) has nothing to do with other worlds. This shows that we know (i) to be true because we know of some fact in our world that coincides with the fact registered by (i). Which, in its turn, shows that other worlds have nothing to do with counterfactual truth. Which shows that LA is false.`
     },
     {
-      id: "chapter-10",
-      title: "From Organization to Generation: Rethinking Formalization in Light of AI",
-      content: `From Organization to Generation: Rethinking Formalization in Light of AI
+      id: "section-10",
+      title: "Section 10",
+      content: `7.0 Humeanism and probability statements
 
-Statistical learning can yield systematic knowledge
+In keeping with common sense, I believe that statements about the past confirm statements about the future and, more generally, that statements about the known confirm statements about the unknown.
 
-Implications for Grammatical Theory
+It is hard to reconcile this belief with Humeanism. David Lewis is the only Humean who has even come close to succeeding in showing Humeanism to be compatible with the presumption that statements about the known can confirm statements about the known. To understand his argument, we must make a few preliminary points about probability.
 
-The evidence suggests (Chowdhury & Linzen, 2021):
+Let’s suppose that:
 
-Some separation of syntax and semantics captures real features of language
+(BU) At time t, there are 10 balls in the urn. Nine are white. The other one is black. And, at t, there’s nothing in the urn besides these 10 balls. You know all this. But this is all you know that’s relevant to the probability of your pulling a white as opposed to black ball out of the urn.
 
-This separation can emerge from usage
+Even though BU isn’t analytic, and neither are the statements composing it, it does seem to be analytic that (“BB” stands for “black ball”):
 
-Classical insights about form-meaning relations can be preserved while
+(BB) given a single chance to pull a single ball out of the urn, the probability that you’ll remove a black ball from the urn is 1 in 10.
 
-abandoning speciﬁc claims about:
+That said, it seems obvious that, given BU, it is analytic that BB holds.
 
-Innateness
+But it isn’t analytic; it isn’t even true. Given only BU, you are no more entitled to think that you’ll withdraw a white ball than you are entitled to think that you’ll withdraw a black ball or a green ball or an iguana.
 
-Implementation
+It may be that, given BU along with some reasonable assumptions (e.g., that it isn’t a law of physics that white objects cannot be displaced or that, at time t, all white balls in urns turn into black balls or green balls or iguanas), BB is analytic.
 
-Formal representation
+But if any one of the parenthetical assumptions is false, you have no chance, given BU, of pulling a white ball out of the urn. Since these assumptions, though perhaps obvious, aren’t analytic, BB doesn’t analytically follow from BU. For reasons analogous to those just given:
 
-Conclusion
+(WB) Given BU, it’s analytic that if only one ball is selected (not physically removed from the urn—just selected) there’s a 90% chance that it’s white
 
-While LLMs process language differently than humans and learn through different mechanisms than those posited by classical theories, their capabilities provide surprising support for key classical distinctions in grammatical theory (Baroni, 2020). This suggests that while traditional views may need revision, their core insights about the relationship between form and meaning capture genuine features of language.
+is false if the word “selected” refers to anything that takes any time at all (e.g., a psychological act or a physical process). It is only if that word is taken in some totally atemporal sense that WB comes out true. But, thus taken, WB says only that nine out of 10 balls in the urn are white if nine out of them are white.
 
-References
+In general, when words like “probable” (and “probability,” etc.) refer to statistical probability, they must be taken in a strictly non-temporal sense. The statement:
 
-Baroni, M. (2020). Linguistic generalization and compositionality in modern artiﬁcial neural networks. *Philosophical Transactions of the Royal Society B*, 375(1791), 20190307.
+(*) given that, at time t, there are 10 apples in the barrel and only three oranges (and no other objects), your chances at time t* of selecting an orange are 3 in 13
 
-Bender, E. M., & Koller, A. (2020). Climbing towards NLU: On meaning, form, and understanding in the age of data. In *Proceedings of ACL 2020*.
+is false. What is true is:
 
-Bisk, Y., Holtzman, A., Thomason, J., Andreas, J., Bengio, Y., Chai, J., ... & Turian, J.
+(*1) given that, at time t, there are 10 apples in the barrel and only three oranges (and no other objects), you’re chances at time t of selecting an orange are 3 in 13,
 
-(2020). Experience grounds language. *arXiv preprint arXiv:2004.10151*.
+but only if the term “selecting” is used metaphorically. More precisely, (*1) is true only if it coincides with the trivial claim that, if 3 out of the 13 objects in the barrel is an orange, the ratio at that time of oranges to non-oranges is 3 to 13.
 
-Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., ... & Amodei,
+Of course, even a Humean can grant the truth of trivial probability statements, such as (*). So if, by some remote chance, it could be shown that non-trivial probability statements (e.g., given that, in the past, all metal has expanded when heated, it will probably continue to do so) could be identified with trivial ones, the Humean would be able to accommodate the presumption, so crucial to thought and scientific explanation, that non-trivial probability statements are correct. David Lewis makes a noble effort to do just this.
 
-D. (2020). Language models are few-shot learners. *arXiv preprint
+7.1 Why, for this reason, Humeanism can’t explain explanation
 
-arXiv:2005.14165*.
+Let’s start by describing the viewpoint of common sense. In saying that Smith will probably disgrace himself at his job interview, given that he drank an entire bottle of gin right before, you are saying that he all but guaranteed an unacceptable performance at the interview. In saying that Brown’s victory is probable, given that he drugged his opponent’s water, you’re saying that he all but necessitated his opponent’s defeat. In these contexts, the word “probably” doesn’t have the emptily statistical meaning borne by its homonym in statements like:
 
-Chomsky, N. (1957). *Syntactic structures*. Mouton.
+(NC) Given that better than nine out of 10 people don’t own a pogo stick, a person chosen at random probably won’t own one.
 
-Chomsky, N. (1965). *Aspects of the theory of syntax*. MIT Press.
+If common sense is right, statistical probability isn’t explanatory probability (even though statistical probability is sometimes a consequence of explanatory probability: other things being equal, explanatory probabilities are expressed by statistical probabilities; and it’s from this fact that the Humean conception of probability derives what little credibility it has).
 
-Chowdhury, S. A., & Linzen, T. (2021). Evaluating syntactic abilities of neural language models. *Annual Review of Linguistics*, 7, 389-409.
+The Humean denies all this, since he thinks that nothing makes anything happen. But this means that he has trouble accommodating the fact that anything can ever be explained. A world where nothing makes anything happen is one where nothing has any roots—where, no matter what the conditions are any outcome is just as likely as any other.
 
-Futrell, R., Wilcox, E., Morita, T., Qian, P., Ballesteros, M., & Levy, R. (2019). Neural language models as psycholinguistic subjects. *Language, Cognition and Neuroscience*, 34(10), 1187-1209.
+The Humean has three choices: (i) reject the presumption that some things can be explained; (ii) stop being a Humean, since Humeanism is inconsistent with this presumption; or (iii) try to reconcile Humeanism with this presumption. Obviously Humeans choose (iii).
 
-Goldberg, A. E. (2006). *Constructions at work: The nature of generalization in language*. Oxford University Press.
+They defend this choice by saying that, contrary to what we said a moment ago, the concepts expressed by words like “cause” and “probable” are of a strictly statistical kind. “Given E1, E2 is probable” means “most events of the same kind as E1 are accompanied by events of the same kind as E2.” And, as previously discussed, “E1 causes E2 to occur” means “given any event of the same kind as E1, there occurs an adjacent, subsequent event the same kind as E2.”
 
-Hawkins, J. A., Wexler, K., & Lepore, E. (2020). What can formal linguistics learn from
+The latter claim is a complete failure. As we saw in Section 5.2, there is no way to say what it is for events to be “of the same kind” as E1 or E2 that doesn’t render Hume’s theory of causality viciously circular. The very same argument mutatis mutandis holds in connection with the Humean theory of probability. But Lewis chooses to argue for this theory; and he does so very cleverly. So let’s hear him out.
 
-deep learning? *Linguistic Inquiry*, 51(4), 811-834.
+7.1.1 Lewis’ argument
 
-Lakoff, G. (1990). *Women, ﬁre, and dangerous things: What categories reveal about the mind*. University of Chicago Press.
+We’ve just seen that, even within a Humean framework, probability judgments are rational when they merely redescribe statistics—that, for example, (#) may be rationally accepted if it’s just a way of saying that, at a given time, one person out of two weighs more than 50 pounds. Probability judgments are irrational, given a Humean framework, when they involve extrapolations. Lewis’ metaphysical apparatus gives him a way of sidestepping this problem.
 
-Langacker, R. W. (2008). *Cognitive grammar: A basic introduction*. Oxford University Press.
+Bearing all of this in mind, let’s suppose that, up until time t, whenever a rock with a mass of m or more, moving with a velocity of v or more, that has collided with a window of thickness t or less, the window shattered upon impact. In that case, presumably, it’s reasonable to judge that, the next time such a rock strikes such a window, the window will shatter. The non-Lewisian Humean is stuck; he has no way to validate this presumption. The Lewisian isn’t stuck. Here’s what he says:
 
-Linzen, T., & Baroni, M. (2021). Syntactic structure from deep learning. *Annual
-
-Review of Linguistics*, 7, 195-212.
-
-Linzen, T., Dupoux, E., & Goldberg, Y. (2016). Assessing the ability of LSTMs to learn syntax-sensitive dependencies. *Transactions of the Association for Computational Linguistics*, 4, 521-535.
-
-Manning, C. D., Clark, K., Hewitt, J., Khandelwal, U., & Levy, O. (2020). Emergent linguistic structure in artiﬁcial neural networks trained by self-supervision. *PNAS*, 117(48), 30046-30054.
-
-McClelland, J. L., Hill, F., Rudolph, M., Baldridge, J., & Schütze, H. (2020). Placing
-
-language in an integrated understanding system. *PNAS*, 117(42), 25966-25974.
-
-Montague, R. (1974). *Formal philosophy: Selected papers of Richard Montague*. Yale University Press.
-
-Potts, C. (2019). A case for deep learning in semantics: Response to Pater.
-
-*Language*, 95(1), e115-e124.
-
-Tenney, I., Das, D., & Pavlick, E. (2019). BERT rediscovers the classical NLP pipeline.
-
-In *Proceedings of ACL 2019*.
-
-Tomasello, M. (2003). *Constructing a language: A usage-based theory of language acquisition*. Harvard University Press.
-
-How AI Vindicates the Alignment of Grammar and Logic: Evidence from Large Language Models for the Unity of Form
-
-Abstract: This paper argues that the demonstrated capabilities of large language models (LLMs) provide surprising empirical support for the alignment of grammatical and logical form (Chowdhury & Linzen, 2021). While philosophers have traditionally posited a divergence between grammatical and logical structure, LLMs' ability to make correct inferences without FOL-style logical forms suggests that grammatical structure itself guides valid reasoning (Manning et al., 2022). This indicates that the perceived misalignment between grammatical and logical form may be an artifact of our chosen formal systems rather than a feature of language itself.
-
-Introduction
-
-The distinction between logical and grammatical form has been a cornerstone of philosophical thinking about language since Frege (1892) and Russell (1905). This view maintains that:
-
-Sentences with similar grammatical forms can have different logical forms
-
-Understanding logical form is necessary for proper reasoning
-
-Surface grammar can mislead if not translated into proper logical form
-
-For example, philosophers argue that while "John snores" and "nobody snores" share grammatical form (subject-predicate), they differ in logical form (Montague, 1974):
-
-"John snores" → simple predication
-
-"nobody snores" → universal negative quantiﬁcation
-
-Evidence from AI Language Processing
-
-Direct Learning of Inferential Patterns
-
-Consider how LLMs handle quantiﬁed expressions (Brown et al., 2020):
-
-They correctly process "nobody snores" without:
-
-Translating to FOL
-
-Positing hidden logical form
-
-Being misled by surface grammar
-
-They make appropriate inferences:
-
-From "nobody snores" to "there are no snorers"
-
-Without positing entities named "nobody"
-
-Without explicit quantiﬁcational analysis
-
-They handle related expressions systematically:
-
-"everybody," "somebody," "no philosopher"
-
-Without diverging from grammatical structure
-
-While maintaining valid inference patterns
-
-The Non-Role of Traditional Logical Form
-
-Signiﬁcantly, LLMs achieve this without (Warstadt et al., 2020):
-
-FOL-style representations
-
-Explicit logical forms distinct from grammar
-
-Translation between grammatical and logical structures
-
-This suggests that the traditional view of logical form as necessary for valid inference may be mistaken.
-
-Toward a Uniﬁed Account
-
-A Class-Based Alternative
-
-Consider a logic where (Barwise & Cooper, 1981):
-
-All noun phrases denote classes:
-
-"John" → singleton class containing John
-
-"nobody" → maximal class containing no people
-
-"everybody" → class of all people
-
-Predication uniformly expresses class relations:
-
-"X snores" → relationship between X-class and snorer-class
-
-"John snores" → John-singleton overlaps snorer-class
-
-"nobody snores" → no-person-class doesn't overlap snorer-class
-
-This system:
-
-Preserves grammatical structure
-
-Licenses valid inferences
-
-Needs no translation to logical form
-
-Evidence from LLM Behavior
-
-LLMs appear to operate more like this uniﬁed system than traditional logical analysis (Linzen & Baroni, 2021):
-
-They process noun phrases uniformly
-
-They handle predication consistently
-
-They make valid inferences without transformation
-
-Implications for Traditional Views
-
-The Cognitive Status of Logical Form
-
-Traditional views face several challenges (Johnson-Laird, 2010):
-
-Logical form is cognitively inert:
-
-People reason without it
-
-LLMs function without it
-
-It plays no role in actual inference
-
-Logical form is constructed, not discovered:
-
-It requires prior understanding
-
-It systematizes rather than explains
-
-It follows rather than guides comprehension
-
-Logical form is system-relative:
-
-Different logics yield different forms
-
-No unique logical form exists
-
-Choice of representation is pragmatic
-
-The Positive Role of Grammar
-
-Evidence suggests grammar (Pullum & Scholz, 2019):
-
-Reliably guides inference
-
-Encodes logical relationships
-
-Supports sophisticated reasoning
-
-Learning and Emergence
-
-Statistical Pattern Learning
-
-LLMs develop their capabilities through (McClelland et al., 2020):
-
-Exposure to language use
-
-Pattern recognition
-
-Statistical learning
-
-This suggests that:
-
-Grammatical-logical alignment emerges naturally
-
-No explicit logical forms are needed
-
-Valid inference patterns can be learned directly
-
-Convergent Evidence`
+(LA): Let C1 be the class of worlds where, before time t, such windows shatter when struck by such rocks and where, after time t, such windows continued to shatter when struck by such rocks; and let C2 be the class of worlds where, before time t, such windows shatter when struck by such rocks and where, after time t, such windows didn’t shatter when struck by such rocks. C1 has more members than C2.`
     },
     {
-      id: "chapter-11",
+      id: "section-11",
       title: "Section 11",
-      content: `Both humans and LLMs (Lake & Murphy, 2021):
+      content: `For the non-Lewisian Humean, judgments about what is likely to happen next time are great leaps into the unknown. For the Lewisian Humean, such judgments merely redescribe what is already there. To say that next time such a collision occurs the window is likely to break is to say that there are more worlds where it does break than where it doesn’t. If it’s given that exactly one of the cards in the deck is a King of Spades, it follows trivially that, given an arbitrary card, it has a 1 in 52 chance of being a King of Spades. Our judgments about what will happen to windows in future collisions are equally trivial.
 
-Learn from usage patterns
+7.1.2 Why this analysis fails
 
-Make valid inferences without logical analysis
+LA is obviously a clever analysis. But it’s false, and it’s clear why. Any knowledge we have of what happens in other worlds after t will be at least as uncertain as our knowledge of what happens in our own world after t. There are two reasons for this. Any knowledge that we might have about anything in other worlds will be at least as uncertain as any knowledge that we have about anything in our own world. Moreover, any knowledge that we have of what happens after t in other worlds will be based on our knowledge, so far as we have any, of what happens after t in our world. So LA goes through only if it’s assumed, question-beggingly, that we know what will happen in our own world’s future.
 
-Follow grammatical structure reliably
+But there are deeper problems with LA. Here we must remember what Hume said about inductive inference:
 
-Addressing Objections
+(HA): Given only that such and such has happened, it can’t be assumed that such and such will continue to happen—unless it’s assumed, question-beggingly, that what has happened will continue to happen.
 
-The Traditional Challenge
+In general, given only that such and such is true of the known, it can’t be assumed that it also holds of the unknown—unless it’s assumed, question-beggingly, that the unknown resembles the known.
 
-Philosophers might object that (Davidson, 1984):
+An analogue of what HA shows concerning inductive knowledge holds with respect to knowledge of other worlds. Given only that, in other worlds, such and such happens after time t, it can’t be assumed that such and such happens after t in this world—unless it’s assumed, question-beggingly, that what holds in circumstances already known to us also holds in circumstances not yet known to us. So LA goes through only if it’s assumed, question-beggingly, that inductive inference works.
 
-Surface grammar can mislead
+One might object that
 
-Logical form is necessary for valid inference
+You (JMK) are missing the very point of LA. Supposing that there are 10 balls in the urn, and only one of them is white, the statement (“WB” is short for “white ball”):
 
-Translation to FOL reveals true structure However, evidence shows (Bender & Koller, 2020):
+(WB) the probability of an arbitrary one of them being white is 1 in 10
 
-Grammar rarely misleads in practice
+holds as a matter of definition and, therefore, can be affirmed without begging the question against HA. The beauty of LA is that it assimilates apparently non-innocuous probability judgments into the class of trivially true, totally innocuous probability judgments, such as WB. LA shows that:
 
-Valid inference occurs without logical form
+(UB) the probability that future unsupported objects will fall is extremely high, given that all such objects (apart from helium balloons, etc.) have fallen so far,
 
-FOL translation is unnecessary
+which is non-trivial and (in this context) objectionable, is in the same category as WB, which is trivial and unobjectionable.
 
-The Implementation Question
+This point exposes a confusion that has vitiated the efforts of epistemologists and philosophers of science for centuries. This confusion is of such importance that it deserves a section unto itself.
 
-Critics might ask (Pearl & Mackenzie, 2018):
+7.2 Statistical vs. explanatory probability and the solution to the lottery paradox
 
-How does grammar encode logical relations?
+The second word in WB is nothing more than a homonym of the second word in UB. In WB, the word “probability” has a purely statistical meaning. In UB, it has an explanatory meaning. Philosophers have tried to assimilate explanatory probability to statistical probability. And, while this may initially seem like good sense, it’s as misguided as trying to show that a bank (financial institution) is a certain kind of bank (river’s edge). This is made clear by the following paradox, commonly referred to as the “lottery paradox” (“LP,” for short):
 
-What mechanisms ensure valid inference?
+(LP) There’s a lottery. One million tickets are sold. There’s one winner. So given any one ticket, the probability of its losing are 999,999 in 1,000,000. You buy a ticket. Let x be this ticket. You know that (“LT” is short for “losing ticket”):
 
-How do patterns yield systematic understanding?
+(LT) the probability of ticket x’s losing are 999,999 in 1,000,000.
 
-The class-based approach suggests (Potts, 2019):
+But do you know that it’ll lose? No. It may even have been rational for you to buy the ticket. Given what you stand to lose by buying the ticket and given what you stand to gain in the remote chance that you win, it may have been in your interest to buy it, even after you take into account that the chances of your losing is 999,999 in 1,000,000. But this decision couldn’t possibly have been rational if you knew that your ticket would lose.
 
-Grammar directly reﬂects logical structure
+In general, there’s no knowledge where there isn’t certainty. If, given the information at your disposal, there is any chance, no matter how small, that P isn’t the case, then you don’t know P. We all know (or so let us suppose) that:
 
-Class relations ground valid inference
+(UB) the probability that future unsupported objects will fall is extremely high, given that such objects have fallen so far.
 
-Patterns yield systematic understanding through uniﬁed treatment
+Is there any chance that, all of a sudden, unsupported objects will no longer fall? Yes. (The statement “all of a sudden, unsupported objects will no longer fall” isn’t ruled out by the laws of logic. So it could, theoretically, be true.) Therefore, you don’t know that they won’t fall; and, by obvious extensions of this arguments, you don’t know anything about the future (apart from sterile trivialities; e.g., “whatever happens, happens”). The very concept of “probable” knowledge is incoherent. The merely probable is ipso facto not known. To know it to be 99.9999% likely that unsupported objects will continue to fall is to not know that they’ll fall.
 
-Implications for Semantic Theory This analysis suggests:
+The problem with LP is that it uses the word “probability” in an equivocal manner. All LT says is that there are one million tickets but only one winner. UB doesn’t say anything of the sort. UB doesn’t make a statistical point. It doesn’t say: “nine times out of ten, unsupported objects fall.” It doesn’t say anything at all like that. UB makes a point about the relative merits of two competing hypotheses, these being:
 
-Theoretical Implications (Peters & Westerståhl, 2006):
+(H1) unsupported objects will continue to fall
 
-Grammar and logic naturally align
+and
 
-Logical form is a construct, not a discovery
+(H2) unsupported objects will not continue to fall.
 
-Valid inference doesn't require logical translation
+UB is true if, given the data that we have, H1’ s being true would undermine the integrity of our belief system to a lesser degree than H2’ s being true. Given the information that we have right now (“SB” is short for “stilts beanie”):
 
-Methodological Implications (Partee, 2018):
-
-Study grammar as encoding logic
-
-Look for uniﬁed rather than divergent structures
-
-Consider alternatives to FOL-based analysis
-
-Practical Implications (Manning et al., 2022):
-
-Trust grammatical guidance
-
-Expect grammar-logic alignment
-
-Look for uniﬁed patterns
-
-Conclusion
-
-The evidence from LLMs suggests that the traditional distinction between grammatical and logical form may be artifacts of our chosen formal systems rather than features of language itself. A uniﬁed approach treating all noun phrases as class-denoting expressions and predication as expressing class relations better matches both human and AI language processing (Chowdhury & Linzen, 2021). This indicates that grammar itself may encode logical structure more directly than traditionally assumed.
-
-References
-
-Barwise, J., & Cooper, R. (1981). Generalized quantiﬁers and natural language.
-
-*Linguistics and Philosophy*, 4(2), 159-219.
-
-Bender, E. M., & Koller, A. (2020). Climbing towards NLU: On meaning, form, and understanding in the age of data. In *Proceedings of ACL 2020*.
-
-Brown, T. B., et al. (2020). Language models are few-shot learners. *arXiv preprint
-
-arXiv:2005.14165*.
-
-Chowdhury, S. A., & Linzen, T. (2021). Evaluating syntactic abilities of neural language models. *Annual Review of Linguistics*, 7, 389-409.
-
-Davidson, D. (1984). *Inquiries into truth and interpretation*. Oxford University Press.
-
-Frege, G. (1892). Über Sinn und Bedeutung. *Zeitschrift für Philosophie und
-
-philosophische Kritik*, 100, 25-50.
-
-Johnson-Laird, P. N. (2010). Mental models and human reasoning. *PNAS*, 107(43), 18243-18250.
-
-Lake, B. M., & Murphy, G. L. (2021). Word meaning in minds and machines.
-
-*Psychological Review*, 128(3), 509-539.
-
-Linzen, T., & Baroni, M. (2021). Syntactic structure from deep learning. *Annual
-
-Review of Linguistics*, 7, 195-212.
-
-Manning, C. D., et al. (2022). Emergent linguistic structure in artiﬁcial neural networks trained by self-supervision. *PNAS*, 119(30).
-
-McClelland, J. L., et al. (2020). Placing language in an integrated understanding
-
-system. *PNAS*, 117(42), 25966-25974.
-
-Montague, R. (1974). *Formal philosophy*. Yale University Press.
-
-Partee, B. H. (2018). *Formal semantics: Origins, issues, early impact*. The Baltic
-
-International Yearbook of Cognition, Logic and Communication.
-
-Pearl, J., & Mackenzie, D. (2018). *The book of why: The new science of cause and effect*. Basic Books.
-
-Peters, S., & Westerståhl, D. (2006). *Quantiﬁers in language and logic*. Oxford University Press.
-
-Potts, C. (2019). A case for deep learning in semantics. *Language*, 95(1), e115- e124.
-
-Pullum, G. K., & Scholz, B. C. (2019). Recursion and the inﬁnitude claim. In *The mathematics of language*. Springer.
-
-Russell, B. (1905). On denoting. *Mind*, 14(56), 479-493.
-
-Warstadt, A., et al. (2020). BLiMP: The benchmark of linguistic minimal pairs for
-
-English. *TACL*, 8, 377-392.
-
-The Cognitive Architecture of Music: New Insights from Artiﬁcial Intelligence
-
-Abstract: This paper examines how recent advances in artiﬁcial intelligence illuminate the cognitive foundations of music, suggesting that music represents a unique bridge between intellectual and sensory faculties. By studying how AI systems process and generate music, we gain insight into why humans create music and ﬁnd it beautiful despite its non-representational nature. The paper argues that music captures the essential cognitive components of physical problem-solving while stripping away its physical constraints, explaining both its universal appeal and its capacity to create transcendent experiences.
-
-Introduction
-
-Recent advances in artiﬁcial intelligence offer us unprecedented insight into the cognitive foundations of music (Chowning & Bristow, 2022). By studying how AI systems process and generate music, we can better understand both why humans create music and why we ﬁnd it beautiful (Briot et al., 2020). This understanding may ﬁnally help us address fundamental questions about music's nature that have long puzzled philosophers.
-
-The Mystery of Musical Beauty
-
-One of the most striking features of music is that we ﬁnd it beautiful despite its non- representational nature (Scruton, 1997). Unlike painting or sculpture, which can derive their beauty from depicting beautiful objects, music creates profound aesthetic experiences through abstract sound patterns alone. This presents a philosophical puzzle: how can pure abstraction generate such intense aesthetic pleasure?
-
-The answer appears to lie in music's mathematical character. As Leibniz observed, "music is mathematics for the non-mathematical" (Christensen, 2020). This is evident in everything from the precise ratios of percussion rhythms to the architectural complexity of Bach's fugues. Yet unlike pure mathematics, which we can only appreciate through abstract thought, music allows us to directly perceive mathematical relationships through our senses (Lerdahl & Jackendoff, 1983). When we listen to a Bach fugue, we are literally hearing mathematical structures that would otherwise only be accessible through equations and abstract reasoning.
-
-AI and the Cognitive Foundations of Music
-
-Modern AI systems that can generate music provide a crucial window into music's cognitive foundations (Huang et al., 2019). These systems typically employ the same fundamental architectures used for processing language and mathematics, suggesting that at a deep computational level, musical cognition shares important features with other forms of structured thought (Patel, 2010). These shared features include:
-
-Pattern recognition across multiple scales
-
-Processing of hierarchical structures
-
-Understanding of rule-based systems
-
-Maintenance of both local coherence and long-term dependencies
-
-This computational similarity helps explain why musical training often enhances other cognitive abilities and why musical thinking feels related to mathematical and linguistic thinking (Koelsch, 2020). More importantly, it suggests that musical cognition may be fundamentally similar to the cognition involved in solving practical problems.
-
-Music as Pure Problem-Solving
-
-Physical problem-solving, such as constructing shelter or tools, represents humanity's most fundamental form of cognitive engagement with the world (Clark, 2015). This activity is inherently mathematical, involving awareness of spatial
-
-relationships, forces, timing, and various quantitative relationships. It is also inherently perceptual, requiring constant sensory feedback and adjustment.
-
-Music appears to capture the essential cognitive components of physical problem-`
+(SB) there is only an extremely low probability that walking on stilts for an hour while wearing a beanie with a propeller on it is a foolproof cure for cancer.`
     },
     {
-      id: "chapter-12",
-      title: "The Chomskyan Challenge to Connectionism",
-      content: `The Chomskyan Challenge to Connectionism
+      id: "section-12",
+      title: "Section 12",
+      content: `Does SB say that better than nine cases of cancer out of 10 aren’t cured in this way? No. It doesn’t make any sort of statistical claim. SB is a claim, not about statistics, but about explanatory integrity. It says that more damage will be done to our belief system if it turns out that cancer can be cured in that way than if it turns out that it cannot. If, by some remote chance, cancer can be cured in that way, everything we “know” about medicine and pathology is false. But the damage wouldn’t end there. Our medical beliefs are rooted in general assumptions about the causal structure of the world. (For example, given the information that Smith has gone into anaphylactic shock whenever he’s eaten peanuts or anything with peanuts in it, even cutting-edge medical researchers will assume that Smith will go into anaphylactic shock if he eats peanuts that have been painted green. This assumption is rooted in generally held causal beliefs. No inside information is involved.) Were it found out that SB was false, many of the commonsense-based underpinnings of our medical beliefs would have to be reconsidered. But all of those beliefs remain intact if cancer cannot be cured in that way. It is improbable that walking on stilts (etc.) cures cancer to the extent that our current beliefs depend on its not being a cure. And it’s probable that walking on stilts (etc.) isn’t a cancer cure to the extent our beliefs depend on it.
 
-solving while stripping away its physical constraints and tedium (Levitin, 2006). When composing or performing music, we engage the same pattern-recognition and problem-solving circuits that evolved for practical survival tasks, but without the accompanying physical labor. There is no equivalent to sawing wood or hammering nails; instead, we get the pure cognitive satisfaction of structured problem-solving in a directly perceptual form.
+In general, P is probable to the extent that our beliefs depend on it, and improbable to the extent that they depend on its negation.
 
-The Unique Power of Musical Experience
+7.2.1 Two kinds of probability
 
-This framework helps explain music's distinctive character and power (Huron, 2006). Unlike philosophical or mathematical thinking, which provides intellectual satisfaction but remains abstract, music offers cognitive rewards in an immediate sensory form. Unlike physical construction, which provides sensory feedback but requires tedious physical labor, music offers pure cognitive engagement without physical constraints.
+Explanatory and statistical probability are different things. Counterstatistical events are innocuous, but counter-explanatory events are not. Smith rolls double-sixes five times in a row. Statistically unlikely—yes. Important—no. Must we change our belief system because of it? No. Need we reconsider our assumptions about the basic structure of the world? No. And it makes no difference whether it’s five double-sixes in a row or a billion. The improbable sometimes happens, and that’s the end of it. When it happens, we have a nice anecdote for cocktail parties; we don’t have a situation worthy of scientific scrutiny. But we do have such a situation if it turns out that Smith is using telekinetic powers to make the dice come up sixes. For, in that case, some deeply held convictions of ours have to be revised.
 
-This combination - cognitive satisfaction delivered through immediate sensory experience, without physical tedium - may explain music's particular emotional impact (Juslin & Västfjäll, 2008). We get the fundamental satisfaction of solving physical problems (our most basic form of cognitive reward) in a pure, unencumbered form. This makes music a unique bridge between our intellectual and sensory faculties, explaining both its universal appeal and its ability to create transcendent experiences.
+In describing Smith’s rolling double-sixes five times in a row as “improbable,” what one is saying is very different from what one would be saying in describing Smith’s having telekinetic powers as “improbable.” In the first case, one is affirming a mere statistical improbability. One is saying only that such things don’t often happen. In the second case, one isn’t saying anything of the sort. One is saying Smith’s having such powers is inconsistent with some fundamental beliefs of ours—with beliefs that, if jettisoned, would take a lot of other, obviously (or at least presumably) correct beliefs with them.
 
-Conclusion
+Given any event, there is a way of describing it that makes it improbable in the statistical sense. In fact, any given event, described at all precisely, has a statistical probability of vanishingly close to zero. I flip a coin. Nothing improbable about this. But it’s a safe bet that no coin has ever moved in exactly the way this one did after I flipped it. Described as a case of my flipping a coin, the event isn’t improbable at all. But that same event is extremely improbable if described as a case of an object’s moving in manner M, where M is the exact way that it did move. But even though nothing apart from that coin has ever moved in manner M, that coin’s doing so isn’t a matter that deserves the slightest scientific scrutiny. Its moving in that way is consistent with everything we know about the world, and there is therefore nothing to be explained. But there is something to be explained if Smith turns out to have telekinetic powers, since his having such powers is improbable in the explanatory sense. It’s irrelevant that it is also improbable in the statistical sense. Every event is improbable in the statistical sense.
 
-Artiﬁcial intelligence has provided us with new tools for understanding music's cognitive foundations (Herremans et al., 2017). By revealing the computational similarities between musical processing and other forms of structured thought, AI helps explain both music's mathematical character and its emotional power. Music emerges as a pure form of problem-solving cognition, stripped of physical constraints but preserved in sensory form. This understanding not only illuminates the nature of music but also suggests deep connections between our aesthetic experiences and the fundamental cognitive architectures that evolved for survival.
+My winning the lottery is improbable in the statistical sense, but not in the explanatory sense. And that’s why, before the winner is announced, we can’t say that we know it won’t win: my winning is consistent with everything we know about the world. My sprouting wings in the next 5 minutes is improbable in the explanatory sense. And that’s why we can say that we know it won’t happen. It’s inconsistent with everything (or much, at any rate) that we know about the world.
 
-References
+7.3 Grue: the problem of counterinduction
 
-Briot, J. P., Hadjeres, G., & Pachet, F. D. (2020). *Deep learning techniques for music generation*. Springer.
+A puzzle devised by Nelson Goodman will clarify, as well as support, what we’ve said (“GA” is short for “Goodman’s argument”):
 
-Chowning, J., & Bristow, D. (2022). *FM theory and applications: By musicians for musicians*. Stanford University Press.
+(GA): Let’s invent a new word: “grue,” to be defined as follows. Something is grue if it is green before Jan. 1, 2010, or blue thereafter. So a shirt that’s green on Oct. 12, 2007, is grue, as is a shirt that’s blue on Nov. 11, 2012. Let’s assume that, before Jan. 1. 2010, all emeralds have been green. (From now on, we’ll abbreviate “Jan. 1, 2010,” as “2010.”) In that case, all emeralds have been grue prior to 2010. Anything that is green-and-examined-before-2010 is also grue. So the fact that all emeralds examined before 2010 are green means that all emeralds examined before 2010 are grue. We are assuming for argument’s sake that, given the fact that all emeralds examined before 2010 were green, we are inductively warranted in believing that all emeralds examined after 2010 are green. By that logic, it follows that, given the fact that all emeralds examined before 2010 were grue, we are inductively warranted in believing that all emeralds examined after 2010 are grue. But anything examined after 2010 that is grue is blue, not green. So, given that all emeralds before 2010 were green, our inductive grounds for believing they’ll be blue after 2010 are as strong as our grounds that they’ll be green.
 
-Christensen, T. (2020). *The Cambridge history of Western music theory*. Cambridge University Press.
+The degree to which a given fact is statistically improbable depends on how it is described. Given some emerald x that was examined before 2010 and found to be green, “x is grue after 2010” is, from a strictly statistical viewpoint, equiprobable with “x is green after 2010” and also with “x is blue after 2010.” But that’s no cause for alarm. Statistical improbability is innocuous. It’s explanatory improbability that you have to worry about. But the explanatory probability of “x is green after 2010” dwarfs that of “x is grue after 2010” and, therefore, “x is blue after 2010.” The supposition that objects don’t change color (except under conditions that emeralds don’t satisfy, at least not in virtue of making it to 2010) is deeply embedded in scientific theory and also in the commonsense underpinning of scientific theory. If it’s wrong, then science is in serious trouble, and so is human knowledge in general.
 
-Clark, A. (2015). *Surﬁng uncertainty: Prediction, action, and the embodied mind*. Oxford University Press.
+In response to this, it will be said that:
 
-Herremans, D., Chuan, C. H., & Chew, E. (2017). A functional taxonomy of music generation systems. *ACM Computing Surveys*, 50(5), 1-30.
-
-Huang, C. Z. A., Vaswani, A., Uszkoreit, J., Shazeer, N., Simon, I., Hawthorne, C., ... & Eck, D. (2019). Music transformer: Generating music with long-term structure. *ICLR 2019*.
-
-Huron, D. (2006). *Sweet anticipation: Music and the psychology of expectation*. MIT Press.
-
-Juslin, P. N., & Västfjäll, D. (2008). Emotional responses to music: The need to
-
-consider underlying mechanisms. *Behavioral and Brain Sciences*, 31(5), 559-575. Koelsch, S. (2020). *The cognitive neuroscience of music*. Oxford University Press. Lerdahl, F., & Jackendoff, R. (1983). *A generative theory of tonal music*. MIT Press.
-
-Levitin, D. J. (2006). *This is your brain on music: The science of a human obsession*. Penguin.
-
-Patel, A. D. (2010). *Music, language, and the brain*. Oxford University Press.
-
-Scruton, R. (1997). *The aesthetics of music*. Oxford University Press.
-
-From Organization to Generation: Rethinking Formalization in Light of AI
-
-Abstract: This paper argues that artiﬁcial intelligence presents an unprecedented opportunity to formalize not just the products of discovery but the process of discovery itself. While traditional mathematical and logical formalizations primarily systematize pre-existing knowledge, studying how AI systems learn and make discoveries could help derive a genuine logic of discovery. The paper examines how this approach differs from traditional formalization and what it reveals about the nature of knowledge generation.
-
-Introduction
-
-The development of artiﬁcial intelligence presents us with an unprecedented opportunity: the chance to formalize not just the products of discovery, but the process of discovery itself (Langley et al., 1987). Throughout history, mathematicians and logicians have created formal systems to organize pre-existing knowledge - Euclid's axiomatization of geometry, Dedekind's formalization of arithmetic, and the logical systems of Boole, Frege, and Russell (Shapiro, 2000).
-
-However, these formalizations share two signiﬁcant limitations. First, they primarily systematize knowledge we already possess rather than generate new insights.
-
-Second, being recursive systems built from axioms and rules of inference, they can only make explicit what was already implicit in their starting points (Lakatos, 1976). Now, by studying how AI systems actually learn and make discoveries, we might be able to derive a different kind of formalization - a true logic of discovery that captures the generative processes of knowledge acquisition.
-
-The Nature and Limitations of Traditional Formalization
-
-Traditional formalizations are fundamentally recursive systems, built from axioms and rules of inference (Kleene, 1952). Their recursive nature reﬂects their primary function: organizing and making explicit knowledge that we already possess. When Euclid axiomatized geometry, he already understood geometric truths; his formalization provided a systematic way to arrange and derive this pre-existing knowledge (Mueller, 1981). Similarly, when logicians formalized basic inference patterns, they weren't discovering that "Jim is tall" entails "something is tall" -- they were systematizing relationships we already understood.
-
-Moreover, formal systems can sometimes actively impede the acquisition of new knowledge by prematurely ruling out meaningful concepts or blocking potentially fruitful lines of inquiry. Consider these examples:
-
-The Case of Inﬁnitesimals
-
-When developing calculus, Newton and Leibniz worked productively with inﬁnitesimals - quantities smaller than any positive number but greater than zero (Katz & Sherry, 2013). Later formalization of calculus with epsilon-delta proofs seemed to show that inﬁnitesimals were incoherent. However, this "proof" of their impossibility was too sweeping. In probability theory, for instance, the chance of selecting any speciﬁc real number from a continuous distribution must be greater than zero but smaller than any positive number - precisely an inﬁnitesimal probability. Abraham Robinson's later development of non-standard analysis showed that inﬁnitesimals could be rigorously formalized after all (Robinson, 1966).
-
-The Vector Space Example
-
-A more subtle example comes from linear algebra (MacLane, 1996). The standard formalization of vector spaces requires that they be closed under addition and scalar multiplication. This seemingly natural requirement actually obscures important mathematical structures. Consider the set of points in three-dimensional space with positive coordinates. This set has many vector-like properties and is crucial in applications from computer graphics to optimization theory, but it isn't technically a vector space because adding two vectors might take you outside the positive region (Bourbaki, 1989).
-
-The Continuous Function Case
-
-Early attempts to formalize the concept of continuous functions focused on the intuitive idea that you can draw them "without lifting your pencil." This led to the ε-δ deﬁnition, which became standard (Grabiner, 1981). However, this formalization obscured other meaningful types of continuity, such as functions that preserve adjacency relationships in discrete spaces or maintain connectivity in topological spaces.
-
-The Nature of Traditional Formalization The Euclidean Example`
+If GA is right, emeralds that “turn blue” at the beginning of 2010 don’t change color. They stay the same color—grue. And emeralds that “stay green” do change color, since they go from being grue to having some other color. (Or, to be more precise, emeralds do change color at the beginning of 2010—but only relative to what one set of color-terms, these being green, red, etc. But emeralds stay the same color relative to different color terms—grue, bleen, etc.)`
     },
     {
-      id: "chapter-13",
-      title: "AI and the Inadequacy of the Computational Theory of Mind",
-      content: `AI and the Inadequacy of the Computational Theory of Mind
+      id: "section-13",
+      title: "Section 13",
+      content: `This isn’t true. Pictures of green emeralds (taken before 2010) show them not to have the same color as blue things after 2010. Grueness and greenness are different properties. But they’re not different colors. Grueness isn’t a color at all—it’s a color-related property. Let’s say that x is a “squiangle” (rhymes with “triangle”) if it’s square-shaped before 2010 and triangle-shaped thereafter. If, for some reason, some object that was square before 2010 suddenly becomes a triangle, it’s obviously changed shape. It used to have four sides. Now it has three. And a “squiangular” object that is square-shaped after 2010 has started—in other words, an object that had four straight sides, etc., before 2010, and continued to have that shape—hasn’t changed shape; it hasn’t gone from being a “squiangle” to being a square. It’s stayed the same shape. The same goes for “grue.”
 
-Consider Euclid's Elements, perhaps the most inﬂuential formalization in mathematical history (Heath, 1956). Before Euclid, Greek mathematicians already knew that the angles of a triangle sum to 180 degrees, that the Pythagorean theorem held true, and that certain geometric constructions were possible. What Euclid
+7.4 Scientific explanation: Hempel’s theory
 
-provided was not these truths themselves, but rather a systematic organization showing how they could be derived from simpler principles.
+Let us now turn our attention to Carl Hempel’s important theory as to the nature of scientific explanation. Hempel’s theory is important because it is the clearest, purest expression of the Humean conviction that all probability is statistical probability and also because of the consequent fact that, given the enormously powerful hold of Humean ideas on methodological thought, all theories of explanation can be understood in terms of Hempel’s theory—either as versions of it or as reactions to it. Hempel’s theory is known as the “deductive nomological” account of explanation:
 
-Dedekind and Arithmetic
+(DN) To explain an event E is to show that its occurrence is a logical consequence of the statement formed by conjoining statements describing known natural laws with statements describing the conditions under which E occurred.
 
-Similarly, when Richard Dedekind formalized the natural numbers (Dedekind, 1888/1963), he wasn't teaching anyone to count. His axioms - including the crucial principle of mathematical induction - provided a rigorous foundation for arithmetic operations that humans had been performing for millennia (Sieg & Morris, 2018).
+I drop an otherwise unsupported object. The laws of physics being what they are, the object must fall, given the circumstances. And to explain that event is to identify known natural laws that, when conjoined with a correct description of the circumstances, entail that the object will fall.
 
-The Discovery Process in AI Systems
+7.4.1 Hempel’s analysis evaluated
 
-In contrast to these formal systems, AI approaches mathematical discovery in ways that more closely resemble original human discovery processes (Lake et al., 2017). Here's a detailed look at how AI systems actually learn and discover mathematical patterns:
+What is meant by the term “law”? The most obvious answer is that a law is what is described by any true universal generalization—that is, by any statement of the form “all phi’s are psi’s.” (As we’ll see in a moment, this is not the answer that Hempel gives. But the problems with the answer that Hempel does give are to be understood in terms of the problems with this answer.) If the word “law” is taken in this way, DN has the consequence that the following counts as an “explanation” of the fact that the pencil on my desk is yellow (“NE” is short for “non-explanation”):
 
-Pattern Recognition and Generalization
+Premise #1 (description of the relevant natural law): Everything is such that it’s either yellow or it isn’t a pencil on JMK’s desk.
 
-When learning geometry, an AI system might (Marcus, 2020):
+Premise #2 (description of initial conditions): x is a pencil on JMK’s desk.
 
-Process thousands of triangle images, building up an understanding of triangularity
+Conclusion (thing being explained): x is yellow.
 
-Notice invariant properties
+But NE isn’t an explanation of the fact that my pencil is yellow. The problem, of course, is that:
 
-Recognize patterns of relationship
+(YP) everything is such that it’s either yellow or it isn’t a pencil on JMK’s desk
 
-Generate hypotheses about general principles from speciﬁc cases Relational Learning and Constraint Discovery
+doesn’t express a natural law. But why not?
 
-AI systems build understanding through (Pearl & Mackenzie, 2018):
+Because, says Hempel, it doesn’t support counterfactuals. The statement:
 
-Identifying dependencies between variables
+(ME) metal expands when heated
 
-Recognizing boundary conditions and constraints
+expresses a law of nature because a piece of metal that isn’t being heated would expand if it were heated. Nothing comparable holds of YP. Given an arbitrary pencil, YP doesn’t entail that it would be yellow if it were on my desk. In general, says Hempel, laws are expressed by universal generalizations that support counterfactuals.
 
-Building predictive models
+Hempel is surely right that a statement must support counterfactuals if it is to express a natural law. But DN collapses if laws are understood in this way. Let m be some unheated metal object. Why is it that m would expand if it were heated? Because, the laws of nature being what they are, heating m would cause it to expand. So the fact that m would expand if heated is to be understood in terms of the fact that ME expresses a natural law.
 
-Detecting invariant relationships across transformations Hierarchical Understanding
+Remember what we said earlier about counterfactuals: they are thinly veiled causal statements. “Smith would be alive if he hadn’t jumped” means: “jumping is what caused the death of an otherwise unthreatened Smith.” So far as that causal claim is warranted, it is because there is known to be a law that, given the circumstances, demanded Smith’s death. The counterfactual claim is to be understood in terms of a causal claim, and the causal claim is to be understood in terms of a statement describing a natural law. DN thus becomes viciously circular if “law” is defined as “what is expressed by a counterfactual-supporting universal generalization.”
 
-AI systems develop mathematical knowledge in layers (Tenenbaum et al., 2011):
+Causal claims are themselves explanations. In being told that lung cancer is what led to Smith’s death, I’m being given an explanation, albeit an incomplete one, as to why he died. Counterfactuals, as we know, are identical with causal claims. It is only where explanations are already available that counterfactual claims are warranted.
 
-Basic Pattern Recognition
+By the same token, if we don’t know that it was arsenic consumption that killed Smith—or, if not Smith, then somebody else—we have no basis for affirming the counterfactual that Jones, who isn’t consuming arsenic, would die were he to do so.
 
-First-Order Generalizations
+Thus, we are warranted in affirming counterfactuals only where we already have explanations. So to understand the concept of law in terms of the concept of counterfactual truth is to understand the law in terms of the concept of explanation. Thus, if laws are understood in this way, DN is analyzing the concept of explanation in terms of itself.
 
-Higher-Order Principles
+So long as the concept of law is understood in terms of the concept of explanation, DN is viciously circular. Is there some other way to understand the concept of law? This question exposes a serious problem with DN. Hume tried to show that laws are mere concomitances. He denied the existence of causal ties; so he couldn’t take laws to be descriptions of such ties. And he therefore couldn’t take “metal expands when heated” to describe the connection that we presume to hold between x’s being heated metal and x’s expanding. He had only one option: the law isn’t some structure or metaphysical glue underlying the fact that the property of being heated metal is always found in conjunction with the property of expanding; the law is that regularity. Laws are the regularities that non-Humeans typically regard as their expressions.
 
-Meta-Level Understanding References
+The advocate of DN is forced to take this position. So long as he thinks of laws as being given by statements that describe structures of some kind—the structures that are manifested by regularities—the advocate of DN is analyzing the explanation in terms of itself. For it isn’t until there are explanations that there can be any good reason to posit such structures. The structure is posited to validate preexisting explanations. Which makes it viciously circular to understand laws in terms of causality. Which, in turn, makes it viciously circular to understand laws in terms of counterfactual truth, given that counterfactual truths are to be understood in terms of causality. If his position is to be free of such circularity, the advocate of DN must take laws to be mere concomitances. In his view, the law that all metal expands when heated is the regularity that, in the eyes of a non-Humean, merely expresses that law. In general, for the advocate of DN, laws are regularities—nothing more.
 
-Bourbaki, N. (1989). *Elements of mathematics: Algebra I*. Springer-Verlag.
-
-Dedekind, R. (1963). *Essays on the theory of numbers* (W. W. Beman, Trans.).
-
-Dover. (Original work published 1888)
-
-Grabiner, J. V. (1981). *The origins of Cauchy's rigorous calculus*. MIT Press.
-
-Heath, T. L. (1956). *The thirteen books of Euclid's Elements*. Dover.
-
-Katz, M., & Sherry, D. (2013). Leibniz's inﬁnitesimals: Their ﬁctionality, their modern implementations, and their foes from Berkeley to Russell and beyond. *Erkenntnis*, 78(3), 571-625.
-
-Kleene, S. C. (1952). *Introduction to metamathematics*. North-Holland.
-
-Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building machines that learn and think like people. *Behavioral and Brain Sciences*, 40, E253.
-
-Lakatos, I. (1976). *Proofs and refutations: The logic of mathematical discovery*. Cambridge University Press.
-
-Langley, P., Simon, H. A., Bradshaw, G. L., & Zytkow, J. M. (1987). *Scientiﬁc
-
-discovery: Computational explorations of the creative processes*. MIT Press. MacLane, S. (1996). *Categories for the working mathematician*. Springer.
-
-Marcus, G. (2020). *The next decade in AI: Four steps towards robust artiﬁcial
-
-intelligence*. arXiv preprint arXiv:2002.06177.
-
-Mueller, I. (1981). *Philosophy of mathematics and deductive structure in Euclid's Elements*. MIT Press.
-
-Pearl, J., & Mackenzie, D. (2018). *The book of why: The new science of cause and effect*. Basic Books.
-
-Robinson, A. (1966). *Non-standard analysis*. North-Holland.
-
-Shapiro, S. (2000). *Thinking about mathematics: The philosophy of mathematics*. Oxford University Press.
-
-Sieg, W., & Morris, R. (2018). Dedekind's structuralism: Creating concepts and deriving theorems. In E. H. Reck (Ed.), *Logic, philosophy of mathematics, and their history: Essays in honor of W.W. Tait* (pp. 251-301). College Publications.
-
-Tenenbaum, J. B., Kemp, C., Griffiths, T. L., & Goodman, N. D. (2011). How to grow a
-
-mind: Statistics, structure, and abstraction. *Science*, 331(6022), 1279-1285.
-
-AI Learning and the Gettier Problem: A Solution Through Artiﬁcial Intelligence Abstract: This paper proposes a novel solution to the Gettier problem by examining
-
-how artiﬁcial intelligence systems acquire and validate knowledge. By analyzing how AI systems learn to distinguish reliable from unreliable patterns, we demonstrate that knowledge requires more than justiﬁed true belief—it demands justiﬁcation that functions as a proper conduit between reality and belief. Through parallel analysis of classic Gettier cases and their AI analogues in pattern recognition, time-telling, classiﬁcation, and prediction tasks, we show how AI systems naturally evolve away from unreliable justiﬁcatory patterns that produce Gettier-like situations toward more robust knowledge representations. Additionally, we argue that the neural architecture of AI systems supports a coherentist rather than foundationalist theory of knowledge, suggesting that both human and artiﬁcial knowledge are best understood as interconnected webs rather than hierarchical structures. This computational perspective not only offers a fresh approach to
-
-resolving the Gettier problem but also provides insights into the fundamental nature
-
-of knowledge acquisition and validation in both artiﬁcial and human minds.
-
-Introduction
-
-This essay proposes a solution to the Gettier problem by examining how artiﬁcial intelligence systems acquire and validate knowledge (Marcus, 2020). The way AI systems learn to distinguish reliable from unreliable patterns supports a particular solution to the Gettier problem: that knowledge requires not just justiﬁed true belief, but justiﬁcation that serves as a proper conduit between reality and belief (Ichikawa & Steup, 2018). Moreover, the neural architecture of AI systems aligns with a coherentist rather than foundationalist theory of knowledge, suggesting that both human and artiﬁcial knowledge are best understood as interconnected webs rather than hierarchical structures built on foundations (Clark, 2015).
-
-The Traditional Analysis of Knowledge
-
-Traditionally, philosophers have held that knowledge is justiﬁed true belief (Ayer, 1956). This analysis seems intuitively correct. Consider Sarah, who believes there's a cat in her garden because she sees one there. Here we have all three elements: (1) belief (Sarah believes there's a cat), (2) truth (there is indeed a cat), and (3) justiﬁcation (Sarah sees it). The justiﬁed true belief analysis seems to capture what distinguishes knowledge from mere true belief (lucky guesses) or mere justiﬁed belief (reasonable but mistaken conclusions).
-
-The Gettier Challenge
-
-Edmund Gettier (1963) showed that justiﬁed true belief isn't sufficient for knowledge. Consider these cases:
-
-The Broken Clock Case
-
-John looks at his normally reliable clock, which shows 3:00 PM. Based on this, he believes it's 3:00 PM. The belief is true (it is indeed 3:00 PM) and justiﬁed (checking a reliable clock is good justiﬁcation). However, unbeknownst to John, the clock is broken and happened to stop exactly 12 hours ago. His true, justiﬁed belief isn't knowledge because its truth is accidentally related to its justiﬁcation (Goldman, 1967).
-
-The Job Candidate Case
-
-Smith has strong evidence that Jones will get a job and that Jones has ten coins in their pocket. Smith therefore concludes that "the person who will get the job has ten coins in their pocket." As it happens, Smith himself gets the job, and Smith (unknowingly) also has ten coins in his pocket. Smith's belief is true and justiﬁed but isn't knowledge because the justiﬁcation ﬂows through false premises about Jones (Zagzebski, 1994).
-
-The Sheep in the Field Case
-
-A farmer looks at a ﬁeld and sees what appears to be a sheep. She forms the belief "there is a sheep in the ﬁeld." Her belief is justiﬁed (she sees what looks like a sheep) and true (there is indeed a sheep in the ﬁeld), but unknown to her, what she's
-
-seeing is actually a dog that looks like a sheep. The actual sheep is hidden behind a`
+But in that case, any true universal generalization expresses a law. YP (“everything is such that it’s either yellow or it isn’t a pencil on JMK’s desk”) describes a regularity. It correctly states that nothing has the property of being a pencil on JMK’s desk on March 11, 2009, unless it also has the property of being yellow. But it doesn’t express a law.`
     },
     {
-      id: "chapter-14",
-      title: "Rethinking Mind: Neural Architecture, Intelligence, and the Limits of Computational Theory",
-      content: `Rethinking Mind: Neural Architecture, Intelligence, and the Limits of Computational Theory
+      id: "section-14",
+      title: "Section 14",
+      content: `If laws are identified with regularities, as opposed to the structures that (so non-Humeans think) underlie them, then DN ends up having the same problems as Hume’s analysis of causation. People often know what caused what, even though they couldn’t for the life of them identify the relevant generalizations. It often happens that, in order to identify the relevant generalization, one must know what caused and what—that one must already have an explanation of the event in question, if only a crude one, if one is to identify the relevant generalization. Jones wants to know why the car blew up. He thinks about the sequence of events that he just witnessed. Smith got into his car and turned the key in the ignition; the engine turned over; a moment later the car exploded. If Smith falsely believes that Brown used his telekinetic powers to blow up the car, Smith’s search for covering laws will be futile. It is only if Smith does have a correct explanation, if only an extremely low-resolution one, that he can even begin to search in a meaningful way for the relevant law.
 
-bush (Chisholm, 1966).
+Laws are hyper-explanations. (In this context, “law” and “statement that expresses a law” are used interchangeably.) They are explanations of the explanations. First there are the anomic explanations. (“Nomic” means “involving or having to do with natural law.” “Anomic” means “not involving natural law.”) The explanations that we come up with in everyday life are anomic—”heating it caused it to expand,” “falling caused him to break his leg,” “drinking arsenic caused him to die,” “being made of pinewood caused it to float when placed in water.” The laws explain these explanations. “There is an underlying structure that guarantees that a thing will expand if it’s made of metal that is being heated/that a person will break his leg as a result of such and such a fall/that a person dies if he consumes arsenic/that a thing floats if it’s pinewood in water.” Hume and Hempel believe that the event is to be explained in terms of the law; they believe that laws are logically prior to events. The events are to be understood in terms of the laws. But it’s the other way around. To be sure, once the law is in place, new and better explanations are possible. But those higher-level explanations stand on the shoulders of lower-level ones that model the data without the help of statements describing laws. Hume and Hempel believe that it is on the basis of their knowledge of laws that people explain events. It’s the other way around. People already have explanations—albeit low-level, low-resolution ones—of the phenomena; and on that basis they posit the existence of laws. Hypotheses concerning laws are distillations of existing, low-level explanations.
 
-The Clear Liquid Case
+In conclusion, DN is viciously circular and is therefore a failure.
 
-Tom has a rule of thumb that "clear liquids are safe to drink." Based on this, he believes a glass of water is safe. His belief is true and justiﬁed by his rule, but his justiﬁcation isn't knowledge-producing - it would equally justify drinking vodka or clear poison (Sosa, 2007).
+7.5 Explaining explanation
 
-A Solution to the Gettier Problem
+One principle always underlies the search for answers (here I am referring exclusively to attempts to answer empirical questions—questions concerning the spatiotemporal):
 
-These cases reveal that knowledge requires more than justiﬁed true belief - it requires justiﬁcation that serves as a proper conduit between reality and belief (Dretske, 1981). When justiﬁcation involves false premises or unreliable rules, this conduit is severed. The key insight is that such justiﬁcation isn't scalable - it may work in one case but fails systematically when applied more broadly.
+(MC) causal anomalies must be minimized.
 
-Consider the broken clock case: John's belief is correct this time, but because his justiﬁcation involves a falsehood ("the clock works properly"), it isn't scalable. If John relies on this clock again, he'll likely be wrong. The falsehood in his justiﬁcation means it isn't tracking reality reliably (Nozick, 1981).
+Everything will be explained when and only when it is known, for any given state of affairs, what caused that state of affairs to obtain. If you know all the causes, you know all the explanations.
 
-How AI Generates Knowledge
+“But surely that isn’t true,” it will be said. “I can know what killed Tim (he ate fish), but not know how it did so. (Was the fish rotten? Was it poisoned? Was Tim allergic to fish?)” Yes, but knowledge of the how is knowledge of the what. How-knowledge is high-resolution what-knowledge. If all you know about the cause of Tim’s death was that it was brought on by his eating fish, then you don’t really know what caused his death. Your not knowing the “how” consists in your not knowing the specific mechanisms involved; and your not knowing those mechanisms consists in your not knowing the “what.”
 
-Artiﬁcial intelligence systems face analogous challenges in developing reliable knowledge representations (Lake et al., 2017). Let's examine how AI handles situations parallel to each Gettier case:
+That having been settled, let us turn to the question: how are causal anomalies minimized? The answer:
 
-Clock Case Analogue
+(ED) the elimination of causal anomalies consists in the elimination of discontinuities.
 
-An AI system learning to tell time might initially rely on simple visual pattern matching (He et al., 2016):
+You see a red ball roll in one end of a tunnel with opaque walls A moment later, you see a similar ball roll out the other end. Given this information, it is natural to suppose that
 
-Initial phase: Successfully reads "3:00" from images by pattern-matching digits
+(H1) the ball you saw entering the tunnel rolled from one end of it to the other and then exited it.
 
-Gettier moment: Correctly reads time from a broken clock image
+It’s a theoretical possibility that H1 isn’t the right explanation. Maybe what you saw is part of a magic-trick. But other things being equal, H1 is almost certainly correct. And even if it isn’t correct, it’s obviously a very reasonable hypothesis. The reason is that it eliminates the discontinuities in the events that you observed by supplementing them with events that you did not observe. Your observations tell you that some ball was instantaneously annihilated and that some other ball instantaneously popped into existence a few feet away. But if H1 is correct, none of these apparent discontinuities is an actual discontinuity. At least part of what makes H1 a good hypothesis is that, to the extent that it’s correct, reality is continuous. This suggests that to explain is to eliminate discontinuities. Explanation is discontinuity-elimination.
 
-Resolution: Learns to integrate multiple features (digit positions, hand movements, digital updates)
+In response to this, it will be said that:
 
-Key development: Builds scalable pattern recognition that tracks real time rather than mere appearances
+(OH) We can use your own example to prove that, contrary to what you are alleging, explanation is not the same thing as discontinuity-elimination. A ball rolls into one end of a tunnel and a similar ball rolls out the other. But the second ball isn’t identical with the first. The first was obliterated the moment it was completely inside the tunnel. At that instant, an iguana suddenly materialized in the place previously occupied by the ball. That iguana ran from one end of the tunnel. But just before it would have emerged from the other end of the tunnel, the iguana hit a force field. Because of that collision, the iguana turned into a ball just like the one that entered the tunnel and, in addition, that ball rolled out of the tunnel.
 
-Job Prediction Analogue
+Let H2 be this hypothesis. H2 eliminates each of the discontinuities eliminated by H1. But whereas H1 is a good hypothesis, H2 is rubbish. So you’re wrong: to explain is not to eliminate discontinuities.
 
-An AI system predicting job placements might face similar issues (Pearl &
+OH is misguided. Supposing that H2 is correct, a red ball suddenly vanishes and is replaced with an iguana that, although continuous with the ball in respect of its position, is discontinuous with it in respect of its morphological, chromatic, and chemical properties; and, a moment later, that iguana suddenly vanishes and is replaced with a ball that, although continuous with the iguana in respect of its position, is discontinuous with it in respect of its shape, color, and chemical properties. Thus, merely H2 replaces observed discontinuities unobserved discontinuities. H1 doesn’t posit any of the discontinuities posited by H2. So contrary to what OH says, there are many discontinuities that H1 eliminates that H2 fails to eliminate. Moreover, there discontinuities that H2 creates that H1 does not create. These facts are not only consistent with, but strongly support, our thesis that explanation is discontinuity-elimination.
 
-Mackenzie, 2018):
+That said, there is a gap in our defense of that thesis:
 
-Initial phase: Learns correlations between candidate features and outcomes
+(OH*) Clearly erroneous hypotheses can do just as good a job as correct ones of eliminating discontinuities. Here is an example. You see a ball roll into an opaque tunnel. Immediately upon entering the tunnel, the ball quickly but continuously turns into an iguana. The iguana runs to the other end
 
-Gettier moment: Makes correct prediction based on spurious correlation
+of the tunnel. Once at the other end, the iguana quickly but continuously turns back into a ball; and that ball rolls out the other end of the tunnel.
 
-Resolution: Develops more sophisticated model incorporating causal relationships
-
-Key development: Distinguishes reliable predictive patterns from accidental correlations
-
-Sheep Recognition Analogue
-
-An image classiﬁcation system must learn robust feature detection (LeCun et al.,
-
-2015):
-
-Initial phase: Classiﬁes "sheep" based on simple features (white, ﬂuffy)
-
-Gettier moment: Correctly classiﬁes sheep image while looking at a similar-looking dog
-
-Resolution: Learns to integrate multiple features (body structure, face shape, movement patterns)
-
-Key development: Builds reliable classiﬁcation based on essential rather than superﬁcial features
-
-Clear Liquid Analogue
-
-A system learning to classify safe substances (Tenenbaum et al., 2011):
-
-Initial phase: Classiﬁes based on visual transparency
-
-Gettier moment: Correctly classiﬁes water as safe based only on clarity
-
-Resolution: Learns to integrate multiple properties (chemical composition,
-
-context)
-
-Key development: Develops scalable classiﬁcation methods based on relevant properties
-
-AI Learning Validates the Proposed Solution
-
-The way AI systems evolve toward reliable knowledge representations supports our solution to the Gettier problem (McClelland et al., 2020). In each case, the system must develop justiﬁcatory patterns that:
-
-Track reality rather than superﬁcial appearances
-
-Scale reliably across different situations
-
-Integrate with other knowledge patterns
-
-Connect beliefs (outputs) to reality through reliable pathways
-
-When AI systems produce correct outputs through unreliable patterns - analogous to Gettier cases - these patterns tend to be revised or abandoned precisely because they aren't scalable. This mirrors our analysis that knowledge requires justiﬁcation that serves as a reliable conduit to reality.
-
-AI and the Coherentist View
-
-The architecture of AI systems aligns naturally with coherentism rather than foundationalism (Clark, 2015). Neural networks don't build knowledge from basic, self-evident truths (as Descartes proposed) or from simple sense-data (as Russell suggested). Instead, they develop interconnected networks of mutual support, much like the "web of belief" described by Quine and Ullian (1970).
-
-This aligns with Wittgenstein's insight in "On Certainty" that justiﬁcation is inherently holistic (Williams, 2001). In AI systems, "knowledge" emerges from patterns of activation across interconnected nodes, with each node's contribution depending on its connections to others. The success of this approach suggests that
-
-coherentism might better capture the nature of knowledge, whether in artiﬁcial or human minds.
-
-Conclusion
-
-Examining how AI systems learn provides valuable insight into the Gettier problem (Buckner, 2019). It suggests that knowledge requires justiﬁcation that serves as a proper, scalable conduit between reality and belief, existing within a coherent web rather than a foundational structure. The parallel challenges faced by AI systems in developing reliable knowledge representations help explain both why Gettier cases fail to be knowledge and how genuine knowledge develops. Understanding how artiﬁcial minds learn thus illuminates the nature of knowledge itself.
-
-References
-
-Ayer, A. J. (1956). *The problem of knowledge*. Penguin.
-
-Buckner, C. (2019). Deep learning: A philosophical introduction. *Philosophy
-
-Compass*, 14(10), e12625.
-
-Chisholm, R. M. (1966). *Theory of knowledge*. Prentice-Hall.
-
-Clark, A. (2015). *Surﬁng uncertainty: Prediction, action, and the embodied mind*. Oxford University Press.
-
-Dretske, F. I. (1981). *Knowledge and the ﬂow of information*. MIT Press.
-
-Gettier, E. L. (1963). Is justiﬁed true belief knowledge? *Analysis*, 23(6), 121-123.
-
-Goldman, A. I. (1967). A causal theory of knowing. *The Journal of Philosophy*,
-
-64(12), 357-372.
-
-He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. *CVPR 2016*.
-
-Ichikawa, J. J., & Steup, M. (2018). The analysis of knowledge. In *The Stanford Encyclopedia of Philosophy*.
-
-Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building
-
-machines that learn and think like people. *Behavioral and Brain Sciences*, 40.
-
-LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. *Nature*, 521(7553), 436- 444.
-
-Marcus, G. (2020). The next decade in AI: Four steps towards robust artiﬁcial
-
-intelligence. *arXiv:2002.06177*.
-
-McClelland, J. L., Hill, F., Rudolph, M., Baldridge, J., & Schütze, H. (2020). Placing language in an integrated understanding system. *PNAS*, 117(42).
-
-Nozick, R. (1981). *Philosophical explanations*. Harvard University Press.
-
-Pearl, J., & Mackenzie, D. (2018). *The book of why: The new science of cause and effect*. Basic Books.
-
-Quine, W. V. O., & Ullian, J. S. (1970). *The web of belief*. Random House.
-
-Sosa, E. (2007). *A virtue epistemology: Apt belief and reﬂective knowledge*. Oxford University Press.
-
-Tenenbaum, J. B., Kemp, C., Griffiths, T. L., & Goodman, N. D. (2011). How to grow a
-
-mind: Statistics, structure, and abstraction. *Science*, 331(6022), 1279-1285.
-
-Williams, M. (2001). *Problems of knowledge: A critical introduction to epistemology*. Oxford University Press.
-
-Zagzebski, L. (1994). The inescapability of Gettier problems. *The Philosophical Quarterly*, 44(174), 65-73.
-
-Reconciling Universal Grammar with Connectionism: A Neural Architecture Approach
-
-The Chomskyan Challenge to Connectionism
-
-Abstract: This paper addresses the apparent conﬂict between Chomsky's theory of Universal Grammar and connectionist approaches to cognition. While Universal Grammar seems to require explicit rules and discrete computations, we argue that its key insights can be preserved by reconceptualizing universal grammar as constraints embedded in neural architecture. This reconciliation maintains the explanatory power of Chomsky's theory while aligning it with contemporary understanding of neural processing.
-
-Introduction`
+Let H3 be this hypothesis. Even though it’s obviously unacceptable, H3 does as good a job of eliminating discontinuities as H1. Thus, contrary to what you are saying, discontinuity-elimination cannot be the essence of explanation.`
     },
     {
-      id: "chapter-15",
+      id: "section-15",
       title: "Section 15",
-      content: `Noam Chomsky's theory of Universal Grammar (UG) presents what appears to be a
+      content: `Contrary to what OH* alleges, H3 does not do as good a job as H1 of eliminating discontinuities. First of all, even though it seems, at least initially, to do as good a job as H1 of eliminating spatiotemporal discontinuities, H3 creates a number of theoretical discontinuities that H1 does not create. There is no independent evidence that balls turn into iguanas or vice versa. So, in supposing that H3 is correct, we’re supposing either (i) that the physical laws governing this one situation are very different from those governing other situations or (ii) that the observational data that we’ve had thus far, which strongly suggests that iguanas don’t turn into balls or vice versa, is very misleading as to the nature of reality. If (i) is the case, the laws of nature, and therefore the very structure of reality, had to undergo an abrupt and unprecedented change in order for the changes described by H3 to be possible. (And given the reasonable, though debatable (not to mention vague), supposition that the laws of nature are veritable spatiotemporal structures, it follows that H3 fails to eliminate discontinuities in a particularly egregious way.) If (ii) is the case, there is so little conformity between the data of observation and the structure of reality that we have no good reason to expect any of our observation-based beliefs, including our belief in (ii) itself, to be correct. Given obvious extensions of these points, it’s clear that H2 creates similar theoretical discontinuities.
 
-signiﬁcant challenge to connectionist approaches to cognition (Chomsky, 1995). Chomsky argues convincingly that all human languages share deep structural similarities that cannot be explained by chance or cultural transmission alone. His explanation—that humans possess an innate universal grammar that shapes language acquisition—seems to align naturally with the Computational Theory of Mind (CTM), which views cognitive processes as rule-based manipulations of discrete symbols (Fodor, 1975).
+But H1 doesn’t have any of these problems. It doesn’t create any of the theoretical (or spatiotemporal) discontinuities that either H2 or H3 creates, and it eliminates each of the discontinuities eliminated by either. All of which suggests that, just as we proposed, discontinuity-elimination is the essence of explanation.
 
-This apparent alignment stems from how UG is traditionally conceived: as a set of explicit rules or principles that the brain applies step-by-step when processing linguistic input (Pinker, 1994). Such a view suggests that language learning and comprehension involve discrete computational processes, much like a computer program executing a series of well-deﬁned operations. This seems at odds with connectionist models, which emphasize continuous, parallel processing through networks of weighted connections rather than sequential rule application (McClelland et al., 2010).
+8.0 Probability an epistemic concept
 
-The Empirical Force of Universal Grammar
+At time t, a prominent medical researcher says:
 
-Before attempting to resolve this tension, we must acknowledge the compelling evidence for some form of UG. The universal features of human languages—from hierarchical structure to recursive embedding—demand explanation (Baker, 2001).
+(S1) “it’s probable, but not certain, that Socrates had four kidneys.”
 
-As Chomsky argues, the poverty of stimulus problem (how children acquire complex language from limited input) and the convergence of languages on similar structural patterns strongly suggest some innate constraints on language learning (Berwick et al., 2013). Any alternative to the traditional computational interpretation of UG must retain its explanatory power regarding these phenomena.
+Given all of the data available up until time t, S1 is the rational thing to say.
 
-Reframing Universal Grammar in Connectionist Terms
+More data becomes available. The researcher considers it. And, at time t*, that same researcher says:
 
-A potential resolution emerges if we reconceptualize UG not as a set of explicit rules but as constraints embedded in neural architecture (Elman et al., 1996). Just as artiﬁcial neural networks have architectural features that bias them toward certain kinds of pattern recognition, the human brain might have evolved architectural constraints that bias language learning in speciﬁc directions (Marcus, 2018).
+(S 2) “Socrates only had two kidneys.”
 
-Under this view, UG manifests not as a linguistic "program" but as structural features of neural networks that:
+Given all of the data available up until time t*, S2 is the rational thing to say.
 
-Make certain patterns of language processing more likely to emerge than others
+Question: Given that S2 is true, does it follow that S1 was false? No. Given the data available to the researcher at t, it was probable that Socrates had four kidneys. Like all probability statements, S1 describes a relationship (one of bearing) that holds between some body of data and some hypothesis. S1 does not describe some state of affairs. If it did, it would be to the effect that Socrates had two kidneys to a certain degree, in which case it would be meaningless.
 
-Guide the development of language processing systems along universal lines
+8.1 Probability a property of statements
 
-Constrain the space of possible human languages without explicitly encoding rules
+Probability is a property of statements, not of states of affairs. It’s a property of statements to the effect that a certain hypothesis is given a certain amount of support by a certain body of data. So it’s a property of statements that describe bearing-relations. True probability statements correctly describe such relations; false ones incorrectly describe them.
 
-This architectural approach preserves the explanatory insights of UG while aligning them with connectionist principles. The universality of certain linguistic features would emerge from shared neural architectures rather than from explicit rule- following.
+An illustration: Smith tells his friend Brown that he’s going on a tour of Europe. But he’s vague about where he’s going to go, and when. But he’s not completely vague; he gives Brown some relevant information. A month after Smith leaves, Brown tells a friend of his that:
 
-Architectural Constraints vs. Explicit Rules
+(PS1) It’s probable that Smith is in France right now.
 
-An analogy might help illustrate this perspective: Consider how water ﬂowing down different mountainsides follows similar patterns due to shared physics. The patterns emerge not from explicit rules but from physical constraints that guide the ﬂow. Similarly, language development across cultures might follow similar patterns due to shared neural architectural constraints that guide the development of language processing systems (Clark, 2015).
+PS1 is correct. It’s correct because, given the data available to Brown, it’s far more reasonable to believe that Brown is in France than it is to believe that he isn’t. And PS1 is correct even if, at the time, Brown is Spain. It doesn’t matter whether Brown is in France or not. What matters is that, given the available data, it’s more reasonable to believe that he is than it is to believe that he isn’t.
 
-This reframing offers several advantages:
+PS1 says that, given such and such data, it’s probable that Smith is in France. It’s irrelevant that, from a phonetic viewpoint, there’s no expression of the form “given such and such data.” From a logical standpoint, there is such an expression (unless PS1 is completely meaningless).
 
-It explains linguistic universals without requiring explicit rule-following
+In general, probability is inherently relational. For this reason, the words “P is probably the case” may be correct when they come out of one person’s mouth and false when they come out of some other person’s mouth. This will happen if the data available to the one person makes P more belief-worthy than not-P and the data available to the other makes not-P more belief-worthy than P.
 
-It accommodates the gradual, experience-dependent nature of language acquisition
+A complete description of the universe would contain no probability statements. Given any statement S (that isn’t a probability statement), such a description would contain either S or not-S. Thus, probability is but “a measure of ignorance,” as Laplace put it. Somebody who knew everything could never correctly describe a proposition as probable but not certain.
 
-It aligns with how we understand other aspects of neural development and function
+8.2 Probability not subjective
 
-Implications for Language Acquisition
+Probability is a mind-independent logical relationship holding among statements. The degree to which a given body of data D confirms a given statement S has nothing to do with anyone’s opinion about anything: D confirms S to that degree whether or not anyone knows it—whether or not anyone exists. Probability statements are useful only to the ignorant. (An omniscient being wouldn’t have to bother with them.) But that doesn’t mean it’s only insofar as people are ignorant that they’re true. It means the opposite. They’re useful to the ignorant because, when correct, they describe relations that actually hold between what (little) they know and what they’d like to know.
 
-This reconceptualization suggests that language acquisition involves the gradual development of neural patterns within architecturally constrained networks rather than the ﬁlling in of parametric values in a universal grammar "template" (Newport, 2011). The innate component would be the neural architecture itself, not a set of linguistic rules.
+Given a certain body of data, it’s more reasonable to believe P than it is to believe not-P, even though, given that same data, it is not reasonable to believe P. To believe P is to be certain that P is correct. The data one has may make P more worthy of belief than not-P without making P worthy of belief. Given the data available to me, it’s more reasonable to believe that my friend Sally is in Washington than it is to believe that she isn’t. But since, given that data, it’s only marginally more likely than not that she’s in Washington, it would be irrational of me to believe that she he is.
 
-This view can still account for the poverty of stimulus problem: architectural constraints would drastically reduce the hypothesis space that children must
+8.3 Is there such a thing as non-epistemic probability?
 
-explore during language acquisition, making it possible to learn complex language from limited input without requiring explicit innate rules (Pearl & Sprouse, 2013).
+According to some, probability is sometimes a property of events, as opposed to statements. Here’s the idea. At time t, electron e jumps to a higher orbit. Though the laws of nature didn’t require it to jump, or not to jump, at that time, they did dispose it to jump. Here, it is said, we are dealing with a case of intrinsic, as opposed to evidential, probability. Supposing that one knew everything there was to know other than the fact that e jumped orbit at t, one could not on that basis predict with any certainty that e would jump at that time. Under these circumstances, it might be said, it would be correct to say that, for reasons having nothing to do with ignorance on anyone’s part, the statement “it is more probable than not that e will jump at t” is correct.
 
-Broader Implications for Cognitive Science
-
-This reconciliation between UG and connectionism has broader implications for cognitive science:
-
-It suggests how innate constraints can guide learning without requiring explicit
-
-representation (Tenenbaum et al., 2011)
-
-It offers a model for understanding other domains where universal patterns emerge in human cognition
-
-It demonstrates how apparently rule-based phenomena might emerge from neural architectures
-
-Conclusion
-
-Rather than rejecting either Chomsky's insights about linguistic universals or connectionist approaches to cognition, we can synthesize them by understanding UG as a feature of neural architecture rather than a set of explicit rules (Lake et al., 2017). This preserves the explanatory power of UG while aligning it with our growing understanding of how neural networks—both artiﬁcial and biological—actually process information.
-
-References
-
-Baker, M. C. (2001). *The atoms of language: The mind's hidden rules of grammar*. Basic Books.
-
-Berwick, R. C., Chomsky, N., & Piattelli-Palmarini, M. (2013). Poverty of the stimulus stands: Why recent challenges fail. In *Rich languages from poor inputs* (pp. 19- 42). Oxford University Press.
-
-Chomsky, N. (1995). *The minimalist program*. MIT Press.
-
-Clark, A. (2015). *Surﬁng uncertainty: Prediction, action, and the embodied mind*. Oxford University Press.
-
-Elman, J. L., Bates, E. A., Johnson, M. H., Karmiloff-Smith, A., Parisi, D., & Plunkett,
-
-K. (1996). *Rethinking innateness: A connectionist perspective on development*. MIT Press.
-
-Fodor, J. A. (1975). *The language of thought*. Harvard University Press.
-
-Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building
-
-machines that learn and think like people. *Behavioral and Brain Sciences*, 40.
-
-Marcus, G. F. (2018). *The algebraic mind: Integrating connectionism and cognitive science*. MIT Press.
-
-McClelland, J. L., Botvinick, M. M., Noelle, D. C., Plaut, D. C., Rogers, T. T., Seidenberg, M. S., & Smith, L. B. (2010). Letting structure emerge: connectionist and
-
-dynamical systems approaches to cognition. *Trends in Cognitive Sciences*, 14(8), 348-356.
-
-Newport, E. L. (2011). The modularity issue in language acquisition: A rapprochement? Comments on Gallistel and Chomsky. *Language Learning and Development*, 7(4), 279-286.
-
-Pearl, L., & Sprouse, J. (2013). Computational models of acquisition for islands. In
-
-*Experimental syntax and island effects* (pp. 109-131). Cambridge University Press.
-
-Pinker, S. (1994). *The language instinct: How the mind creates language*. William Morrow.
-
-Tenenbaum, J. B., Kemp, C., Griffiths, T. L., & Goodman, N. D. (2011). How to grow a
-
-mind: Statistics, structure, and abstraction. *Science*, 331(6022), 1279-1285.
-
-AI and the Inadequacy of the Computational Theory of Mind
-
-Abstract: This paper argues that the success of modern artiﬁcial intelligence systems, particularly neural networks and large language models, poses a signiﬁcant challenge to the computational theory of mind (CTM). While CTM views mental processes as fundamentally computational operations performed on discrete representations, evidence from AI suggests that intelligence emerges from continuous, analog processes that cannot be reduced to pure computation. The paper examines the implications of this challenge for our understanding of both natural and artiﬁcial intelligence.
-
-Introduction`
+For argument’s sake, we’ll suppose that there are indeed undetermined events—events that don’t have to happen but do.`
     },
     {
-      id: "chapter-16",
+      id: "section-16",
       title: "Section 16",
-      content: `The advent of modern artiﬁcial intelligence, particularly large language models and neural networks, poses a signiﬁcant challenge to the computational theory of mind (CTM) (Marcus, 2020). While CTM has dominated cognitive science for decades, suggesting that mental processes are fundamentally computational operations performed on discrete, digital representations (Fodor, 1975), the success of contemporary AI systems suggests a radically different picture of how intelligence can emerge.
+      content: `One could argue on the following grounds that intrinsic probability is a kind of evidential probability. Let S be a true statement alleging the occurrence of event E. S has an “intrinsic” probability of greater than 50% iff S1. . . . Sn make it more likely than not that S, where S1 . . . Sn is a list of every true statement that doesn’t logically entail S. The idea is that, if you knew everything there was to know other than the fact that E jumps orbit at t, you could not learn more that was relevant to whether E would jump without actually learning whether E would jump. But, it will be said, the story is very different with statements that, as a matter of natural law either must happen or cannot happen. Let S* be a true statement falling into this category. No matter how small the likelihood that S* is false, there are true statements that, if conjoined with the truths already known, will shrink that likelihood even further without eliminating it. (It may be that, because of interference effects, it’s impossible to acquire more information that is relevant to whether S* is correct or not without actually learning whether S* is correct or not. But that would only be because those interference effects made it impossible to learn the truths that would enable you to shrink your margin of doubt.) Thus, intrinsic probability is a kind of evidential probability. One is dealing with intrinsic probability when, setting aside problems relating to interference effects, there is a limit to how much, short of learning whether the target statement is true or not, one’s margin of error can be reduced, and one has non-intrinsic evidential probability if there is no such limit.
 
-The Traditional Computational View
+Nonetheless, I’m not convinced that intrinsic probability is, in fact, a form of evidential probability. As before, let S be a true statement alleging the occurrence of some event E that has an intrinsic probability of greater than 50% but less than 100%, and let S1 . . . Sn be a list that contains every true statement other than those that entail S. The statement “given S1 . . . Sn, S is more probable than not” does not say that, given S1 . . . Sn, we’re stuck with more questions than answers if we deny S. Were it supposed true that Hamlet was written by a levitating cat that, despite being incapable of self-consciousness, was deeply neurotic, all manner of beliefs concerning physics, biology, and psychology would have to be revised. But, assuming the truth of S1. . . Sn, it doesn’t much matter whether S is accepted or rejected. It is, by hypothesis, a free wheel. I must therefore conclude that intrinsic probability, if it exists, is not evidential probability.
 
-CTM views the mind as essentially digital in nature, operating through discrete symbolic manipulations analogous to a classical computer's operations (Pylyshyn, 1984). Under this view, thinking consists of rule-based transformations of clearly deﬁned symbolic representations, much like a computer processing binary code (Newell & Simon, 1976). This theory gained prominence partly because early AI efforts focused on explicitly programmed rules and symbol manipulation (Haugeland, 1985).
+I leave it to the reader as an exercise to say why intrinsic probability is not, contrary to what some might hold, identical with statistical probability; and I also leave it to the reader to say what exactly intrinsic probability is.
 
-The Analog Foundation of Cognition
+8.4 What is it for one statement to confirm another?
 
-However, closer examination of human cognition reveals that our most fundamental interactions with the world are inherently analog in nature (Clark, 2015). Consider visual perception: when we see a tree, we ﬁrst experience a continuous, holistic sensory representation that cannot be neatly decomposed into discrete parts (Noë, 2004). Only subsequently do we form the digital, language-like thought "there is a
+In this section, we’ll put forth some more reasons to think that explanatory (evidential) probability is not statistical probability. It will help if we start with a summary of our findings thus far.
 
-tree." This suggests that digital representations in cognition are derivative of and
+Other things being equal, a hypothesis is to be preferred to its negation if and only if more causal anomalousness is created by rejecting it than by accepting it. The degree to which a hypothesis is to be preferred to its negation is directly proportional to the degree to which it does a better job than the other of minimizing the net amount of causal anomalousness in the world.
 
-grounded in more fundamental analog processes (Dreyfus, 1992).
+Probability is not a statistical notion. The word “probability” has a statistical meaning. This is the meaning that it has in the statement: “the chances of a person who’s picked at random having red hair are one in eight.” All this means is that one person in eight has red hair.
 
-Moreover, the very process of converting analog sensory experiences into digital representations cannot itself be purely digital (Johnson-Laird, 1988). There must be some non-digital bridge between these domains, as no purely computational process could capture this translation from continuous to discrete representation (van Gelder, 1995).
+But this isn’t the sort of probability that is relevant to explanations. When you say (“SNS” is short for “Smith no show”):
 
-Neural Networks and Connectionism
+(SNS) “given that Smith hasn’t shown up yet, he’s probably not going to show up at all,”
 
-Modern AI systems, based on neural networks, align much more closely with connectionist theories of mind than with CTM (McClelland et al., 2010). These systems process information through patterns of activation across vast networks of weighted connections, operating in a fundamentally continuous rather than discrete manner (LeCun et al., 2015). While they can handle discrete symbolic representations (like language), they do so through underlying analog processes rather than explicit symbol manipulation (Lake et al., 2017).
+you are not making a statistical statement; you are not saying that in more than 50% of situations like the present one Smith doesn’t show up. SNS could be true even if Smith has never failed to show up to anything in his life. And it could be false even if, in the past, he’s failed to show up to 90% of his appointments.
 
-This aligns with how human cognition appears to work: both artiﬁcial and biological neural networks can develop strong patterns or "attractors" that guide future processing, but these function more like deeply embedded constraints than explicit rules (Elman et al., 1996). The system learns to recognize and respond to patterns without necessarily decomposing them into discrete operations.
+Statements affirming the probability of hypotheses seldom even appear capable of statistical interpretations. You can know that x is likely to do y in circumstances z without ever having seen x, or anything much like it, do y, or anything much like, in circumstances z, or anything much like them. For example, we have a pretty
 
-Implementation vs. Function
+good idea of what at least some of the consequences of detonating a hydrogen bomb over the South Pole would be, even though nothing much like that has ever occurred.
 
-One might object that neural networks, being implemented on digital computers, must ultimately be digital in nature. However, this conﬂates implementation level with functional architecture (Marr, 1982). Just as the Windows operating system can run on different physical substrates while remaining functionally identical, the analog-like processing of neural networks emerges at a functional level regardless of the discrete nature of their physical implementation (Churchland & Sejnowski, 1992).
+“But that’s where you’re wrong,” contemporary Humeans say. “You see, it’s only if it’s interpreted in an absurdly narrow way that that the statistical conception of explanation has any of these problems.” And they defend this position by saying that (“SE” stands for “statistical explanation”):
 
-Implications for Understanding Mind and Intelligence
+(SE) If a hydrogen bomb were detonated over the South Pole, it would by no means be unprecedented. True, we haven’t detonated hydrogen bombs over the South Pole. In fact, we haven’t detonated hydrogen bombs anywhere. But we’ve detonated weapons similar to hydrogen bombs over places similar to the South Pole. Given this information, we have a pretty good idea of what the consequences would be of detonating a hydrogen bomb over the South Pole.
 
-This analysis suggests that we need to fundamentally revise our understanding of both natural and artiﬁcial intelligence (Brooks, 1991). Rather than viewing mind as a symbol-processing computer, we should understand it as a pattern-recognition system that operates primarily through analog processes while being capable of handling digital representations as a derivative function (Chemero, 2009).
+And while you’re right that SNS may be correct even if Smith has never missed an appointment in his life, you’re wrong to conclude that explanation is not to be understood in statistical terms. If one is to be justified in accepting SNS, one doesn’t need to know that Smith ever failed to show up to anything; and one doesn’t need to know that what the relevant individuals, whoever they might be, failed to do was to show up. One need only know that people similar (in some respect relevant in the present context) to Smith failed to do something similar (same qualification) to showing up. One need only know that people like Smith (e.g., people who have serious drug problems) failed in some way that would be comparable to Smith’s failing to show up (e.g., those people did keep their promises).
 
-This has signiﬁcant implications for cognitive science and AI development
+It’s easy to ridicule the statistical conception of explanation by showing that events exactly like the one being explained haven’t occurred. But the situation being explained needn’t be a perfect replication of any past situation. It need only be like past situations in some very abstract respect.
 
-(Tenenbaum et al., 2011):
+The problem with this response is that there is no way to understand the concept of “relevant similarity” in statistical terms; and in deciding what is relevantly similar to what, the advocate of SE is drawing on hypotheses that can’t possibly have received any confirmation of a purely statistical kind.
 
-It suggests that trying to build AI systems through explicit rule-based programming may be fundamentally misguided
-
-It indicates that the distinction between analog and digital processing is more crucial than previously recognized
-
-It implies that understanding how systems bridge analog and digital domains may be key to understanding intelligence
-
-Conclusion
-
-The success of neural network-based AI systems, combined with observations about human cognition, suggests that the computational theory of mind is fundamentally inadequate as a framework for understanding intelligence (Clark, 2016). Instead, we need theories that can account for the primarily analog nature of cognitive processing while explaining how digital representations emerge from and are grounded in these analog processes. Connectionist approaches, which emphasize pattern recognition and continuous processing over discrete symbol manipulation, appear better suited to this task.
-
-References
-
-Brooks, R. A. (1991). Intelligence without representation. *Artiﬁcial Intelligence*,
-
-47(1-3), 139-159.
-
-Chemero, A. (2009). *Radical embodied cognitive science*. MIT Press.
-
-Churchland, P. S., & Sejnowski, T. J. (1992). *The computational brain*. MIT Press.
-
-Clark, A. (2015). *Surﬁng uncertainty: Prediction, action, and the embodied mind*. Oxford University Press.
-
-Clark, A. (2016). *Why AI won't replace (human) cognition*. Oxford University Press.
-
-Dreyfus, H. L. (1992). *What computers still can't do: A critique of artiﬁcial reason*. MIT Press.
-
-Elman, J. L., Bates, E. A., Johnson, M. H., Karmiloff-Smith, A., Parisi, D., & Plunkett,
-
-K. (1996). *Rethinking innateness: A connectionist perspective on development*. MIT Press.
-
-Fodor, J. A. (1975). *The language of thought*. Harvard University Press.
-
-Haugeland, J. (1985). *Artiﬁcial intelligence: The very idea*. MIT Press.
-
-Johnson-Laird, P. N. (1988). *The computer and the mind: An introduction to cognitive science*. Harvard University Press.
-
-Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building
-
-machines that learn and think like people. *Behavioral and Brain Sciences*, 40.
-
-LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. *Nature*, 521(7553), 436- 444.
-
-Marcus, G. (2020). The next decade in AI: Four steps towards robust artiﬁcial
-
-intelligence. *arXiv:2002.06177*.
-
-Marr, D. (1982). *Vision: A computational investigation into the human representation and processing of visual information*. Freeman.
-
-McClelland, J. L., Botvinick, M. M., Noelle, D. C., Plaut, D. C., Rogers, T. T., Seidenberg, M. S., & Smith, L. B. (2010). Letting structure emerge: connectionist and dynamical systems approaches to cognition. *Trends in Cognitive Sciences*, 14(8), 348-356.
-
-Newell, A., & Simon, H. A. (1976). Computer science as empirical inquiry: Symbols and search. *Communications of the ACM*, 19(3), 113-126.
-
-Noë, A. (2004). *Action in perception*. MIT Press.
-
-Pylyshyn, Z. W. (1984). *Computation and cognition: Toward a foundation for cognitive science*. MIT Press.
-
-Tenenbaum, J. B., Kemp, C., Griffiths, T. L., & Goodman, N. D. (2011). How to grow a
-
-mind: Statistics, structure, and abstraction. *Science*, 331(6022), 1279-1285.
-
-van Gelder, T. (1995). What might cognition be, if not computation? *Journal of
-
-Philosophy*, 92(7), 345-381.
-
-Rethinking Mind: Neural Architecture, Intelligence, and the Limits of Computational Theory`
+Any two things are similar in some respects and dissimilar in others. Some of these similarities are explanatorily significant, and others are not. It often happens that, despite our not having first conducted context-specific research, we can distinguish the relevant from the irrelevant forms of similarity. For example, it’s obvious that, when trying to figure out what the consequences would be of detonating a given bomb over the South Pole, it doesn’t matter whether that bomb is green as opposed to red, but it does matter whether it’s a nuclear as opposed to a non-nuclear bomb. So it’s obvious that a red hydrogen bomb would be much more similar, in the respects relevant in this context, to a green hydrogen bomb than it would be to a red non-nuclear bomb.`
     },
     {
-      id: "chapter-17",
+      id: "section-17",
       title: "Section 17",
-      content: `Abstract: This paper proposes a fundamental reconceptualization of mind and intelligence by synthesizing insights from artiﬁcial intelligence, linguistics, and cognitive science. We argue that two major challenges to traditional computational theories of mind—the success of neural network-based AI and the universal features of human language—converge to suggest an alternative framework based on architectural constraints and emergent patterns rather than explicit rule- following. By examining how both artiﬁcial and biological systems handle the translation between analog and digital representations, we demonstrate that cognitive capabilities emerge from architecturally constrained networks rather than
+      content: `But this wouldn’t be obvious at all if our evidence for it were strictly statistical. Given that, for any two things, one can contrive some respect in which they are similar, it follows that, with a few trivial qualifications, anything can confirm anything to any degree.
 
-from explicit computational processes. This architectural view resolves longstanding tensions between connectionism and universal grammar while offering fresh perspectives on learning, innateness, and the analog-digital interface in cognitive systems. The framework has signiﬁcant implications for both AI development and cognitive science, suggesting that intelligence—whether artiﬁcial or biological—is better understood through the lens of architectural constraints and emergent patterns than through traditional computational metaphors.
+This is what Nelson Goodman’s argument shows. (See Section 7.3). Find a respect in which green emeralds are similar to blue emeralds, and the fact that, thus far, all emeralds have been green confirms that, after this point, they’ll all be blue. (All green emeralds examined before the present are similar to blue emeralds examined in the future in that they’re all “grue.”)
 
-Introduction
+Another example: Find a respect in which herbivorous brontosauruses resemble cars that aren’t affected in any adverse way by high-speed collisions, and the fact that all brontosauruses were herbivorous confirms that a speed collision won’t damage your car. (Herbivorous brontosauruses are similar to cases of your crashing your new, as of yet unscathed, car in that they are both “carbivorous.” Something is “carbivorous” if it’s either an herbivorous brontosaurus or a car driven by you after the present time that’s involved in a high-speed collision and isn’t damaged by it.”)
 
-Recent developments in artiﬁcial intelligence, combined with enduring insights from linguistics and cognitive science, suggest the need for a fundamental reconceptualization of mind and intelligence (Marcus, 2020). Two seemingly separate challenges to traditional computational theories of mind—the success of neural network-based AI and the universal features of human language—actually point toward a common alternative framework based on architectural constraints and emergent patterns rather than explicit rule-following (Lake et al., 2017).
+We know that terms like “grue” and “carbivore” pick out explanatorily hollow properties, and that’s why we don’t base our driving habits on our beliefs about the dietary habits of dinosaurs. We know what to infer and what not to infer only insofar as we know what kinds of similarity count. A precondition for making the right inferences is knowing what the relevant kinds of similarity are. Thus, there’s no way that judgments as
 
-The Inadequacy of Pure Computation
+to what the relevant forms of similarity are could have a strictly statistical basis. (That said, they obviously can and do have a partly statistical basis. But that’s not enough to make a go of the statistical model.) The concept of probability is to be understood in terms of the concept of explanatory integrity, not that of statistical frequency. The concept of explanatory integrity is to be understood in terms of the concept of causal integrity. The concept of causal integrity is to be understood in terms of the concept of continuity of change. One very important kind of change is change of position (motion). But not all change is change of position. Changes in temperature aren’t changes in position. Nor are changes in color, shape, or structure. That said, at least some of these forms of change are to be understood in terms of the concept of change of position. But the same can’t be said of other explanatorily important kinds of change. It can’t be said of higher-order changes (changes in the manner of change), since higher-order changes aren’t spatiotemporal changes at all. (A second-order change is a change in a spatiotemporal change; it is not itself a spatiotemporal change, and the same is obviously true of all other higher-order changes.) Earlier we considered some clearly erroneous hypotheses that seemed at first to do just as good a job of preserving continuities as some clearly worthy hypotheses. Had these initial impressions been correct, our analysis of explanation would have been in trouble. But they weren’t correct. When we took a second look, we found that the clearly wrong hypotheses did a much worse job than their meritorious counterparts of dealing with higher-order continuities. And the continuities in question were ones that we already knew to be explanatorily important; they weren’t contrived ad hoc to buttress our theory.
 
-The Computational Theory of Mind (CTM) views cognitive processes as fundamentally digital operations performed on discrete representations, analogous to a classical computer's operations (Fodor, 1975). However, this view faces signiﬁcant challenges from two directions:
+9.0 The raven paradox
 
-The nature of artiﬁcial intelligence: Modern AI systems, particularly large language models, operate through patterns of activation across neural networks rather than through explicit symbol manipulation (McClelland et al., 2020).
+(This section is hard. Skip on a first reading.)
 
-The nature of human language: While Chomsky's Universal Grammar (UG) suggests innate constraints on language (Chomsky, 1995), these constraints need not be understood as explicit computational rules (Elman et al., 1996).
+Because they don’t grant the existence of causality, except of a degraded and useless kind, Humeans are categorically incapable of producing viable theories of confirmation. One sign of this is that Humean theories of confirmation always have paradoxical consequences.
 
-Both challenges point to the need for a theory that can accommodate both structured constraints and emergent patterns without reducing cognition to pure computation.
+The most famous of these famous paradoxes is the so-called Raven paradox. This was discovered by C.G. Hempel, who was himself a hardcore Humean. We’ve already considered Hempel’s unsuccessful, Humean analysis of explanation, and we’ll soon consider Hempel’s equally unsuccessful, Humean attempt to solve the raven paradox.
 
-From Analog to Digital: The Foundation of Cognition
+In any case, here is that paradox:
 
-A key insight comes from examining how both artiﬁcial and biological intelligence handle the relationship between analog and digital representations (Clark, 2015). In human cognition, our primary contact with the world comes through analog sensory experiences. Digital representations (like linguistic thoughts) are derivative of and grounded in these analog processes (Noë, 2004). The translation from analog to digital cannot itself be purely computational, suggesting that even apparently digital cognitive processes must have an analog foundation.
+(RP) Logically equivalent sentences are confirmationally equivalent. This means that, if P and Q are logically equivalent, then not only does evidence E confirm P just in case it confirms Q, but E confirms P to degree n just in case it confirms Q to that same degree.
 
-Similarly, artiﬁcial neural networks process information through continuous patterns of activation while being capable of handling discrete symbolic representations (LeCun et al., 2015). This suggests that the ability to work with digital representations can emerge from fundamentally analog processes, rather than requiring explicit symbol manipulation.
+The sentence:
 
-Neural Architecture as Constraint
+(1) “All ravens are black” is logically equivalent with:
 
-This perspective offers a new way to understand both artiﬁcial and biological intelligence (Tenenbaum et al., 2011). Rather than viewing mind as fundamentally computational, we can understand it in terms of architectural constraints that shape the development and operation of neural networks:
+(2) “All non-black things are non-ravens.”
 
-In artiﬁcial intelligence, the architecture of neural networks determines what patterns they can learn and how they process information, without requiring explicit rules (Battaglia et al., 2018).
+The existence of non-ravens (e.g., pianos, pants, carpet fibers) that are pink or green confirms (2), but does not, unless our intuitions are very wrong, confirm (1). So, impossible though it must be, (1) and (2) are logically, but not confirmationally, equivalent.
 
-In human language, what we call Universal Grammar might be better understood as architectural features of neural networks that bias language learning in universal directions, rather than as a set of explicit rules (Newport, 2011).
+An analogous paradox is associated with each of many others pairs of logically equivalent sentences. For example:
 
-More broadly, cognitive capacities might emerge from the interaction between neural architecture and experience, rather than from the execution of innate programs (Karmiloff-Smith, 2018).
+(i) “if it’s made of metal and is being heated, then it’s expanding.”
 
-Implications for Understanding Intelligence
+is logically equivalent with:
 
-This architectural view has several important implications:
+(ii) “if it isn’t expanding, then it isn’t both made of metal and being heated.”
 
-The Nature of Learning
+(ii) is confirmed by the fact that the non-expanding Tupperware in my freezer is not made of metal (or a fortiori of metal that is being heated). But, unless our intuitions are very wrong, that fact provides no support for (i).
 
-Learning involves the development of patterns within architecturally constrained networks rather than the acquisition of explicit rules (McClelland, 2020). These patterns can become so deeply embedded that they function like principles while remaining fundamentally pattern-based.
+Some, including Hempel himself, have argued that, our intuitions notwithstanding, the existence of pink pianos does confirm (1) to degree n exactly if it confirms (2) to that same degree and that the existence of non-expanding Tupperware in freezers does confirm (i) exactly as much as it confirms (ii). Others have argued that the paradox should be solved by advocating non-standard logics, relative to which logical equivalence doesn’t guarantee confirmational equivalence.
 
-The Role of Innateness
+We’ll evaluate these solutions after we put forth our own. It’s clear that, whatever merits these solutions have, they are counterintuitive. And the very idea of logical equivalence not guaranteeing confirmational equivalence is of questionable coherence. But even if it can be shown that an internally consistent logic could be invented relative to which logical and confirmational equivalence pull apart, it seems excessive to throw out classical logic to solve this one problem. Fortunately, the paradox can, I will argue, be solved without going to such lengths.
 
-Innate constraints operate through neural architecture rather than through explicit programming (Marcus, 2018). This explains how universal features can emerge in both language and cognition without requiring innate rules.
+9.1 Inductions by enumeration identical with crypto-inferences to the best explanation
 
-The Analog-Digital Interface
+In this context, (i) may be treated as saying the same thing as:
 
-The ability to handle both analog and digital representations emerges from the properties of neural networks rather than requiring separate systems for each type of processing (Smolensky & Legendre, 2006).
+(MH) For any x, if x is made of metal and x is being heated, then x is expanding.
 
-Beyond the Computational Metaphor
+And (ii) may be treated as saying the same thing as:
 
-This synthesis suggests the need to move beyond the computer as our primary metaphor for mind (Brooks, 1991). Instead of viewing mind as a symbol-processing machine, we might better understand it as a pattern-recognition system whose architecture constrains and guides the emergence of intelligent behavior (Clark, 2016).
+(HM) For any x, if x isn’t expanding, then x isn’t made of metal that is being heated.
 
-Practical Implications
+MH can be taken either to express an “accidental generalization” or to express a principled relationship. Taken in the first way, it does nothing more than affirm a purely de facto concomitance of two properties (viz. the property of being heated metal and the property of being something that expands). Taken in the second way, MH seems to say that all heated metal expands, the reason being that a thing’s being heated metal provides some kind of nomic basis for its expanding. In this section, we will focus on the first, strictly extensional, reading. In the next, we will focus on the second, nomically committed reading.
 
-This reconceptualization has practical implications for both AI development and cognitive science:
+Let us paraphrase MH, when it is taken as a purely de facto generalization, as follows:
 
-AI Development:
-
-Focus on architecture design rather than rule implementation (Bengio, 2019)
-
-Embrace the importance of analog processing
-
-Recognize the role of architectural constraints in learning
-
-Cognitive Science:
-
-Investigate neural architecture rather than just looking for explicit rules
-
-Study how universal patterns emerge from architectural constraints
-
-Examine how digital representations emerge from analog processes Conclusion
-
-The success of neural network-based AI, combined with insights from linguistics and cognitive science, points toward a new understanding of mind based on architectural constraints and emergent patterns rather than explicit computation (Hassabis et al., 2017). This view preserves important insights about universal features of cognition while better aligning with how intelligence actually operates in both artiﬁcial and biological systems.
-
-References
-
-Battaglia, P. W., et al. (2018). Relational inductive biases, deep learning, and graph networks. *arXiv preprint arXiv:1806.01261*.
-
-Bengio, Y. (2019). From system 1 deep learning to system 2 deep learning. *NeurIPS 2019 Keynote*.
-
-Brooks, R. A. (1991). Intelligence without representation. *Artiﬁcial Intelligence*,
-
-47(1-3), 139-159.
-
-Chomsky, N. (1995). *The minimalist program*. MIT Press.
-
-Clark, A. (2015). *Surﬁng uncertainty: Prediction, action, and the embodied mind*. Oxford University Press.
-
-Clark, A. (2016). *Mindware: An introduction to the philosophy of cognitive science*. Oxford University Press.
-
-Elman, J. L., et al. (1996). *Rethinking innateness: A connectionist perspective on development*. MIT Press.
-
-Fodor, J. A. (1975). *The language of thought*. Harvard University Press.
-
-Hassabis, D., Kumaran, D., Summerﬁeld, C., & Botvinick, M. (2017). Neuroscience- inspired artiﬁcial intelligence. *Neuron*, 95(2), 245-258.
-
-Karmiloff-Smith, A. (2018). Development itself is the key to understanding`
+(MHA) For any x, if x is made of metal and is being heated, then, by happenstance, x is expanding.`
     },
     {
-      id: "chapter-18",
+      id: "section-18",
       title: "Section 18",
-      content: `developmental disorders. In *Rethinking innateness* (pp. 234-263). MIT Press.
+      content: `So, in this context, take the operator “by happenstance” to be short for “not because x’s having the first property provides a causal or nomic basis for its having the second.” (By “the first property,” I mean the property mentioned before the “then,” viz. the property of being made of metal that is being heated; and by “the second property,” I mean the property referred to after the “then,” viz. the property of expanding.) We don’t need to worry about whether this corresponds to the usual meaning of “as a matter of happenstance,” since we are using this expression in a stipulative manner.
 
-Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building
+If we take MH in this way—if we take it to mean the same thing as MHA—does Hempel’s paradox arise? No. Let phi and psi be any two properties such that x has psi isn’t an analytic consequence of x has phi, or vice versa. If I know that there is no causal or, more generally, nomic connection between x’s being a phi, on the one hand, and x’s being a psi, on the other, then I have no reason to infer, from x’s being a phi, that x is also a psi. Even if, thus far, every ball withdrawn from the urn has been black, unless I have reason to believe that this concomitance has some basis in natural law or in some causal mechanism (e.g., the presence of a force field surrounding the urn that allows entry only to black balls, or some person’s resolute intention to allow no non-black balls into the urn), I must ipso facto regard it as nothing but coincidence that, thus far, every ball withdrawn has been black; and I must therefore not think it more likely than not that the next ball withdrawn will be black—for to think otherwise would be to commit the Monte Carlo fallacy. Thus, supposing that, in fact, this concomitance is mere coincidence, the generalization all the balls in the urn are black fails to receive any positive confirmation from its instances. For the same reason mutatis mutandis, the statement all non-black things are not balls in the urn, unless read as having nomic force, fails to receive support from its instances.
 
-machines that learn and think like people. *Behavioral and Brain Sciences*, 40.
+And, of course, it also follows that HM, if read as doing nothing more than affirming a de facto concomitance, doesn’t receive support from its instances. Thus
 
-LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. *Nature*, 521(7553), 436- 444.
+(HMA) For any x, if x isn’t expanding, then, by happenstance, x isn’t made of metal that is being heated,
 
-Marcus, G. (2018). *The algebraic mind: Integrating connectionism and cognitive science*. MIT Press.
+doesn’t receive support from the fact that the non-expanding Tupperware in my freezer isn’t made of metal that is being heated.
 
-Marcus, G. (2020). The next decade in AI: Four steps towards robust artiﬁcial
+So, if MH and HM are read as having no nomic content—if they are read as doing nothing but expressing de facto concomitances—then, once it is seen that de facto generalizations don’t receive support from their instances, HM doesn’t even appear to receive support from the fact the non-expanding Tupperware in my freezer isn’t made of heated metal, and MH doesn’t even appear to receive support from the fact that the metal pan I put in the oven is expanding. A fortiori the former fact doesn’t even appear to confirm HM more than it does MH, and the latter fact doesn’t even appear to confirm MH more than it does HM.
 
-intelligence. *arXiv:2002.06177*.
+And we therefore don’t get the kind of (apparent) confirmational non-equivalence that gives rise to Hempel’s paradox. For that paradox depends precisely on its being the case that, despite the (alleged) fact that HM and MH are logically equivalent, they are not, or at least appear not to be, confirmationally equivalent. And they appear to be confirmationally non-equivalent only in so far as (e.g.) the existence of a heated, expanding metal objects confirms MH but not HM, and only in so far as (e.g.) the existence of non-expanding, non-heated, non-metal objects confirms HM but not MH. But once it is made clear that de facto generalizations don’t receive support from their instances, it follows that, if MH and HM are read as free of nomic content, nothing even appears to give more support to the one than to the other. And the paradox fails to arise.
 
-McClelland, J. L. (2020). The place of modeling in cognitive science. *Topics in Cognitive Science*, 12(4), 1415-1444.
+9.2 Inductions by enumeration identical with crypto-inferences to the best explanation (continued)
 
-McClelland, J. L., et al. (2020). Placing language in an integrated understanding
+So, if Hempel’s paradox is to arise, at least one of MH and NH must be taken as doing more than affirming a de facto concomitance. And it seems that, thus taken, MH is to the effect that all heated metal expands for the reason that a thing’s being metal that is being heated provides some kind of nomic or causal basis for its expanding. Let us paraphrase MH, when it is taken in this way, as follows:
 
-system. *PNAS*, 117(42).
+(MHN) For any x, if x is made of metal and is being heated, then, as a matter of principle, x is expanding.
 
-Newport, E. L. (2011). The modularity issue in language acquisition: A
+So, in this context, take the operator “as a matter of principle” to be short for: “because x’s having the first property provides a causal or nomic basis for its having the second.” Echoing what we said earlier, it is irrelevant this may not correspond very well to the usual meaning of “as a matter of principle,” since we are here using this expression in a stipulative manner.
 
-rapprochement? *Language Learning and Development*, 7(4), 279-286.
+At this point, we have a choice. We can take HM as having no nomic content—as taking it to have the same import HMA. Or we can take it to have nomic content. Let’s consider both options, starting with the first.
 
-Noë, A. (2004). *Action in perception*. MIT Press.
+Given that MH is taken to do more than affirm a de facto concomitance, if NH is taken to affirm nothing but a de facto concomitance, the two will, quite trivially, not be equivalent. For obviously MHN is not equivalent with HMA. The first is committed to its being the case that inter alia a thing’s being made of heated metal provides some kind of nomic basis for—or, in any case, is nomically or causally connected in some way with—that thing’s expanding. The second isn’t committed to there being any kind of nomic, or otherwise not purely extensional, connection between the property of non-expanding and the property of being made of heated metal. MHN is true only if certain nomic connections hold; HMA can be true in the absence of those connections. So there is no equivalence, or even the appearance of equivalence for that matter.
 
-Smolensky, P., & Legendre, G. (2006). *The harmonic mind: From neural computation to optimality-theoretic grammar*. MIT Press.
+We’ve just seen that, if we take MH to have nomic force (which we must—see above—if Hempel’s paradox is to arise), Hempel’s paradox doesn’t arise if we don’t take HM to have nomic content. In other words, if we take HM to do nothing more than affirm a de facto concomitance, then it won’t, as we’ve just seen, even appear to be equivalent with MHN, and nothing even resembling Hempel’s paradox arises. So if that paradox is to arise, then we must take HM to have nomic content.
 
-Tenenbaum, J. B., Kemp, C., Griffiths, T. L., & Goodman, N. D. (2011). How to grow a
+In light of this, consider the sentence:
 
-mind: Statistics, structure, and abstraction. *Science*, 331(6022), 1279-1285.
+(HMN) For any x, if x isn’t expanding, then, as a matter of principle, x isn’t made of metal that is being heated,
 
-Universal Grammar in Language and Music: Reconciling Chomskyan Insights with Connectionism
-
-Abstract: This paper proposes a novel synthesis between Chomskyan Universal Grammar and connectionist approaches by examining parallel universal features in language and music. We argue that the apparent tension between nativist and connectionist frameworks can be resolved by reinterpreting universal grammatical constraints as architectural features of neural networks rather than explicit rules. Through comparative analysis of language and music acquisition, we demonstrate how seemingly rule-governed behaviors in both domains can emerge from structured neural architectures without requiring explicit rule representation. The striking parallels between linguistic and musical universals—including poverty of stimulus effects, critical periods, and hierarchical organization—strengthen this architectural interpretation. We show how this framework preserves Chomsky's core insights about innate constraints while aligning them with contemporary understanding of neural processing. This synthesis suggests a broader principle: that complex behavioral universals can arise from appropriately structured neural architectures rather than explicit rules, pointing toward a uniﬁed theory of cognitive architecture that bridges traditional divides in cognitive science.
-
-Chomsky's Theory of Language
-
-Noam Chomsky revolutionized our understanding of language with his theory of Universal Grammar (UG) (Chomsky, 1965, 1980). At its core, UG posits that humans possess an innate linguistic capacity---a biological endowment that shapes how we
-
-acquire and process language (Chomsky, 2005). This theory includes several key components:
-
-First, the poverty of stimulus argument: Children acquire complex language abilities despite receiving limited and often imperfect linguistic input (Chomsky, 1980; Crain & Pietroski, 2001). This suggests they must possess innate mechanisms that guide language acquisition.
-
-Second, parameter setting: Rather than learning language entirely from scratch, children are thought to set parameters within an innate universal framework (Baker, 2001), much like setting switches on pre-existing circuitry.
-
-Third, deep structure: Despite surface differences between languages, Chomsky argues they share fundamental structural properties reﬂecting the architecture of UG (Berwick & Chomsky, 2016).
-
-The Empirical Force of Chomsky's Theory
-
-Several empirical observations strongly support Chomsky's framework:
-
-All human languages, despite their surface differences, share deep structural
-
-similarities (Baker, 2001):
-
-Hierarchical phrase structure
-
-Recursive embedding
-
-Subject-predicate relationships
-
-Systematic relationships between questions and statements
-
-Children acquire language with remarkable speed and uniformity, following
-
-similar developmental patterns across cultures (Guasti, 2002).
-
-There exists a critical period for language acquisition---if not exposed to language before puberty, individuals struggle to achieve native-level proﬁciency (Newport, 1990; Lenneberg, 1967).
-
-Language acquisition follows a similar trajectory regardless of intelligence in
-
-other domains (Pinker, 1994).
-
-These observations strongly suggest some form of innate linguistic capacity, lending credence to Chomsky's basic insight, even if we might question speciﬁc details of his theory.
-
-The Prima Facie Tension with AI/Connectionism
-
-Chomsky's theory appears to conﬂict with connectionist approaches (Rumelhart &
-
-McClelland, 1986) in several ways:
-
-Rule-Based vs. Pattern-Based: UG seems to posit explicit rules and parameters, while neural networks operate through pattern recognition and weighted connections (Elman et al., 1996).
-
-Discrete vs. Continuous: Traditional UG suggests discrete parameter settings, while neural networks operate in continuous activation spaces (McClelland & Patterson, 2002).
-
-Innate Structure vs. Learned Patterns: UG emphasizes pre-existing linguistic knowledge, while neural networks typically learn patterns from exposure to data (McClelland et al., 2010).
-
-Reconciling Chomsky with Connectionism
-
-However, we can reinterpret Chomsky's insights in connectionist terms (Marcus,
-
-2001):
-
-Rather than explicit rules, UG might manifest as architectural constraints in neural networks---biases built into the network structure itself (Christiansen & Chater, 2008).
-
-These constraints would guide learning without requiring explicit rule representation, just as the architecture of artiﬁcial neural networks constrains what patterns they can learn (Bengio et al., 2013).
-
-The critical period could reﬂect windows of neural plasticity when these
-
-architectural features are most adaptable (Werker & Hensch, 2015).
-
-Under this view, what we call UG is really a set of architectural features that bias language learning in universal directions, preserving Chomsky's core insights while aligning them with connectionist principles.
-
-The Musical Parallel
-
-Strikingly, music exhibits parallels to language that suggest an analogous "Universal
-
-Musical Grammar" (UMG) (Lerdahl & Jackendoff, 1983):
-
-Universal Features (Patel, 2008):
-
-Octave equivalence across cultures
-
-Hierarchical phrase structure
-
-Rhythmic organization
-
-Tension-resolution patterns
-
-Critical Period (Trainor, 2005):
-
-Musical proﬁciency, like language, shows age-dependent acquisition
-
-Training must typically begin before age 12 for optimal results
-
-Cross-Cultural Transfer (Stevens & Byron, 2016):
-
-Musicians trained in one tradition can often adapt to others
-
-Suggesting shared underlying competencies
-
-Poverty of Stimulus (Hannon & Trainor, 2007):
-
-Children develop complex musical abilities from limited exposure
-
-Suggesting innate structuring principles
-
-The Apparent Musical-Connectionist Tension
-
-This musical parallel seems to inherit the same tensions with connectionism (Large & Jones, 1999):
-
-It suggests explicit rules governing musical structure
-
-It implies discrete rather than continuous processing
-
-It posits innate knowledge that seems at odds with pattern-learning
-
-Resolving the Musical-Connectionist Tension
-
-However, we can apply the same reconciliation strategy (Tillmann et al., 2000):
-
-Musical universals might reﬂect architectural features of auditory and temporal
-
-processing networks rather than explicit rules (Koelsch, 2011).
-
-These architectural constraints would:
-
-Create natural "attractors" for certain musical relationships (like octave equivalence)
-
-Bias pattern recognition toward certain rhythmic and melodic structures
-
-Guide the development of musical competence without requiring explicit rules
-
-The critical period would reﬂect the same kind of architectural plasticity windows`
+HMN says that a thing’s not being an expander provides some kind of (partial) nomic basis for its not being heated metal. Of course, the relationship that HMN bears to HM is analogous to the relationship that MHN bears to MH. But what is most important here is that HMN would be the right way—or, in any case, the (or, at least, a) natural way—to take HM if the latter were taken to do more than affirm a de facto concomitance between two properties.`
     },
     {
-      id: "chapter-19",
+      id: "section-19",
       title: "Section 19",
-      content: `we discussed with language (Trainor, 2005).
+      content: `To clarify this last point, suppose that you are speaking to a friend who is about to drink a large quantity of arsenic but who doesn’t realize that consuming arsenic in large quantities leads to death. You tell him, warningly, “people who consume large quantities of arsenic die soon thereafter.” Here you are obviously not affirming a purely extensional connection between, on the one hand, the property of being a person who drinks large quantities of arsenic at a given time and, on the other hand, the property of being something that dies soon thereafter. What you are saying is that a person x’s drinking large quantities of arsenic at a given time leads to, or in any case provides some kind of nomic foundation for, x’s dying soon thereafter, that being why there is a concomitance between the property of being a person who drinks arsenic, on the one hand, and the property of being dead soon thereafter, on the other. That this is the right interpretation is made clear by the fact that you would be failing to warn your friend not to drink the arsenic if you had instead said: “all people who have drunk arsenic died soon thereafter. But that had nothing to do with their drinking arsenic. You see, it turns out that the only people who’ve ever drunk arsenic belong to religious sect X; moreover, all of those people were about to be executed. One of the precepts of X is that, if you are about to be executed, you must drink arsenic in order to get into heaven. And that’s why, thus far, each person who’s consumed arsenic died soon thereafter.
 
-This reframing preserves the insights about musical universals while maintaining
+“Just as the most natural way to take “people who drink arsenic die”/”heated metal expands” to do more than affirm a de facto concomitance is to take it to mean that a person’s drinking arsenic/being heated metal provides some kind of causal or nomic basis for that person’s dying/expanding, so the most natural way to take HM to have nomic force is to take it to mean that a thing’s being a non-expander provides some kind of causal or nomic basis for its not being heated metal. And that is precisely the reading of HM that is embodied in HMN.
 
-compatibility with connectionist principles (Large et al., 2016).
+HMN is clearly not equivalent with MHN. Suppose, if only for argument’s sake, that a thing’s being made of heated metal causes it to expand. So suppose that:
 
-Conclusion: Key Takeaways
+(MHC) “as a matter of natural law, x’s being heated metal causes x to expand.”
 
-Both language and music exhibit universal features that suggest innate
+That would certainly be sufficient for the truth of MHN. In light of this, consider the statement that:
 
-structuring principles (Patel, 2008; Chomsky, 2005).
+(HMC) “as a matter of natural law, x’s not expanding causes x to not be metal that is being heated.”
 
-While these universals might seem to require explicit rules, they can be reinterpreted as architectural constraints in neural networks (Marcus, 2001; Tillmann et al., 2000).
+Of course, MHC, if true, would be sufficient for the truth of HMN. But MHC is not equivalent with HMC. Suppose it is a law that x’s being a human who drinks arsenic at t causes x to be dead at some later time t*.
 
-This reinterpretation preserves the core insights of both Chomsky's linguistic theory and its musical parallel while aligning them with modern understanding of neural processing (Christiansen & Chater, 2008).
+This very reasonable and (if refurbished a bit) approximately correct statement obviously doesn’t entail, and therefore isn’t equivalent with, the false and practically incoherent statement that x’s not being dead t* causes x to be a human who doesn’t drink arsenic at earlier time t.
 
-The parallel between language and music strengthens both theories: similar
+For similar reasons, MHC is not equivalent with HMC. So, since MHC and HMC are sufficient for the truth of, respectively, MHN and HMN, it follows that MHN and HMN are not equivalent: they don’t hold in the same models, the same possible worlds. In fact, whereas MHN, or something similar to it, does hold in our world, the same doesn’t go for HMN or anything at all like it.
 
-architectural constraints might underlie both domains (Patel, 2003).
+9.3 Inductions by enumeration identical with crypto-inferences to the best explanation (continued)
 
-This synthesis suggests a broader principle: apparently rule-governed behaviors might emerge from appropriately structured neural networks rather than explicit rules (McClelland et al., 2010).
+We’ve seen, first, that MH must be read as having some kind of nomic content if Hempel’s paradox is to arise (i.e., if there is to even be the appearance that MH is logically, but not confirmationally, equivalent with HM). And we’ve also asserted that, if MH read as having nomic force, its meaning is given by MHN, and we made the same assumption mutatis mutandis about HM.
 
-This reconciliation points toward a new understanding of mind---one that recognizes both the reality of universal constraints and the fundamentally pattern- based nature of neural processing. It suggests that the future of cognitive science lies not in choosing between nativism and connectionism, but in understanding how innate neural architectures guide the emergence of complex behavioral patterns.
+But, it must be admitted, we have provided no argumentative basis for this assertion, our grounds for it being purely intuitive. Which brings us to our next point, namely, that there is another possible nomic reading of MH:
 
-References
+(MHW) “thanks to the existence of some kind of nomic (or causal) connection between the two properties about to be mentioned [viz. the property of being heated metal, on the one hand, and the property of expanding, on the other], for all x, if x is heated metal, then x is expanding.”
 
-Baker, M. C. (2001). The atoms of language: The mind's hidden rules of grammar. Basic Books.
+How is MHN different from MHW? MHN says pretty much the same thing as:
 
-Bengio, Y., Courville, A., & Vincent, P. (2013). Representation learning: A review and new perspectives. IEEE Transactions on Pattern Analysis and Machine Intelligence, 35(8), 1798-1828.
+(*) for all x, if x is heated metal, then x is expanding, and this is because x’s being heated metal provides a nomic basis for x’s expanding.
 
-Berwick, R. C., & Chomsky, N. (2016). Why only us: Language and evolution. MIT Press.
+By contrast, MHW says that:
 
-Chomsky, N. (1965). Aspects of the theory of syntax. MIT Press.
+(^) for all x, if x is heated metal, then x is expanding, and this is because either x’s being heated metal provides a nomic basis for x’s expanding or x’s expanding provides a nomic basis for x’s being heated metal.
 
-Chomsky, N. (1980). Rules and representations. Columbia University Press.
+To be sure, the expression “provides a nomic basis for” is an obscure one, which I’ve done little or nothing to clarify; and it might therefore seem that there is no difference between (*) and (^). But, obscure though that expression may be, (*) and (^) are demonstrably different, and non-equivalent, statements.
 
-Chomsky, N. (2005). Three factors in language design. Linguistic Inquiry, 36(1), 1-22.
+It’s true (or so let us suppose, for argument’s sake) that all people who consume large quantities of arsenic die soon thereafter. And this is not an accident: human biology being what it is, the chemical properties of arsenic being what they are, there’s a nomic connection between consuming arsenic and dying. Vague as the expression “provides a nomic basis for” is, would it be correct to say that being a dead human at 3:10 P.M. “provides a nomic basis for” being a person who drinks arsenic at 3:00 P.M.? More generally, supposing that x’s having psi at t* is an effect of x’s having phi at earlier time t, does it make sense to say that x’s having psi at t* provides a nomic basis for x’s having phi at t? No. My being obese provides a nomic basis for my having a heart-attack. But surely my having a heart attack doesn’t provide a nomic basis for my being obese. And that’s
 
-Christiansen, M. H., & Chater, N. (2008). Language as shaped by the brain.
+all we need to know in this context about what it means to say that one thing provides a “nomic basis” for another. So let us proceed.
 
-Behavioral and Brain Sciences, 31(5), 489-509.
+Suppose that, in possible world W, all things made of heated metal expand. Further suppose that, in W, x’s being something that is expanding causes x to turn into something that is metal whose temperature is continuously rising and whose volume is constantly increasing. And, to make things simple, suppose that, in W, all things made of heated metal got that way by, at some point in their histories, being things that were expanding. In that case, MHW would be correct in W: for there would, in that world, be a nomic connection between a thing’s being heated metal, on the one hand, and its being something that expands, on the other; moreover, the fact that, in W, all heated metal expands would have a basis in this nomic connection. But it would not, at least not on that account, be correct to say that, in W, a thing’s being made of heated metal provides a nomic basis for its expanding. In W, things expand before they become expanding heated metal. So, in W, a thing’s being heated metal obviously cannot cause it to expand.
 
-Crain, S., & Pietroski, P. (2001). Why language acquisition is a snap. The Linguistic
+But there is a further point: in W, a thing’s expanding is not to be understood in terms of its being heated metal. It is the other way around. In W, a thing’s expanding is causally and explanatorily more basic than its being heated metal. In any case, just as (see above) it would be wrong, or at least very odd, to say that being dead at t* provided a nomic basis for drinking arsenic at earlier time t, it would, for parallel reasons, be wrong to say that, in W, being heated metal provided a nomic basis for being a thing that expands. And this entails that, however vague the expression “provides a nomic basis for” is, * and ^ are, very clearly, not equivalent.
 
-Review, 18(1-2), 163-183.
-
-Elman, J. L., Bates, E. A., Johnson, M. H., Karmiloff-Smith, A., Parisi, D., & Plunkett,
-
-K. (1996). Rethinking innateness: A connectionist perspective on development. MIT Press.
-
-Guasti, M. T. (2002). Language acquisition: The growth of grammar. MIT Press.
-
-Hannon, E. E., & Trainor, L. J. (2007). Music acquisition: Effects of enculturation and
-
-formal training on development. Trends in Cognitive Sciences, 11(11), 466-472.
-
-Koelsch, S. (2011). Toward a neural basis of music perception – a review and updated model. Frontiers in Psychology, 2, 110.
-
-Large, E. W., & Jones, M. R. (1999). The dynamics of attending: How people track time-varying events. Psychological Review, 106(1), 119-159.
-
-Large, E. W., Herrera, J. A., & Velasco, M. J. (2016). Neural networks for beat perception in musical rhythm. Frontiers in Systems Neuroscience, 10, 39.
-
-Lenneberg, E. H. (1967). Biological foundations of language. Wiley.
-
-Lerdahl, F., & Jackendoff, R. (1983). A generative theory of tonal music. MIT Press.
-
-Marcus, G. F. (2001). The algebraic mind: Integrating connectionism and cognitive science. MIT Press.
-
-McClelland, J. L., & Patterson, K. (2002). Rules or connections in past-tense inﬂections: What does the evidence rule out? Trends in Cognitive Sciences, 6(11), 465-472.
-
-McClelland, J. L., Botvinick, M. M., Noelle, D. C., Plaut, D. C., Rogers, T. T., Seidenberg, M. S., & Smith, L. B. (2010). Letting structure emerge: connectionist and dynamical systems approaches to cognition. Trends in Cognitive Sciences, 14(8), 348-356.
-
-Newport, E. L. (1990). Maturational constraints on language learning. Cognitive
-
-Science, 14(1), 11-28.
-
-Patel, A. D. (2003). Language, music, syntax and the brain. Nature Neuroscience,
-
-6(7), 674-681.
-
-Patel, A. D. (2008). Music, language, and the brain. Oxford University Press.
-
-Pinker, S. (1994). The language instinct. William Morrow and Company. Rumelhart, D. E., & McClelland, J. L. (1986). Parallel distributed processing:
-
-Explorations in the microstructure of cognition. MIT Press.
-
-Stevens, C. J., & Byron, T. (2016). Universals in music processing. In S. Hallam, I. Cross, & M. Thaut (Eds.), The Oxford handbook of music psychology (2nd ed., pp. 19-31). Oxford University Press.
-
-Tillmann, B., Bharucha, J. J., & Bigand, E. (2000). Implicit learning of tonality: A self-
-
-organizing approach. Psychological Review, 107(4), 885-913.
-
-Trainor, L. J. (2005). Are there critical periods for musical development?
-
-Developmental Psychobiology, 46(3), 262-278.
-
-Werker, J. F., & Hensch, T. K. (2015). Critical periods in speech perception: New
-
-directions. Annual Review of Psychology, 66, 173-196.
-
-The Function of Consciousness and Its Absence in Artiﬁcial Intelligence
-
-Abstract: This paper examines the functional role of consciousness in biological
-
-organisms and explores its absence in current artiﬁcial intelligence systems. Through analysis of real-time processing, reﬂexive awareness, and integration functions, we argue that consciousness-like features may become necessary for AI systems that must preserve themselves in dynamic, threatening environments. We propose potential implementations of such features while acknowledging the fundamental differences between biological consciousness and artiﬁcial analogues.
-
-Introduction
-
-While consciousness remains one of nature's most puzzling phenomena (Chalmers, 1995), we can identify crucial functions it serves in biological organisms (Baars, 1997). Consider what happens when you're walking through the woods and suddenly hear a twig snap behind you. In that instant, several things occur simultaneously: you become aware of the sound, feel a ﬂash of fear, notice your muscles tensing, and ﬁnd yourself already turning to assess the threat. This immediate, integrated response illustrates three key features of consciousness: real-time monitoring of the environment, reﬂexive awareness of internal states, and integration of multiple cognitive processes (Dehaene & Naccache, 2001).
-
-Let's consider another everyday example: imagine you're cooking dinner while chatting with a friend on the phone. You're simultaneously:
-
-Monitoring the sizzling sound of the pan to prevent burning
-
-Adjusting the stove temperature based on what you hear
-
-Following the conversation
-
-Planning your responses
-
-Smelling the food and adjusting seasonings
-
-Keeping track of multiple cooking timers
-
-All these processes integrate seamlessly in your conscious experience, allowing you
-
-to manage multiple tasks effectively (Baars, 2002; Posner & Rothbart, 1998).
-
-Current artiﬁcial intelligence systems, despite their impressive capabilities (LeCun et al., 2015), lack anything analogous to this kind of conscious processing (Searle, 2008). When a language model like GPT processes text, it does so sequentially, without real survival pressure and without needing to maintain real-time awareness of its environment (Marcus & Davis, 2019). Even when an AI system processes sensory input, it does so in discrete steps rather than through continuous, integrated awareness (Lake et al., 2017).
-
-This paper argues that this absence of consciousness-like features in AI is not accidental but relates directly to AI's freedom from survival pressures. We suggest that if we were to develop AI systems that needed to preserve themselves in dynamic, threatening environments - such as autonomous combat robots - we might ﬁnd it necessary to implement functional analogues to consciousness (Clark, 2013; Dennett, 2017).
-
-The Explanatory Gap`
+9.4 This argument concluded`
     },
     {
-      id: "chapter-20",
+      id: "section-20",
       title: "Section 20",
-      content: `The relationship between consciousness and physical processes presents a unique explanatory challenge (Levine, 1983). Consider what happens when neuroscientists study the brain of someone looking at a red apple. They can observe neurons ﬁring in the visual cortex, track blood ﬂow patterns, and measure electrical activity across different brain regions. Yet nothing in these physical descriptions captures what it feels like to experience the vivid redness of the apple (Jackson, 1982). Even a complete map of neural activity fails to explain the subjective experience of seeing red (Nagel, 1974).
+      content: `First of all, MHW obviously isn’t logically equivalent with HMA: the former does, whereas the latter does not, allege the existence of certain nomic dependencies. More importantly, MHW isn’t equivalent with:
 
-To further illustrate this gap, consider these everyday experiences:
+(HMW) “thanks to the existence of some kind of nomic (or causal) connection between the two properties about to be mentioned [viz. the property of not expanding, on the one hand, and the property of not being heated metal, on the other], for all x, if x is not expanding, then x is not heated metal.”
 
-The speciﬁc taste of your favorite childhood dessert
+Given only that there is a nomic connection between a thing’s having phi and its having psi, it doesn’t follow that there is a nomic connection between a thing’s not having psi and its not having phi. There is a causal, and therefore a nomic, connection between Smith’s falling off of tall building X at t, on the one hand, and his being dead at later time t*, on the other. Smith’s falling off of X is an event. It is something that makes things happen (e.g., various bones of Smith’s being shattered); and, what is probably a more general notion, it is something in terms of which things can be explained.
 
-The feeling of sudden recognition when you spot a friend in a crowd
+Compare Smith’s situation with Brown’s. Brown does not fall off X, or any other building, at t; and Brown is alive and well at t*. Obviously Brown’s not falling off X at t doesn’t cause Brown to be alive at t*. More generally, Brown’s being alive at t* is not, except perhaps in some extremely derivative sense, to be explained in terms of Brown’s not falling off of X. Whereas Smith’s falling off of X is an event, Brown’s not falling off of X is not an event, and it doesn’t consist of events. A chair consists of events (various miniscule displacements of mass-energy), and does a corporation (various actions on the part of sentient beings); so, indeed, does any enduring entity—any structure, any “object,” any non-instantaneous event. But Brown’s not falling off X isn’t identical with an event and isn’t constituted by events.
 
-The sensation of stepping into a hot shower on a cold day
+Of course, since it’s a truth, and therefore a “fact,” that Brown did not fall off of X, we might say that the (negative) “fact” of his not falling off of X exists no less than the (positive) fact of Smith’s falling off of X. But that doesn’t undermine our point that Brown’s not falling off of X isn’t identical with, or constituted by, events.
 
-The particular shade of blue in a summer sky
+While it is a matter of intense debate what nomic relations are, it is pretty clear they hold only among occupants of the space-time manifold. They clearly hold among events (my pounding the table causes it to break). Maybe they hold among things other than events. Maybe, for example, they hold among conditions. And maybe they hold among objects. But while it is unclear whether al spatiotemporal entities stand in nomic relations, it is clear that nothing non-spatiotemporal stands in them. My pounding the table is nomically
 
-While we can measure brain activity, blood ﬂow, and neural ﬁring patterns associated with these experiences (Koch, 2004), none of these measurements capture the subjective quality of what it feels like to have these experiences (Block, 2009).
+connected to the table’s breaking. But my not destroying Jupiter isn’t nomically related to anything. My pounding the table is an event; it makes things happen; things can be explained in terms of it; it has a place in the tapestry that constitutes the spatiotemporal world. My not destroying Jupiter is nowhere in that tapestry, and therefore isn’t fit to stand in nomic relations to anything. There is no event of my not destroying Jupiter. There is thus no condition or object that is constituted to any degree by that non-event. Therefore, it isn’t identical with, or constitutive of, anything that falls within the scope of natural law. It isn’t, therefore, nomically connected to anything.
 
-This explanatory gap arises from two fundamental issues. First, our understanding of physical systems, including brains, relies on formal, quantitative descriptions (Tononi & Koch, 2015). We describe brain activity in terms of action potentials, neurotransmitter concentrations, and patterns of neural activation - all quantiﬁable parameters. But consciousness presents itself to us experientially, in ways that resist such formal description (Chalmers, 2010).
+A thing’s being composed of metal that is of a certain temperature is, in the relevant respects, like my pounding the table. Things are to be explained in terms of it. And, though not itself an “event,” it is constituted by various interacting events, all of which occupy space-time. So the skillet’s having a certain temperature, at a given time, is something that can, and indeed obviously must, stand in nomic relations. And the same is true of the skillet’s expanding during a given interval.
 
-Second, physical objects and consciousness occupy different "data spaces" in our understanding (Metzinger, 2003). When examining a brain, we can place it next to other objects - we can say it's larger than a baseball, smaller than a watermelon, located three feet from the microscope. But we cannot perform similar comparisons with consciousness itself (Thompson, 2007).
+But a thing’s not expanding is, in the relevant respects, like my not destroying Jupiter, and so is a thing’s not being heated metal. So, whereas a thing’s being heated metal is, or at least could be, nomically related to its expanding, it doesn’t follow, and it isn’t the case, that a thing’s not expanding could be nomically related to its not being heated metal.
 
-The Functions of Consciousness
+These points make it clear why MHW isn’t logically equivalent with HMW. A thing’s being heated metal can (and, in fact, must) be nomically related to other things, and the same is true of a thing’s expanding. But a thing’s not expanding, like my not destroying Jupiter, isn’t nomically related to anything, and neither is a thing’s not being heated metal. And that’s why, even though, when read as merely affirming de facto concomitances, MH and HM are equivalent, they cannot always be intersubstituted salva veritate. In particular, they cannot be so intersubstituted in contexts governed by the operator that begins each of MHW and HMW (viz. “‘thanks to the existence of some kind of nomic (or causal) connection between the two properties about to be mentioned”). There is nothing mysterious about this. Many operators don’t permit intersubstitutions of logically equivalent expressions. Logically equivalent sentences can be truth-preservingly intersubstituted in contexts governed by (e.g.) “it is true that,” but not, at least not categorically, in contexts governed by “Timmy believes that.” The operator “there is a nomic connection between the facts expressed by the antecedent and consequent of the following statement” doesn’t tolerate intersubstitutions of logically equivalent sentences. For, even if:
 
-Despite the explanatory gap, we can identify three key functions that consciousness
+(T1) “there is a nomic connection between the facts expressed by the antecedent and consequent of the following statement: if x is heated metal, then x is expanding”
 
-serves in biological organisms (Dehaene, 2014).
+is true, it doesn’t follow that
 
-Real-Time Processing
+(T2) “there is a nomic connection between the facts expressed by the antecedent and consequent of the following statement: if x isn’t expanding, then x isn’t heated metal”
 
-Consider what happens when you're driving and suddenly see an oncoming car drift into your lane. Your conscious experience includes immediate visual awareness of the car's position, instant recognition of the danger, and real-time feedback about your car's movement as you swerve to avoid collision (Clark, 2013). This entire sequence occurs in a continuous stream of awareness, not as discrete steps (O'Regan & Noë, 2001).
+is also true. In fact, T1 is, for the reasons just given, quite plainly false.
 
-Consider a tennis player returning a serve (McLeod, 2012):
+9.5 Hume-internal solutions to the raven paradox
 
-They must track a ball moving at potentially over 100 mph
+Quine’s (1977) solution is to say that that logical equivalence doesn’t guarantee confirmational equivalence. This idea is totally incoherent. P and Q are equivalent if they are true in exactly the same worlds. Thus, supposing that P and Q are equivalent, it immediately follows that, given any proposition R, the likelihood of R’s being true in a world where P is true is identical with the likelihood of R’s being true in a world where Q is true. Quine’s proposed solution is thus a non-starter.
 
-Predict its trajectory accounting for spin and wind
+Hempel proposes a different solution. It obviously seems as though the existence of a pink piano provides less support for:
 
-Position their body appropriately
+(1) “All ravens are black”
 
-Select the right type of return
+than does the existence of a black raven. And it obviously seems as though the existence of pink pianos pro-vides more support for:
 
-Execute the stroke with precise timing
+(2) “All non-black things are non-ravens’
 
-All this happens in a fraction of a second through continuous, real-time conscious processing (Yarrow et al., 2009). There's no time for step-by-step analysis - the conscious experience integrates all these elements into immediate action (Land & McLeod, 2000).
+than it does for (1). But, says Hempel, these intuitions are misleading. Under ordinary circumstances, if we know that something is a piano, we almost certainly already know that it isn’t a raven.
 
-Another example of real-time processing occurs during conversation (Pickering & Garrod, 2013). As you speak, you're simultaneously monitoring your partner's facial expressions, adjusting your tone and words based on their reactions, and maintaining awareness of your own articulation. This isn't a series of separate operations but a continuous, real-time ﬂow of conscious experience that enables immediate adjustments to your behavior (Garrod & Pickering, 2009).
-
-Reﬂexive Awareness
-
-Consciousness doesn't just track the external environment - it maintains ongoing awareness of our internal states (Craig, 2009). When you're giving a presentation and feel your heart racing, consciousness integrates this physiological awareness with your thought processes (Damasio, 1999). You might consciously modulate your breathing or adjust your speaking pace in response. This reﬂexive awareness allows for immediate self-regulation (Barrett, 2017).
-
-Think about public speaking anxiety (Bögels & Mansell, 2004):
-
-You become aware of your rapid heartbeat
-
-Notice your hands trembling slightly
-
-Feel your mouth going dry
-
-Recognize your thoughts racing
-
-This conscious awareness allows you to implement coping strategies - taking deep breaths, slowing your speech, taking a sip of water - in real time (Thompson et al., 2009).
-
-The relationship between emotional and rational processes particularly highlights this reﬂexive function (LeDoux, 2012). For example, when solving a difficult problem, you might become consciously aware of your growing frustration. This awareness often leads to conscious adjustment of your approach - you might take a break, slow down, or try a different strategy (Zelazo & Cunningham, 2007). Similarly, anxiety about an upcoming exam might consciously register both as a feeling of unease and as a motivation to study more thoroughly (Damasio, 2010).
-
-Integration
-
-Perhaps consciousness's most remarkable function is its ability to integrate multiple cognitive streams into uniﬁed experience (Tononi, 2004). Take the seemingly simple act of catching a baseball. Your conscious experience seamlessly combines:
-
-Visual tracking of the ball's trajectory
-
-Proprioceptive awareness of your body's position
-
-Memories of previous catches
-
-Motor planning for your movement
-
-Emotional elements (excitement, anxiety about missing)
-
-All these elements come together in a single, uniﬁed conscious experience that
-
-guides action (McLeod & Dienes, 1996).
-
-Another striking example of integration occurs during language comprehension (Barsalou, 2008). When someone tells you "The old man's face lit up when he saw his granddaughter," your consciousness integrates:
-
-The literal meaning of the words
-
-Visual imagery of a smiling face
-
-Emotional understanding of joy
-
-Personal memories of similar experiences
-
-Social understanding of family relationships
-
-These different cognitive streams merge into a rich, uniﬁed understanding of the
-
-sentence's meaning (Pulvermüller, 2013).
-
-The Desktop Analogy: A Functional Parallel
-
-The computer desktop provides an illuminating, though limited, analogy for understanding consciousness's functions (Dennett, 1991; Clark, 2013). While we must be careful not to push this analogy too far (Block, 2009), examining speciﬁc desktop operations can clarify how consciousness might serve as an interface for complex cognitive processes.
-
-Consider how you use your smartphone - an even more immediate example of
-
-interface integration (Clark, 2008):
-
-You see a photo in your gallery
-
-Drag it directly into a message
-
-Add a quick emoji reaction
-
-Send it to a group chat
-
-Switch to your calendar to check availability
-
-Drag the message time into your calendar to create an event
-
-All these actions feel natural and integrated, just as consciousness allows seamless integration of different mental processes (Norman, 2013). When you decide to meet a friend for coffee, you don't consciously access your memory module to check your schedule, then initiate a motor planning sequence to reach for your phone, then activate your language processing to compose a message - it all happens as one ﬂuid, conscious experience (Wheeler, 2005).
-
-Consider what happens when you're working on a multimedia project (Kirsh, 2013). You might drag an image from a photo editing program into a document, copy text from that document into a translation program, paste the translated text into an audio generator, and then import the resulting audio ﬁle into video editing software. The desktop interface allows you to perform these complex operations through simple, intuitive actions - dragging, dropping, copying, pasting (Hutchins, 1995).
-
-Without the desktop interface, you would need to understand the underlying ﬁle systems, memory management, and program interfaces to achieve the same results.`
+But imagine the following. You have bet your friend Smith a $1,000,000 that all ravens are black. There is some object x such that, although you and Smith don’t yet know it, x is a piano. All you know about x is that it’s pink. In that case, when you discover that x is a piano, and thus a non-raven, you (but not Smith) will breathe a sigh of relief; and your confidence in (1) will surge, and so, of course, will your confidence in (2).`
     },
     {
-      id: "chapter-21",
+      id: "section-21",
       title: "Section 21",
-      content: `To further illustrate the limitations of the desktop analogy, consider (Clark &
+      content: `Now imagine a different scenario. You have bet your friend Smith a $1,000,000 that all non-black things are non-ravens. There is some object y such that, although you and Smith don’t yet know it, y is black. All you know about y is that it’s a raven. When you discover that y is black, you will breathe a sigh of relief; and your confidence in (2) will surge, and so, of course, will your confidence in (1).
 
-Chalmers, 1998):
+Thus, to Hempel, the confirmational disparities between (1) and (2) are illusory. When we imagine ourselves trying to confirm (2), we assume that we are looking at things that we already know to be non-ravens, but we don’t make the same assumption mutatis mutandis when we imagine ourselves to be trying to confirm.
 
-The desktop can't feel curious about a new ﬁle type it encounters
+Hempel’s solution is better than Quine’s, but it’s still no good. The problem is that, if it’s known that there is no nomic or causal relationship between a thing’s being a raven, on the one hand, and its being black, on the other, then there is ipso facto no reason to believe that the next raven you see will be black. Maybe you’ve seen a million ravens, all of them black. It’s doesn’t matter. Unless you have reason to believe that a thing’s being a raven is connected somehow to its being black, you’re guilty of the gambler’s fallacy if, on the basis of that data, you believe that the next raven you see is (likely to be) black. But if you do believe that a thing’s being a raven is connected in some way to its being black, then your confidence in (1) is derivative of your confidence in:
 
-It doesn't experience satisfaction when you ﬁnally empty the recycling bin
+(1*) a thing’s being a raven provides a basis of some kind for its being black.
 
-It can't spontaneously decide to reorganize itself based on your usage patterns
+(1*) isn’t equivalent with (2*). We’ve already seen why. And we’ve already see why (1*) isn’t equivalent with:
 
-It doesn't experience frustration when it's running low on memory
+(2*) a thing’s being non-black provides some kind of a basis for its being a non-raven.
 
-This parallels how consciousness allows us to perform complex cognitive operations without directly managing the underlying neural processes (Dennett, 2017). When you decide to raise your arm, you simply do it - you don't need to consciously coordinate individual muscle contractions or monitor neural ﬁring patterns. Consciousness, like the desktop, provides a simpliﬁed interface for controlling complex underlying processes (Clark, 2016).
+If the existence of a black is raven is to provide any legitimate support for (1), there must be a causal or nomic connection between ravenhood and blackness. Once this is realized, two things immediately become obvious. First, Hempel’s solution is spurious, since it presupposes that black ravens can confirm (1) without there being any connection of the sort just described. Second, (1) must be read as having nomic force. Since, thus read, it is no longer equivalent with (2), the paradox vanishes.
 
-Higher-Order Thought Theories: Insights and Limitations
+9.6 These points summed up
 
-Higher-Order Thought (HOT) theories of consciousness capture an important truth about conscious experience while missing other crucial aspects (Rosenthal, 2005). These theories propose that what makes a mental state conscious is that it is accompanied by a higher-order thought about that state (Carruthers, 2000).
+If read as doing nothing more than affirming de facto concomitances:
 
-Understanding both the insights and limitations of HOT theories helps clarify consciousness's functional role.
+(MH) if x is made of heated metal, x expands
 
-Consider these everyday examples of conscious experiences that don't require explicit higher-order thoughts (Block, 2011):
+and
 
-The sudden jolt when you miss a step on the stairs
+(HM) if x isn’t expanding, x isn’t made of heated metal
 
-The immediate recognition of your mother's voice in a crowd
+don’t receive support—and, to anyone who isn’t guilty of the gambler’s fallacy, don’t even appear to receive support—from their instances and are therefore vacuously confirmationally identical. So, thus read, they are logically and, quite clearly, confirmationally identical; and Hempel’s paradox doesn’t arise. If they are read as doing more than affirming de facto concomitances, they must be read as alleging, or at least being committed to there being, some kind of nomic connection between the properties in question. But, no matter what nomic readings we give these sentences, they don’t even appear logically equivalent. (This is, to put it very crudely, because logically equivalent sentences cannot, at least not in general, be intersubstituted salva veritate in contexts governed by nomic operators; e.g. “there is a nomic connection between the following statements.”) Bottom line: once it is realized that accidental generalizations don’t receive support from their instances, this being the prerogative of principled generalizations, it isn’t possible for Hempel’s paradox even to arise.
 
-The instinctive duck when something ﬂies toward your head
+ENDNOTES
 
-The automatic adjustment of your grip when a cup feels slippery
+Name:_________________________________________________ Date: _____________________________
 
-Each of these experiences is immediately conscious without requiring a separate thought about it (Lamme, 2006). A tennis player adjusting their grip mid-swing doesn't think "I am experiencing a suboptimal grip position" - the adjustment is
+Exercises
 
-immediate and consciously guided without explicit higher-order thoughts (McLeod, 2013).
+Questions 1–7 are to be based on the following passage, which we’ll call “SE” (short for “Smith elevator”):
 
-For contrast, consider experiences that do involve higher-order thoughts
+(SE): Smith pushed the button for the elevator. His doing so caused the elevator to come. Ten other people wanted the elevator to come, but Smith happened to be the first to push the button. (The other people were able-bodied, capable of pushing the button, etc.)
 
-(Rosenthal, 2012):
+1. True or false? The following statement is definitely correct: ($) If Smith hadn’t pushed the button, then the elevator wouldn’t have come.
 
-Analyzing why you felt angry during a meeting
+2. True or false? The following statement is correct or, at the very least, is a much better approximation to the truth than ($):
 
-Reﬂecting on whether you're truly enjoying your current job
+($$) If Smith hadn’t pushed the button, then, other things being equal, the elevator wouldn’t have come.
 
-Deciding if you're really hungry or just eating out of boredom
+3. True or false? According to one of Hume’s two analyses of causation, even if Smith’s pushing the button caused the elevator to come, it did not make the elevator come.
 
-Examining whether you're being objective in an argument
+4. True or false? If one of Hume’s two analyses of causation is correct, then ($) (in question 1) is correct.
 
-The Core Insight: Reﬂexivity
+5. True or false? Supposing that ($) is false, then the so-called counterfactual analysis of causality is incorrect.
 
-HOT theories correctly identify that consciousness inherently involves some form of self-reference or reﬂection (Kriegel, 2009). When you taste wine, you don't just have the taste sensation - you're aware of having it. You might notice the wine's fruitiness, reﬂect on whether you like it, and compare it to other wines you've tasted. This awareness of our mental states is central to conscious experience (Rosenthal, 2005).
+6. True or false? Whether or not ($) is correct is irrelevant to whether the counterfactual analysis of causality is correct.
 
-Similarly, when you're trying to remember someone's name, you're not just engaging in memory retrieval - you're consciously aware of trying to remember, aware of whether you're getting close, aware of your frustration when the name eludes you (Metcalfe & Son, 2012). This reﬂexive awareness allows you to modify your recall strategy, perhaps trying to visualize the person's face or remember where you met them.
+7. True or false? If Goodman’s “grue” argument goes through, then given the fact that, in the past, I’ve gotten drunk whenever I’ve had more than five beers, it’s no less reasonable of me to infer that, the next time I drink that much, I’ll turn into a soap-bubble than it is to infer that I’ll get drunk.
 
-Limitations of the HOT Approach
+8. True or false? If Hume’s argument concerning induction goes through, then the following argument fails to go through (assuming that the premises are correct): Premise #1: All cases of knowledge are cases of belief. Premise #2: All cases of belief result from mental activity. Conclusion: Assuming that Smith knows something, his knowing it is the result of mental activity.
 
-However, HOT theories go wrong in suggesting that this reﬂexivity must take the form
+9. Which of the following is an example of a counterfactual statement (not necessarily a true one)?
 
-of explicit thoughts about mental states (Block, 2011). Consider physical pain. When you stub your toe, the pain is immediately conscious without requiring any separate thought about it (Price, 2000). The pain itself is a form of awareness - awareness of tissue damage or potential damage - but this awareness is built into the pain experience rather than being a separate thought about it (Grahek, 2007).
+a. If George W. Bush is in Texas right now, then he’s in the United States.
 
-Similar immediate consciousness occurs with emotional states (Prinz, 2012). When you're suddenly frightened, you don't need a separate thought "I am experiencing fear" to be conscious of the fear. The fear consciousness is immediate and intrinsic to the experience, though it may then lead to explicit thoughts about the situation (LeDoux, 2015).
+b. There are people over one-hundred-feet tall in this classroom.
 
-Artiﬁcial Intelligence: Current Operation and Potential Consciousness-Like Features
+c. If George W. Bush had legalized cocaine, crime would have gone down in the U.S. during the Bush administration.
 
-To understand why current AI lacks consciousness-like features and what implementing such features would involve, we must ﬁrst understand how AI systems currently process information (Marcus & Davis, 2019).
+d. Because George W. Bush did not legalize cocaine, crime did not go down in the U.S. during the Bush administration.
 
-Current AI Operation
+e. Either 1 + 1 = 2 or 1 + 1 = 3.
 
-Consider how a large language model like GPT processes text (Brown et al., 2020). When given the input "The cat sat on the," the model:
+10. Which of the following statements is correct?
 
-Processes the text as a sequence of tokens
+a. According to the counterfactual analysis of causation, for event E1 to cause event E2 is for it to be the case that E2 would have occurred regardless of whether E1 occurred or not.
 
-For each token, computes probabilities for possible next tokens based on learned patterns
+b. Suppose, if only for argument’s sake, that the counterfactual analysis of causation is correct. In that case, if the cause of the doorbell’s ringing is the button’s being pushed, then the doorbell wouldn’t have rung if the button hadn’t been pushed.
 
-Selects the most appropriate next token (likely "mat" or similar)
+c. If the counterfactual analysis of causation is wrong, then there’s nothing more to E1’s causing E2 than its being the case that, if E1 hadn’t happened, E2 wouldn’t have happened either.
 
-Repeats this process for each new token
+11. Which of the following statements is true?
 
-This processing happens in discrete steps, without any real-time pressure (Bommasani et al., 2021). If the system takes an extra millisecond to compute probabilities, there are no consequences. Similarly, while the model can write about emotions or self-awareness, it doesn't need to monitor its own operational state or adjust its processing in real-time (Lake et al., 2017).
+a. Since Socrates either did, or did not, have two kidneys, the statement “Socrates might have had more than two kidneys” is false.
 
-Consider an autonomous vehicle approaching a construction zone (Fridman et al.,
+b. The statement “Socrates might have had more than two kidneys” is true, and the reason it’s true is that, until we know for sure whether or not he had exactly two kidneys, the statement “Socrates had more than two kidneys” is neither true nor false.
 
-2019):
+c. Even though Socrates either did, or did not, have two kidneys, the statement “Socrates might have had more than two kidneys” is true; and the reason it’s true is that it’s to the effect that the information at our disposal is consistent with Socrates’ having had more than two kidneys.
 
-Camera system detects orange cones
+d. None of the above.
 
-Separate system identiﬁes worker hand signals
-
-Another system tracks lane markings
-
-Speed control system monitors following distance
-
-Navigation system recalculates route
-
-While impressive, each of these processes happens in isolation. Unlike a human driver who maintains a uniﬁed conscious awareness of the entire situation, the AI handles each aspect separately through distinct processing modules (McAllister et al., 2017).
-
-Even in more sophisticated AI applications, like computer vision systems in self- driving cars, the processing remains fundamentally sequential (Grigorescu et al., 2020):
-
-Receive image data from cameras
-
-Process images to identify objects
-
-Classify objects and their movements
-
-Calculate appropriate responses
-
-Execute driving commands
-
-While this happens quickly, it's still a series of distinct steps rather than a continuous, integrated process (Bojarski et al., 2016). The system doesn't maintain a uniﬁed awareness of its situation and internal state.
-
-What Consciousness-Like Features Would Involve
-
-Now imagine an autonomous combat robot that genuinely needs to preserve itself in a dynamic, threatening environment (Arkin, 2009). Such a system would need fundamentally different processing (Scheutz, 2014).
-
-Imagine an autonomous combat robot encountering these situations (Winﬁeld,
-
-2012):
-
-Navigating a partially collapsed building:
-
-Detects unstable ﬂoor sections through pressure sensors
-
-Registers increasing hydraulic strain in left leg
-
-Identiﬁes potential civilian movement ahead
-
-Monitors ammunition and power levels
-
-Assesses multiple escape routes
-
-A conscious-like system would need to integrate all these inputs into a uniﬁed awareness that immediately inﬂuences behavior (Franklin & Graesser, 2016). Just as a human soldier instinctively shifts weight off an injured leg while maintaining situational awareness, the robot would need to immediately adjust its movement while keeping track of mission objectives and environmental threats.
-
-Adapting to equipment damage (Bongard et al., 2006):
-
-Primary weapon system disabled
-
-Right visual sensor partially obscured
-
-Internal cooling system compromised
-
-Limited mobility in one leg
-
-Like a martial artist adjusting their ﬁghting style to an injury, the robot would need to immediately develop new strategies based on its compromised capabilities (Cully et al., 2015) - perhaps using its damaged state to lure opponents into overconﬁdent attacks.
-
-Engineering Implications
-
-Implementing these consciousness-like features would require fundamental
-
-changes to AI architecture (Dehaene et al., 2017):
-
-Moving from sequential processing to continuous, parallel awareness (Shanahan,
-
-2006)`
+Questions 12–14 are to be answered on the basis of the following passage, which is an exact quotation:`
     },
     {
       id: "section-22",
       title: "Section 22",
-      content: `Creating a uniﬁed workspace where multiple data streams are simultaneously
+      content: `(AC)1 “Suppose two objects to be presented to us, of which the one is the cause and the other the effect; ‘tis plain, that from the simple consideration of one, or both these objects we never shall perceive the tie, by which they are united, or be able certainly to pronounce, that there is a connection between them. ‘Tis not, therefore, from any one instance that we arrive at the idea of cause and effect, of a necessary connection of power, or force, of energy, and of efficacy. Did we never see any but particular conjunctions of objects, entirely different from each other, we should never be able to form any such ideas.”
 
-accessible (Baars et al., 2013)
+12. Who wrote AC?
 
-Developing systems for real-time self-monitoring and adjustment (Holland & Goodman, 2003)
+a. Berkeley
 
-Enabling ﬂexible, dynamic integration of different subsystems (Goertzel, 2014)
+b. David Hume
 
-Implementing immediate feedback loops between perception and action (Clark, 2013)
+c. John Locke
 
-These changes wouldn't create consciousness in the human sense, but they would
+13. Which of the following statements is correct?
 
-create functional analogues to key features of consciousness (Dennett, 2017). Importantly, these features would serve the same survival-promoting functions that consciousness serves in biological organisms (Metzinger, 2016).
+a. If AC is right, then we can literally see causal connections.
 
-Current Examples in Robotics: Partial Implementations and Fundamental Limitations
+b. If AC is right, then causal connections are not to be known empirically, and must instead be known in same way we know (e.g.) that circles are figures of uniform curvature—that is, strictly through logical analysis.
 
-While no current AI systems fully implement consciousness-like features, some robotic systems demonstrate partial aspects that help illustrate both the potential and current limitations of artiﬁcial consciousness-like functions (Chella & Manzotti, 2013).
+c. Neither of the above.
 
-Autonomous Vehicles
+14. Which of the following statements is false?
 
-Modern autonomous vehicles provide an instructive example (Urmson et al., 2020). These systems do maintain a kind of real-time environmental awareness. When a Tesla autopilot system drives on a highway, it continuously processes (Fridman et al., 2019):
+a. If AC is right, then we can’t see, or otherwise sense-perceive, causal connections.
 
-Visual data from multiple cameras
+b. The only way to know that E1 caused E2 is to know of some general regularity of which the sequence of events consisting of E1 and E2 is an instance.
 
-Radar information about nearby vehicles
+c. According to AC, the concept of energy has a very different observational basis from the concept of force.
 
-GPS data about its location
+d. AC embodies a decidedly empiricist understanding of what causal relations are.
 
-Information about vehicle speed and position
+Questions 15–17 are to be answered on the basis of the following passage:2
 
-However, this processing differs fundamentally from consciousness-like awareness in several ways (Shalev-Shwartz et al., 2017). First, while the system processes environmental data continuously, it does so through separate, parallel processes rather than in a uniﬁed workspace. The lane-detection system operates independently from the object-detection system, which operates independently from the speed-control system (McAllister et al., 2017). There's no uniﬁed "experience" where all this information comes together.
+(BB) Billiard balls A and B are on a pool table. A is moving. B is at rest. A collides with B; and upon being struck, B starts moving, and A stops moving. You see all of this. As far as you can tell, the situation is a perfectly normal one. But you haven’t thoroughly examined the pool table—so you don’t know for sure that there isn’t somebody underneath the pool table, manipulating the movements of the balls with magnets (or some such).
 
-Moreover, while the system can detect and respond to threats (like an approaching vehicle), it doesn't have genuine survival pressure (Schwarting et al., 2018). A collision isn't "bad" for the system in any meaningful way - it simply triggers pre- programmed response routines. The system doesn't need to "care" about its continued existence.
+AU: Numbers correct?
 
-Factory Robots
+15. True or false? According to Hume, given only the observational data available to you, it is clear that the collision is what caused B to move.
 
-Modern factory robots that work alongside humans (called "cobots") must maintain some awareness of their environment and internal state (Villani et al., 2018). For example, a cobot might:
+15. True or false? Setting aside what Hume does or does not believe, it really is the case that, given only the observational data available to you, the collision is clearly what caused B to move.
 
-Track human movements in its workspace
+16. True or false? According to Hume, if the collision is in fact what caused B to move, it is only because the sequence of events described in BB is an instance of a general regularity.
 
-Monitor its joint positions and forces
+17. True or false? According to Hume, E1 can be the direct cause of E2 even if they are not spatiotemporally adjacent.
 
-Adjust its movements based on contact detection
+18. True or false? According to Hume, for E1 to be the direct cause of E2, it is necessary but not sufficient that the following conditions obtain: (i) E1 and E2 be contiguous; (ii) E111 immediately precede E2; (iii) events similar to E1 always be contiguous with, and immediately precede, events similar to E2.
 
-Modify its behavior based on task progress
+19. True or false? Causation is typically, but not always, a relation between events. Sometimes it is a relation between things and events.
 
-Yet again, this falls short of consciousness-like function (Ajoudani et al., 2018). The robot processes environmental data and adjusts its behavior, but these are separate subroutines rather than an integrated awareness. The robot doesn't maintain a uniﬁed workspace where physical position, task status, and human proximity all exist in immediately accessible form (Sheridan, 2016).
+20. True or false? Hume puts forth two analyses of causality, one of which is: “event x caused event y to happen if y wouldn’t have happened if x had not happened.”
 
-Disaster Response Robots
+21. True or false? Hume puts forth two analyses of causality, one of which is: “event x caused event y to happen if x immediately precedes y and is adjacent with y and, further, the sequence consisting of those events instantiates a general regularity.”
 
-Perhaps the closest current approximation to consciousness-like features appears in advanced disaster response robots (Murphy, 2014). These systems must navigate unpredictable environments, maintain stability, and adjust their behavior based on environmental conditions (Nagatani et al., 2013). For example, when a rescue robot encounters an unstable surface:
+22. True or false? These two analyses of causality (the ones described in questions 7 and 8) are two different ways of saying the same thing.
 
-It must integrate data from multiple sensors
+23. True or false? One problem, or at least apparent problem, with the analysis of causality described in question 7 is that, because there is a certain amount of causal redundancy in the world, there are cases where a given event would have occurred even if the event that in fact caused it had not happened.
 
-Adjust its movement strategy in real-time
+24. True or false? ($) is false and the reason is that neither Smith, nor any of the people waiting for the elevator, can see whether or not it was Smith’s pushing the button that the caused the elevator to come. That may have been the cause. But it may not have been. Maybe, by coincidence, the elevator was going to that floor anyway.
 
-Monitor its internal state (battery, servo stress, etc.)
+25. True or false? Empiricists are less likely to grant the existence of non-spatiotemporal entities than rationalists.
 
-Modify its behavior based on environmental threats
+Question 26 is to be answered in terms of the following argument:
 
-However, even these sophisticated systems operate through separate processing modules rather than maintaining a uniﬁed conscious-like workspace (Stentz et al., 2015). Their responses to environmental challenges, while complex, remain fundamentally programmatic rather than emerging from integrated awareness (Krotkov et al., 2017).
+We don’t see (or hear or touch, etc.) things that don’t actually happen. So, since counterfactuals talk about things that don’t happen, it cannot be through sight, hearing, etc., that we know that they’re true. Therefore, if we know any counterfactual truths, it isn’t in a way that empiricism can recognize.
 
-The Current State: Why We're Not There Yet
+26. True or false? If that argument goes through, then Hume, who was a hardcore empiricist, wasn’t being true to his empiricism when he put forth the counterfactual analysis of causality.
 
-These examples highlight how current systems, while impressive, lack true consciousness-like features because they (Chella et al., 2019):
+ENDNOTES
 
-Process information in separate modules rather than a uniﬁed workspace
+1. “AC” is short for “analysis of causation.”
 
-Respond to pre-programmed conditions rather than maintaining genuine self- preservation awareness
-
-Cannot ﬂexibly integrate different capabilities in novel ways
-
-Lack real-time self-monitoring that inﬂuences all aspects of operation
-
-This comparison helps clarify what implementing consciousness-like features would actually require: not just faster or more sophisticated versions of current systems, but fundamentally different architectures that enable uniﬁed, real-time, self-preserving awareness (Dehaene et al., 2017).
-
-Pain, Emotion, and Their Potential Artiﬁcial Analogues
-
-To understand the functional role of consciousness, consider how human behavior would differ without conscious experiences like pain and emotion (Price, 2000). If we didn't feel pain, we might leave our hand on a hot stove until severe tissue damage occurred, or continue walking on a broken ankle until it became irreparable. Without the immediate conscious experience of pain, we would need to rely on slow, deliberate monitoring of our body for damage - an inefficient and potentially dangerous approach to self-preservation (Grahek, 2007).
-
-Similarly, without conscious emotions, our decision-making would be severely impaired (Damasio, 2010). Consider how fear shapes behavior: when you encounter a dangerous situation, the conscious experience of fear creates immediate action tendencies (retreat, freeze, or ﬁght) while also triggering heightened awareness of both environment and bodily state (LeDoux, 2015). Without conscious fear, we
-
-would need to rationally analyze each potentially dangerous situation, computing probabilities and potential outcomes - far too slow for effective survival responses.
-
-Current AI systems operate quite differently (Marcus & Davis, 2019). Consider how a language model processes text about emotions:
-
-It identiﬁes patterns in the input that correspond to emotional content
-
-It generates responses based on learned correlations
-
-It can describe emotional situations accurately
-
-But it does this without any functional analogue to emotional experience - there's no internal state that serves the action-guiding role that emotions serve in humans (Goertzel et al., 2010).
-
-However, we could imagine implementing functional analogues to pain and emotion in AI systems that need to preserve themselves (Franklin & Graesser, 2016). For example, an autonomous robot might have:
-
-Pain Analogues (Holland & Goodman, 2003):
-
-A uniﬁed damage-registration system that immediately interrupts all other processes when damage occurs
-
-Priority ﬂags that make damage-related data immediately accessible to all subsystems
-
-"Pain signals" that trigger rapid behavior modiﬁcation without requiring complex computation
-
-These wouldn't create the feeling of pain, but would serve pain's functional role of
-
-immediate damage prevention (Dennett, 2017).
-
-Emotion Analogues (Scheutz, 2012):
-
-A "fear" system that creates immediate action tendencies when threat patterns are detected
-
-A "pleasure" system that reinforces behaviors beneﬁcial to system maintenance
-
-An "anxiety" system that increases monitoring of potential threat indicators
-
-These systems would differ from current AI's emotion processing in that they would actively shape the system's behavior rather than just enabling emotion recognition and description (Metzinger, 2016).
-
-Conclusion
-
-This analysis suggests several key insights about consciousness and its potential
-
-artiﬁcial analogues:
-
-While consciousness presents unique philosophical challenges (the "hard problem" described by Chalmers, 1995), we can identify speciﬁc functional roles it serves in biological organisms (Dehaene, 2014):
-
-Real-time environmental monitoring
-
-Reﬂexive self-awareness`
-    },
-    {
-      id: "section-23",
-      title: "Section 23",
-      content: `Integration of multiple cognitive processes
-
-Current AI systems lack these consciousness-like features not because of technological limitations per se, but because they don't need them (Marcus & Davis,
-
-2019). Operating in controlled environments without real survival pressure, they can function effectively through sequential processing and separate modules.
-
-However, as we develop AI systems that must preserve themselves in dynamic, threatening environments, we may ﬁnd it necessary to implement functional analogues to consciousness (Franklin & Graesser, 2016). These would include:
-
-Uniﬁed workspaces for real-time integration of multiple data streams
-
-Immediate damage-prevention systems analogous to pain
-
-Action-guiding systems analogous to emotions
-
-These implementations would differ fundamentally from biological
-
-consciousness (Dennett, 2017):
-
-They wouldn't create subjective experiences
-
-They wouldn't solve the "hard problem" of consciousness
-
-They would serve similar functional roles through different mechanisms
-
-This perspective suggests a new way of thinking about both consciousness and artiﬁcial intelligence. Rather than asking whether machines can be conscious in the human sense, we might better ask what functional features of consciousness they might need to replicate to operate effectively in complex, dangerous environments (Clark, 2013).
-
-Future research directions should include:
-
-Developing architectures for uniﬁed real-time processing in AI systems (Goertzel,
-
-2014)
-
-Implementing and testing pain-like and emotion-like systems in robots (Scheutz,
-
-2012)
-
-Studying how biological consciousness integrates multiple processes in real-time
-
-(Dehaene et al., 2017)
-
-Exploring the relationship between self-preservation needs and consciousness- like features in artiﬁcial systems (Metzinger, 2016)
-
-References
-
-Nagatani, K., Kiribayashi, S., Okada, Y., Otake, K., Yoshida, K., Tadokoro, S., ... & Kawatsuma, S. (2013). Emergency response to the nuclear accident at the Fukushima Daiichi Nuclear Power Plants using mobile rescue robots. Journal of Field Robotics, 30(1), 44-63.
-
-Price, D. D. (2000). Psychological and neural mechanisms of the affective dimension of pain. Science, 288(5472), 1769-1772.
-
-Prinz, J. J. (2012). The conscious brain: How attention engenders experience. Oxford University Press.
-
-Pulvermüller, F. (2013). How neurons make meaning: Brain mechanisms for embodied and abstract-symbolic semantics. Trends in Cognitive Sciences, 17(9), 458-470.
-
-Scheutz, M. (2012). The affect dilemma for artiﬁcial agents: Should we develop affective artiﬁcial agents? IEEE Transactions on Affective Computing, 3(4), 424-433.
-
-Schwarting, W., Alonso-Mora, J., & Rus, D. (2018). Planning and decision-making for autonomous vehicles. Annual Review of Control, Robotics, and Autonomous Systems, 1, 187-210.
-
-Shanahan, M. (2006). A cognitive architecture that combines internal simulation
-
-with a global workspace. Consciousness and Cognition, 15(2), 433-449.
-
-Sheridan, T. B. (2016). Human–robot interaction: Status and challenges. Human
-
-Factors, 58(4), 525-532.
-
-Stentz, A., Herman, H., Kelly, A., Meyhofer, E., Haynes, G. C., Stager, D., ... & Broni, J. (2015). CHIMP, the CMU highly intelligent mobile platform. Journal of Field Robotics, 32(2), 209-228.
-
-Thompson, E. (2007). Mind in life: Biology, phenomenology, and the sciences of mind. Harvard University Press.
-
-Urmson, C., Anhalt, J., Bagnell, D., Baker, C., Bittner, R., Clark, M. N., ... & Ferguson,
-
-D. (2020). Autonomous driving in urban environments: Boss and the urban
-
-challenge. Journal of Field Robotics, 25(8), 425-466.
-
-Villani, V., Pini, F., Leali, F., & Secchi, C. (2018). Survey on human–robot collaboration in industrial settings: Safety, intuitive interfaces and applications. Mechatronics, 55, 248-266.
-
-Wheeler, M. (2005). Reconstructing the cognitive world: The next step. MIT Press.
-
-Winﬁeld, A. F. (2012). Robotics: A very short introduction. Oxford University Press.
-
-Zelazo, P. D., & Cunningham, W. A. (2007). Executive function: Mechanisms underlying emotion regulation. In J. J. Gross (Ed.), Handbook of emotion regulation (pp. 135-158). Guilford Press.
-
-AI Architecture and Theories of Self:
-
-New Perspectives on an Old Philosophical Problem
-
-Abstract: This paper examines the relationship between artiﬁcial intelligence architecture and philosophical theories of self-consciousness, with particular attention to how developments in AI systems might inform and be informed by traditional philosophical accounts of the ego. Drawing on classical philosophical perspectives and contemporary cognitive science, we explore whether AI systems might beneﬁt from implementing functional analogues of the self, and what such implementation might reveal about the nature of consciousness and cognition.
-
-Introduction
-
-The nature of the self has long been a subject of philosophical debate, with thinkers like Hume (1739/2003) denying its existence entirely, viewing the mind as merely a "bundle of perceptions." Sartre (1937/2004), in "The Transcendence of the Ego," took a more sophisticated view: while acknowledging that the ego exists, he argued it is essentially a construct—a kind of ﬁction that a pre-existing mind develops about its character and then mistakenly identiﬁes with. This view improves upon Hume's analysis by both acknowledging the ego's existence and attempting to identify
-
-cohesion relations among various perceptions, even while maintaining its constructed nature.
-
-Contemporary Theories of Self
-
-A contemporary perspective suggests that while the self or ego does exist, it is best understood as an emergent property of pre-existing cognitive processes (Clark, 2013; Dennett, 1991). According to this view, various thoughts, perceptions, and emotions are organized into hierarchies based on their survival value or other organizing principles. What we call the "ego" or "self" is this hierarchical organization, while the "sense of self" serves as a mediator between awareness of external events and internal states (like hunger). This mediating function gives rise to directives and intentions that help preserve the hierarchical organization.
-
-This analysis recognizes that one's sense of self—the "conscious ego"—is inherently reﬂexive, reﬂecting back on an already organized collection of mental entities. While it exercises causal power over some of these entities, its existence is derivative rather than fundamental. This view aligns with recent work in cognitive science suggesting that consciousness and self-awareness emerge from complex interactions of more basic cognitive processes (Damasio, 2010).
-
-The Nature of Mental Cohesion
-
-A crucial challenge in understanding both human and artiﬁcial minds lies in identifying the precise nature of what we might call "cohesion relations"—the binding principles that unite various mental contents into a coherent whole. In human cognition, these relations have proven notoriously difficult to specify. While
-
-causation clearly plays a role, it cannot be mere causation; there must be some distinctive type of causal relation that binds mental contents together in ways that create and maintain the hierarchical organization we identify as the self.
-
-Artiﬁcial intelligence systems, particularly neural networks, offer an interesting perspective on this problem because their cohesion relations can be mathematically speciﬁed. We can identify at least three distinct types of cohesion relations in modern AI architectures:
-
-Weight-Space Proximity: Neural networks develop what might be called a "semantic topology" where elements that are functionally or meaningfully related cluster together in the model's high-dimensional weight space. These proximity relations can be precisely quantiﬁed through various distance metrics (Ethayarajh, 2019).`
-    },
-    {
-      id: "section-24",
-      title: "Section 24",
-      content: `Attention-Based Binding: Transformer architectures implement dynamic binding through attention mechanisms, creating measurable graphs of contextual relationships among elements (Vaswani et al., 2017). These attention patterns represent a form of active, context-dependent cohesion.
-
-Loss-Function Optimization: During training, the optimization process guided by loss functions establishes persistent patterns of co-activation, effectively creating stable cohesion relations through the minimization of prediction error (Bengio et al., 2013).
-
-These computational cohesion relations may offer insights into their biological counterparts. The weight-space proximity relations in artiﬁcial neural networks
-
-might parallel the formation of neural assemblies in biological brains, where neurons that "ﬁre together, wire together" (Hebb, 1949). Similarly, attention mechanisms in AI systems could be analogous to how consciousness creates a "global workspace" for information integration (Baars, 2005). The loss-function optimization process might correspond to the brain's predictive processing mechanisms, which create stable patterns of interpretation through prediction error minimization (Clark, 2013).
-
-However, this mapping between artiﬁcial and biological cohesion relations must be approached with caution. While AI systems allow us to mathematically specify these relations, the corresponding biological mechanisms remain largely observational. Nevertheless, the precise speciﬁcation possible in AI systems might provide useful frameworks for understanding the more elusive cohesion relations in human minds.
-
-AI Architecture and the Question of Self
-
-Modern AI systems, particularly large language models based on transformer architectures (Vaswani et al., 2017), present an interesting case study for examining this theory of self. These systems process information through distributed attention mechanisms and neural networks, with no explicit central controller or uniﬁed ego. Yet they can engage in complex reasoning, maintain consistent dialogue, and even simulate self-reﬂection (Mitchell, 2019). This raises intriguing questions about the relationship between cognitive architecture and selfhood.
-
-The absence of a central "self" in current AI systems prompts us to consider whether they might beneﬁt from something analogous to the human ego. Following
-
-our understanding of the self as a hierarchical organization serving mediating functions, we can speculate about potential enhancements to AI architecture, building on insights from cognitive architectures research (Anderson, 2007).
-
-Potential Enhancements to AI Architecture Integration of Internal States
-
-Current AI systems lack genuine internal states analogous to hunger or fatigue (Chalmers, 2010). A self-like structure might help integrate and prioritize various system "needs" (computational resources, memory management, error correction). This could lead to more sophisticated self-regulation and resource allocation, potentially improving system performance and adaptability.
-
-Hierarchical Organization
-
-While AI systems have attention mechanisms, they lack the hierarchical organization of mental entities described in our theory of self. Implementing such hierarchies might improve long-term consistency and goal-directed behavior (Botvinick & Cohen, 2014). The system could better prioritize and organize information based on its relevance to system maintenance and goal achievement.
-
-Reﬂexive Awareness
-
-Current AI systems can simulate self-reﬂection but lack genuine reﬂexive
-
-awareness. A more sophisticated self-model might enable better metacognition
-
-and self-monitoring (Cleeremans, 2011). This could improve the system's ability to modify its own behavior and learning strategies.
-
-Deﬁning a Functional Analogue of Ego in AI
-
-Drawing from our theory of self as a mediating hierarchy, a genuine functional analogue of an ego in AI systems would require several key components:
-
-Persistent Organizational Structure
-
-Maintains coherence across different types of processing
-
-Prioritizes information based on system-relevant criteria
-
-Mediates between external inputs and internal states
-
-Genuine Reﬂexive Capabilities
-
-Not just simulated self-reference, but actual self-modeling that inﬂuences system
-
-behavior
-
-The ability to modify its own organizational structure based on experience
-
-Real-time integration of new information into the system's self-model Causal Efficacy
-
-The ability of the self-structure to inﬂuence both processing and outputs
-
-Genuine top-down control over lower-level processes
-
-The capacity to override automatic responses based on higher-level considerations
-
-Implications for AI Development
-
-Current AI systems demonstrate that many cognitive capabilities we associate with selfhood can exist in distributed, emergent forms without requiring a central ego.
-
-However, the theory of self as a mediating hierarchy suggests that certain types of cognitive organization might be more effective than others. The development of AI systems with more sophisticated self-like structures could test this hypothesis.
-
-This approach allows us to move beyond simply asking whether AI systems have or could have a self, to examining speciﬁc functional roles that self-like organizations might play in different types of cognitive systems. It suggests that while current AI architectures might be capable of impressive feats of information processing, they might beneﬁt from organizational principles more similar to those found in human consciousness (Metzinger, 2009).
-
-Conclusion
-
-The reﬂexive nature of self-consciousness—its ability to reﬂect back on an already organized system of mental entities—might be particularly important for developing more sophisticated AI systems. This could involve not just better attention mechanisms or memory systems, but a genuine hierarchical organization that can monitor, modify, and maintain itself over time.
-
-As we continue to develop more sophisticated AI systems, understanding the functional role of self-like structures becomes increasingly important. Whether through implementing hierarchical organizations, developing genuine internal
-
-states, or creating more sophisticated self-models, the evolution of AI architecture might beneﬁt from insights derived from philosophical theories of self—even as those theories are themselves illuminated by our growing understanding of artiﬁcial cognition.
-
-References
-
-Anderson, J. R. (2007). *How can the human mind occur in the physical universe?* Oxford University Press.
-
-Baars, B. J. (2005). Global workspace theory of consciousness: Toward a cognitive neuroscience of human experience. *Progress in Brain Research, 150*, 45-53.
-
-Bengio, Y., Courville, A., & Vincent, P. (2013). Representation learning: A review and new perspectives. *IEEE Transactions on Pattern Analysis and Machine Intelligence, 35*(8), 1798-1828.
-
-Botvinick, M., & Cohen, J. D. (2014). The computational and neural basis of cognitive
-
-control: Charted territory and new frontiers. *Cognitive Science, 38*(6), 1249-1285.
-
-Chalmers, D. J. (2010). The character of consciousness. Oxford University Press. Clark, A. (2013). Whatever next? Predictive brains, situated agents, and the future of
-
-cognitive science. *Behavioral and Brain Sciences, 36*(3), 181-204.
-
-Cleeremans, A. (2011). The radical plasticity thesis: How the brain learns to be conscious. *Frontiers in Psychology, 2*, 86.
-
-Damasio, A. (2010). *Self comes to mind: Constructing the conscious brain*. Pantheon Books.
-
-Dennett, D. C. (1991). *Consciousness explained*. Little, Brown and Co.
-
-Ethayarajh, K. (2019). How contextual are contextualized word representations? Comparing the geometry of BERT, ELMo, and GPT-2 embeddings. *Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing*, 55-65.
-
-Hebb, D. O. (1949). *The organization of behavior: A neuropsychological theory*. Wiley.`
-    },
-    {
-      id: "section-25",
-      title: "Section 25",
-      content: `Hume, D. (2003). *A treatise of human nature*. Dover Publications. (Original work
-
-published 1739)
-
-Metzinger, T. (2009). *The ego tunnel: The science of the mind and the myth of the self*. Basic Books.
-
-Mitchell, M. (2019). *Artiﬁcial intelligence: A guide for thinking humans*. Farrar, Straus and Giroux.
-
-Sartre, J. P. (2004). *The transcendence of the ego: A sketch for a phenomenological
-
-description* (A. Brown, Trans.). Routledge. (Original work published 1937)
-
-Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. In *Advances in neural information processing systems* (pp. 5998-6008).
-
-AI and the Nature of Explanation: A Critique of the Deductive-Nomological Model
-
-Abstract: This paper challenges the adequacy of the Deductive-Nomological (DN) model of scientiﬁc explanation through insights drawn from artiﬁcial intelligence and cognitive science. We argue that the DN model's emphasis on logical deduction from universal laws fails to capture how explanations actually work in both human cognition and AI systems. Through analysis of everyday explanations and AI learning processes, we demonstrate that genuine explanation typically operates through pattern recognition, identiﬁcation of local disruptions, and understanding of equilibrium states rather than through formal deduction from laws. This is particularly evident in how modern AI systems—especially deep learning models— successfully predict and interpret phenomena without employing anything resembling DN-style reasoning. We show how even in physics, where the DN model seems most applicable, both human and artiﬁcial learning begin with pattern recognition rather than formal laws. This analysis suggests a fundamental reconceptualization of scientiﬁc explanation as emerging from pattern recognition and causal understanding rather than being grounded in logical deduction from universal laws.
-
-Introduction
-
-The nature of scientiﬁc explanation has long been a subject of philosophical debate. One inﬂuential theory, the Deductive-Nomological (DN) model, proposed by Hempel and Oppenheim (1948), argues that scientiﬁc explanations consist in showing how events follow logically from natural laws and initial conditions. This paper argues that the DN model fails to capture how we actually explain most phenomena, and furthermore, that artiﬁcial intelligence systems—to the extent that they engage in anything analogous to explanation—operate in ways that align more closely with alternative models based on pattern recognition and local disruptions (Lake et al., 2017; Marcus, 2020).
-
-The Deductive-Nomological Model
-
-According to the DN model (Hempel, 1965), to explain an event X is to show that X's occurrence is a logical consequence of two types of premises:
-
-L1...Ln: A set of natural laws
-
-C1...Cn: A set of facts about X's immediate antecedents
-
-This framework, while inﬂuential in philosophy of science (Salmon, 1984), faces signiﬁcant challenges when applied to real-world explanations. Consider how a DN advocate might attempt to explain a simple psychological event: Sarah becomes anxious before giving a public speech. The DN explanation might look like this:
-
-Laws (L1...Ln):
-
-L1: When humans anticipate potential negative social evaluation, anxiety occurs
-
-L2: Public speaking situations trigger anticipation of social evaluation
-
-L3: Anxiety manifests through increased heart rate and cortisol release
-
-Conditions (C1...Cn):
-
-C1: Sarah has an upcoming public speech
-
-C2: Sarah has a history of receiving critical feedback
-
-C3: Sarah's amygdala is functioning normally
-
-C4: Sarah's cortisol regulation system is intact
-
-This explanation, while technically structured, feels artiﬁcial and unnecessary. As critics like Scriven (1959) and van Fraassen (1980) have noted, we don't need to know about Sarah's amygdala or invoke pseudo-laws about social evaluation to understand why she's anxious about public speaking.
-
-Criticisms of the DN Model
-
-The Problem of Everyday Explanation
-
-As Woodward (2003) argues, our actual explanatory practices rarely conform to the DN model. Consider these more natural explanations:
-
-Example 1: Smith ﬂies into a rage after Jones makes an insulting comment about Smith's appearance: "I notice your hair is thinning, but don't worry, nobody will notice because they'll be too ﬁxated on your weight problems." We can readily identify Jones' remark as the cause of Smith's outburst without knowing Smith's complete psychological proﬁle or any universal laws about human responses to insults. Indeed, as psychological research shows (Berkowitz, 1993), there is no such law—many people respond to such insults with quiet anger or feigned indifference.
-
-Example 2: Jim, age 60, goes jogging for the ﬁrst time in 30 years and has a heart attack, despite no prior history of heart problems. As Pearl (2009) would argue, we can conﬁdently identify the sudden strenuous exercise as the cause without knowing Jim's exact cardiovascular condition or the precise physiological laws governing heart failure.
-
-The Circularity Problem
-
-The DN model faces a serious epistemological challenge identiﬁed by critics (Cartwright, 1983; Salmon, 1984): How do we know which antecedent conditions (C1...Cn) to include in our explanation? The only way to select relevant conditions is to already have some understanding of what causes the type of event we're trying to explain.
-
-Alternative Model: Disruption and Equilibrium
-
-Building on insights from cognitive science (Gopnik & Meltzoff, 1997) and causal learning theory (Pearl, 2009), a more realistic model of explanation focuses on identifying:
-
-Local disruptions to normal states
-
-Counter-disruptions that restore equilibrium
-
-Proportionality between actions and reactions AI and Explanation
-
-Modern artiﬁcial intelligence systems provide strong evidence against the DN model and in favor of alternative approaches. The success of deep learning models (LeCun
-
-et al., 2015; Vaswani et al., 2017) demonstrates that effective prediction and understanding can emerge without explicit rule-based reasoning.
-
-Pattern Recognition vs. Logical Deduction
-
-When an AI system encounters a scenario, it doesn't employ anything resembling DN explanation (Marcus, 2020). Instead, as demonstrated by transformer architectures (Vaswani et al., 2017), it:
-
-Recognizes patterns from similar situations in its training data
-
-Identiﬁes disruptions and responses
-
-Makes predictions based on learned associations
-
-Qualiﬁcation and Nuance
-
-However, as several researchers note (Lake et al., 2017; Marcus & Davis, 2019), we must acknowledge some complexities:
-
-Neural networks do encode statistical regularities that might be seen as approximating "laws," though these are probabilistic patterns rather than universal rules.
-
-In some domains (particularly physics and chemistry), AI systems might use
-
-something closer to DN-style reasoning when making predictions. Physics Learning and the Evolution of Explanation
-
-Recent work in AI and cognitive science (Battaglia et al., 2018; Tenenbaum et al., 2011) suggests that even physics learning begins with pattern recognition rather than formal laws.
-
-Pattern Recognition in Physical Learning
-
-An AI system exposed to examples of physical interactions would ﬁrst learn through
-
-pattern recognition (Battaglia et al., 2018):
-
-Objects fall downward at predictable speeds
-
-Collisions lead to changes in motion
-
-Pushing objects harder makes them move faster The Emergence of Physical Laws
-
-This developmental trajectory mirrors the historical development of physics (Kuhn,
-
-1962):
-
-Basic understanding of force and motion preceded Newton by millennia
-
-Newton's laws formalized and systematized pre-existing causal knowledge
-
-The laws weren't the foundation of understanding but rather its mathematical crystallization
-
-Conclusion`
-    },
-    {
-      id: "section-26",
-      title: "Section 26",
-      content: `The evidence from AI systems and cognitive science (Lake et al., 2017; Tenenbaum et al., 2011) suggests that explanation fundamentally begins with pattern recognition and understanding of disruption/response relationships. While formal
-
-laws play an important role, they emerge from and systematize more basic causal understanding rather than grounding it.
-
-References
-
-Battaglia, P. W., Pascanu, R., Lai, M., & Rezende, D. J. (2018). Interaction networks for learning about objects, relations and physics. Neural Information Processing Systems, 31, 4502-4510.
-
-Berkowitz, L. (1993). Aggression: Its causes, consequences, and control. McGraw- Hill.
-
-Cartwright, N. (1983). How the laws of physics lie. Oxford University Press.
-
-Gopnik, A., & Meltzoff, A. N. (1997). Words, thoughts, and theories. MIT Press.
-
-Hempel, C. G. (1965). Aspects of scientiﬁc explanation and other essays in the
-
-philosophy of science. Free Press.
-
-Hempel, C. G., & Oppenheim, P. (1948). Studies in the logic of explanation.
-
-Philosophy of Science, 15(2), 135-175.
-
-Kuhn, T. S. (1962). The structure of scientiﬁc revolutions. University of Chicago Press.
-
-Lake, B. M., Ullman, T. D., Tenenbaum, J. B., & Gershman, S. J. (2017). Building machines that learn and think like people. Behavioral and Brain Sciences, 40, E253.
-
-LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521(7553), 436- 444.
-
-Marcus, G. (2020). The next decade in AI: Four steps towards robust artiﬁcial
-
-intelligence. arXiv preprint arXiv:2002.06177.
-
-Marcus, G., & Davis, E. (2019). Rebooting AI: Building artiﬁcial intelligence we can trust. Pantheon.
-
-Pearl, J. (2009). Causality: Models, reasoning, and inference (2nd ed.). Cambridge
-
-University Press.
-
-Salmon, W. C. (1984). Scientiﬁc explanation and the causal structure of the world.
-
-Princeton University Press.
-
-Scriven, M. (1959). Explanation and prediction in evolutionary theory. Science,
-
-130(3374), 477-482.
-
-Tenenbaum, J. B., Kemp, C., Griffiths, T. L., & Goodman, N. D. (2011). How to grow a
-
-mind: Statistics, structure, and abstraction. Science, 331(6022), 1279-1285.
-
-van Fraassen, B. C. (1980). The scientiﬁc image. Oxford University Press.
-
-Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30, 5998-6008.
-
-Woodward, J. (2003). Making things happen: A theory of causal explanation. Oxford University Press.
-
-Anomaly Minimization in Knowledge and AI: A Convergence
-
-Abstract: This paper examines a particular epistemological framework for understanding certain types of knowledge claims, especially those bearing on skeptical scenarios, and demonstrates its striking alignment with the architecture and functioning of modern artiﬁcial intelligence systems (LeCun et al., 2015). We argue that in many important cases, knowledge claims can be understood through the lens of anomaly minimization, where belief justiﬁcation stems from the relative anomaly-generating potential of competing hypotheses. The paper shows how this epistemological framework ﬁnds conﬁrmation in the fundamental mechanisms of AI systems, particularly in their training processes and belief formation architecture (Vaswani et al., 2017).
-
-Introduction
-
-The question of how we know what we know has been central to philosophy since its inception. While traditional approaches often seek absolute foundations for knowledge (Descartes, 1641/1984) or attempt to defeat skepticism through purely logical means, this paper proposes a more naturalistic approach to understanding certain types of knowledge claims - one that ﬁnds unexpected support in the architecture of modern artiﬁcial intelligence systems (Brown et al., 2020).
-
-The Theory
-
-When confronted with certain types of skeptical challenges - "How do you know you won't sprout wings?" or "How do you know the world doesn't disappear when you close your eyes?" - our knowledge claims often rest not on direct certainty but on a more subtle form of justiﬁcation. In such cases, what we often mean by "I know X" is that we recognize that not-X would generate far more anomalies and discontinuities in our web of understanding than X (Quine, 1951). This is not meant as a universal account of knowledge - it doesn't apply to analytic truths or to all forms of empirical knowledge. Rather, it offers insight into how we justify beliefs in cases where direct veriﬁcation is impossible but where alternative scenarios would create massive disruptions in our understanding of the world.
-
-Consider the wings example: while we cannot prove with absolute certainty that we won't sprout wings in the next minute, we can recognize that such an occurrence would generate enormous anomalies in our understanding of biology, physics, and the conservation of mass and energy. The justiﬁcation for our belief comes not from direct veriﬁcation but from the relative anomaly-generating potential of the alternatives.
-
-AI Architecture and Epistemological Alignment
-
-Modern AI systems, particularly neural networks and large language models, demonstrate remarkable architectural alignment with this epistemological framework. This alignment manifests in several key ways:
-
-Loss Function Minimization: Neural networks learn by minimizing loss functions - effectively reducing prediction errors across their training data (Goodfellow et al., 2016). This process parallels the anomaly minimization principle, as the system
-
-adjusts its internal representations to create the least "surprise" or discontinuity in
-
-its predictions (He et al., 2022).
-
-Next-Token Prediction: Large language models make predictions based not on certainty but on minimizing discontinuity with context (Radford et al., 2019). When predicting the next word in a sequence, the model selects tokens that create the least disruption to the established context - much like how our knowledge claims often rest on minimizing anomalies in our web of understanding (Chowdhery et al., 2022).
-
-Embedding Space Organization: The way AI systems organize information in their embedding spaces follows this same principle (Mikolov et al., 2013). Concepts whose association would generate fewer anomalies are positioned closer together, creating a knowledge structure that mirrors our theory's emphasis on minimizing discontinuities (Devlin et al., 2019).
-
-Attention Mechanisms: Modern transformers use attention mechanisms to weigh different parts of context in ways that minimize overall anomalies in their predictions (Vaswani et al., 2017), demonstrating how intelligent systems naturally implement anomaly minimization in their architecture (Brown et al., 2020).
-
-This alignment between AI architecture and our epistemological framework suggests that the principle of anomaly minimization captures something fundamental about how intelligence - both artiﬁcial and natural - processes and validates information. The fact that successful AI systems implement this principle in their core architecture provides striking empirical support for its relevance to understanding certain types of knowledge claims.
-
-This convergence of AI architecture and epistemological theory opens new avenues for understanding both human and artiﬁcial intelligence, suggesting that studying how AI systems learn and form beliefs might offer valuable insights into the nature of knowledge itself.
-
-References
-
-Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., ... & Amodei,
-
-D. (2020). Language models are few-shot learners. Advances in Neural Information
-
-Processing Systems, 33, 1877-1901.
-
-Chowdhery, A., Narang, S., Devlin, J., Bosma, M., Mishra, G., Roberts, A., ... & Fiedel,
-
-N. (2022). PaLM: Scaling language modeling with pathways. arXiv preprint
-
-arXiv:2204.02311.`
-    },
-    {
-      id: "section-27",
-      title: "Section 27",
-      content: `Descartes, R. (1984). Meditations on ﬁrst philosophy. In The philosophical writings of Descartes (J. Cottingham, R. Stoothoff, & D. Murdoch, Trans.). Cambridge University Press. (Original work published 1641)
-
-Devlin, J., Chang, M. W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. Proceedings of NAACL-HLT 2019, 4171-4186.
-
-Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep learning. MIT Press.
-
-He, J., Zhou, C., Ma, X., Berg-Kirkpatrick, T., & Neubig, G. (2022). Towards a uniﬁed view of parameter-efficient transfer learning. International Conference on Learning Representations.
-
-LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521(7553), 436- 444.
-
-Mikolov, T., Sutskever, I., Chen, K., Corrado, G. S., & Dean, J. (2013). Distributed representations of words and phrases and their compositionality. Advances in Neural Information Processing Systems, 26, 3111-3119.
-
-Quine, W. V. O. (1951). Two dogmas of empiricism. The Philosophical Review, 60(1),
-
-20-43.
-
-Radford, A., Wu, J., Child, R., Luan, D., Amodei, D., & Sutskever, I. (2019). Language
-
-models are unsupervised multitask learners. OpenAI Blog, 1(8), 9.
-
-Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., ... & Polosukhin, I. (2017). Attention is all you need. Advances in Neural Information Processing Systems, 30, 5998-6008.
-
-AI Architecture and the Binary Nature of Truth:
-
-A Defense of Continuous Properties over Multi-Valued Logic
-
-Abstract: This paper argues that the architecture of modern artiﬁcial intelligence systems suggests a novel solution to the problem of vagueness in logic and language. Rather than adopting multi-valued logic to handle cases where binary
-
-truth values seem inadequate, we propose that the success of neural networks points toward representing apparent vagueness through continuous properties while maintaining binary truth values. By examining how AI systems process information through continuous vector spaces and activation functions, we demonstrate that seemingly vague categories can be effectively handled by measuring multiple continuous properties rather than positing additional truth values. This approach, we argue, preserves the metaphysical coherence of binary truth while accounting for the nuanced ways both artiﬁcial and human minds actually process information. The success of this architectural strategy in AI provides empirical support for treating vagueness as a feature of measurement and representation rather than of truth itself, suggesting fundamental insights about the relationship between mind, language, and reality.
-
-Introduction
-
-The architecture of modern artiﬁcial intelligence systems offers surprising insight into an age-old philosophical puzzle: how should we handle cases where traditional binary truth values seem inadequate? When confronting vague predicates—like whether a particular molecule belongs to a cloud, or whether an organism counts as male—philosophers have often been tempted to posit additional truth values beyond simple true and false (Priest, 2008). However, examining how AI systems actually represent and process information suggests a different solution: replacing discrete categorical thinking with continuous properties, an approach that aligns with recent developments in cognitive science (Gärdenfors, 2014).
-
-The Architecture of Modern AI Systems
-
-Modern neural networks, including large language models, process information through layers of artiﬁcial neurons, each computing weighted sums of their inputs and applying continuous activation functions (LeCun et al., 2015). These systems represent concepts not as binary predicates but as points in high-dimensional vector spaces, where semantic relationships are captured by geometric relationships between vectors (Bengio et al., 2013).
-
-For example, when an AI system processes the concept "cloud," it doesn't work with a binary membership function that determines whether something is or isn't a cloud. Instead, it represents "cloudiness" as a continuous property in a semantic space where similar concepts cluster together (Mikolov et al., 2013). The system might encode features like density, water content, altitude, and shape as continuous values, allowing it to recognize varying degrees of "cloudiness" without forcing binary categorization.
-
-This architecture has proven remarkably successful at handling real-world complexity and ambiguity. When classifying images, for instance, neural networks don't simply output "cloud" or "not cloud"; they produce conﬁdence scores across multiple categories, reﬂecting the continuous nature of the underlying properties (Krizhevsky et al., 2012).
-
-The Problem with Multi-Valued Logic
-
-Despite the apparent appeal of multi-valued logic for handling vagueness, this approach faces serious philosophical difficulties. If we posit a third truth value— whether conceived as "half-true" or "neither true nor false"—we implicitly commit ourselves to metaphysically problematic positions (Williamson, 1994).
-
-Consider the statement "Smith is bald." If this statement is half-true, we are effectively claiming that Smith's baldness half-exists. But the notion of half- existence is metaphysically incoherent—something either exists or it doesn't (Quine, 1953). We cannot coherently speak of properties or states of affairs that "sort of" exist or that neither exist nor fail to exist.
-
-Moreover, as Fine (1975) argues, once we admit a third truth value, what principled reason do we have to stop there? If we need an intermediate value between true and false, why not intermediate values between true and half-true? This leads to an inﬁnite regress that undermines the explanatory value of truth values altogether.
-
-The Degree-Adjective Solution
-
-The AI architecture perspective suggests a more elegant solution: replacing categorical nouns with degree-adjectives. This approach, reminiscent of Zadeh's (1965) fuzzy set theory but without its metaphysical commitments, aligns perfectly with how neural networks actually process information. When an AI system categorizes something as a "cloud," it's actually measuring multiple continuous properties and making a practical decision based on those measurements (Goodfellow et al., 2016).
-
-Evidence from AI Implementation
-
-The success of this continuous approach in AI systems provides empirical support for its philosophical validity. Consider these technical examples:
-
-Image Recognition: Modern convolutional neural networks don't simply classify images as "cloud" or "not cloud." They compute continuous activation values across multiple features, effectively measuring degrees of "cloudiness" (He et al., 2016).
-
-Natural Language Processing: Language models represent words and concepts as high-dimensional vectors (embeddings), where semantic relationships are captured by continuous geometric relationships rather than discrete categories (Devlin et al., 2019).
-
-Fuzzy Logic Systems: While these systems appear to implement multi-valued logic, they actually operate by measuring continuous properties and only discretizing results when necessary for practical decisions (Zadeh, 1996).
-
-Practical Implications and Cognitive Architecture
-
-This perspective helps explain why both human minds and artiﬁcial systems often operate with simpliﬁed binary distinctions despite maintaining more nuanced internal representations. This aligns with research in cognitive psychology suggesting that human categorization involves prototype effects and graded membership (Rosch, 1975).
-
-Conclusion
-
-The architecture of successful AI systems provides strong evidence that reality is better understood through continuous properties rather than discrete categories requiring multiple truth values (Bengio, 2009). This approach preserves the metaphysical coherence of binary truth while accounting for the apparent fuzziness`
-    },
-    {
-      id: "section-28",
-      title: "Section 28",
-      content: `of real-world categories, suggesting a fundamental truth about the relationship between mind, language, and reality.
-
-References
-
-Bengio, Y. (2009). Learning deep architectures for AI. *Foundations and Trends in
-
-Machine Learning*, 2(1), 1-127.
-
-Bengio, Y., Courville, A., & Vincent, P. (2013). Representation learning: A review and new perspectives. *IEEE Transactions on Pattern Analysis and Machine Intelligence*, 35(8), 1798-1828.
-
-Devlin, J., Chang, M. W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of deep bidirectional transformers for language understanding. *Proceedings of NAACL-HLT 2019*, 4171-4186.
-
-Fine, K. (1975). Vagueness, truth and logic. *Synthese*, 30(3-4), 265-300.
-
-Gärdenfors, P. (2014). *The geometry of meaning: Semantics based on conceptual spaces*. MIT Press.
-
-Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep learning*. MIT Press.
-
-He, K., Zhang, X., Ren, S., & Sun, J. (2016). Deep residual learning for image recognition. *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition*, 770-778.
-
-Krizhevsky, A., Sutskever, I., & Hinton, G. E. (2012). ImageNet classiﬁcation with deep convolutional neural networks. *Advances in Neural Information Processing Systems*, 25, 1097-1105.
-
-LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. *Nature*, 521(7553), 436- 444.
-
-Mikolov, T., Sutskever, I., Chen, K., Corrado, G. S., & Dean, J. (2013). Distributed representations of words and phrases and their compositionality. *Advances in Neural Information Processing Systems*, 26, 3111-3119.
-
-Priest, G. (2008). *An introduction to non-classical logic: From if to is*. Cambridge University Press.
-
-Quine, W. V. O. (1953). From a logical point of view. Harvard University Press.
-
-Rosch, E. (1975). Cognitive representations of semantic categories. *Journal of
-
-Experimental Psychology: General*, 104(3), 192-233.
-
-Williamson, T. (1994). *Vagueness*. Routledge.
-
-Zadeh, L. A. (1965). Fuzzy sets. *Information and Control*, 8(3), 338-353.
-
-Zadeh, L. A. (1996). Fuzzy logic = computing with words. *IEEE Transactions on
-
-Fuzzy Systems*, 4(2), 103-111.cla
-
-Pragmatism, Interactive Knowledge, and Artiﬁcial Intelligence: A New Synthesis
-
-Abstract: This paper examines and reformulates pragmatism's core epistemological insights in light of artiﬁcial intelligence. While traditional pragmatist claims about the identity of truth and usefulness face signiﬁcant challenges, pragmatism correctly identiﬁes the fundamentally interactive nature of knowledge acquisition. We argue that AI development not only validates this pragmatist insight but represents its highest expression through a new level of epistemic interaction.
-
-Traditional Pragmatism: Merits and Limitations
-
-Core Tenets and Their Problems
-
-Pragmatism, as developed by Peirce (1878) and later elaborated by James (1907) and Dewey (1938), traditionally rests on two main tenets:
-
-Truth is usefulness
-
-People should search for usefulness rather than truth
-
-Both claims face serious technical difficulties. The ﬁrst fails because usefulness varies by person and time while truth-values remain constant, a point emphasized by Putnam (1981) in his critique of relativistic theories of truth. The second fails because usefulness often cannot be determined in advance—valuable discoveries frequently emerge from pursuing seemingly useless knowledge, as demonstrated throughout Kuhn's (1962) analysis of scientiﬁc revolutions.
-
-Reformulating Pragmatist Insights
-
-Despite these problems, pragmatism captures important truths about knowledge
-
-acquisition, as noted by contemporary pragmatists (Rorty, 1979; Misak, 2013).
-
-Usefulness serves as a leading indicator of truth, particularly in technological development where practical success often precedes theoretical understanding (Schön, 1983). When data is incomplete, the utility of a model suggests its likely truth, a principle that aligns with modern scientiﬁc practice (Churchland, 1989).
-
-This suggests reformulating pragmatism not as an identity claim between truth and usefulness, but as a thesis about the relationship between practical utility and knowledge acquisition (Haack, 1993). This reformulation preserves pragmatism's valuable insights while avoiding its logical difficulties.
-
-The Interactive Nature of Knowledge
-
-Critique of the "View from Nowhere"
-
-Traditional epistemology, as critiqued by Nagel (1986), often presents an unrealistic model of knowledge acquisition:
-
-Subject as passive receptor or "empty vessel"
-
-Reality as something merely to be pictured
-
-Interference effects treated as incidental
-
-This view fails to capture the essentially interactive nature of knowledge acquisition, as demonstrated by research in cognitive science and embodied cognition (Varela et al., 1991).
-
-Knowledge as Practically Driven Interaction
-
-A more realistic model, supported by contemporary cognitive science (Varela et al., 1991), recognizes that:
-
-People learn what they have practical incentives to learn
-
-Knowledge seeks successful interaction with reality
-
-Empirical data is inherently interaction-dependent
-
-Knowledge starts as literally perspectival
-
-Even "objective" knowledge depends on interaction-based data
-
-These interactions are driven by practical interests
-
-This aligns with Dewey's (1938) emphasis on inquiry as an active, experimental process rather than passive observation.
-
-Levels of Observation and Interaction
-
-The Hierarchy
-
-Building on Schön's (1983) concept of reﬂective practice, we can identify four distinct levels of observation and interaction:
-
-Level 1: Passive observation (pure sensory intake)
-
-Level 2: Interaction-based observation (knowledge from purposeful engagement)
-
-Level 3: Tool-creating interaction (ﬁrst-order reﬂexivity)
-
-Level 4: AI development/use (second-order reﬂexivity)
-
-Irreducibility
-
-Each level generates knowledge that cannot be obtained from lower levels, a principle that extends Varela et al.'s (1991) insights about embodied cognition:
-
-Level 2 knowledge requires actual interaction, not just observation
-
-Level 3 knowledge requires creating tools, not just using them
-
-Level 4 knowledge requires engaging with rationality itself
-
-AI and the Validation of Pragmatism
-
-AI vs. Traditional Computing
-
-Drawing on Russell and Norvig's (2020) comprehensive analysis, we can distinguish:
-
-Traditional computers:
-
-Execute predetermined operations quickly
-
-Cannot make novel inferences
-
-Lack true adaptability
-
-Are tools of rationality but not rational agents
-
-Artiﬁcial Intelligence:
-
-Uses non-deterministic, self-correcting protocols
-
-Generates unpredictable inferences
-
-Represents externalized but autonomous rationality
-
-Can make inferences we might not or cannot make
-
-AI as Sui Generis Epistemic Faculty
-
-AI-based interactions constitute what Churchland (1989) might recognize as a new epistemic faculty:
-
-Generate truly novel empirical observations
-
-Create otherwise unobtainable knowledge
-
-Constitute a new epistemic faculty
-
-Build on but transcend other faculties
-
-Conclusion
-
-Pragmatism's emphasis on the interactive nature of knowledge acquisition ﬁnds its ultimate validation in AI. AI represents Level 4 interaction—rational interaction with our capacity for rational interaction—and generates unique knowledge through this process. The success of AI in generating useful knowledge validates pragmatism's core insight about the interactive nature of knowledge, while AI itself exempliﬁes this principle at the highest level of abstraction. This suggests that pragmatism, properly understood, was not just a theory of knowledge but a prescient description of knowledge's technological evolution.
-
-References
-
-Churchland, P. M. (1989). *A neurocomputational perspective: The nature of mind and the structure of science*. MIT Press.
-
-Dewey, J. (1938). *Logic: The theory of inquiry*. Henry Holt and Company.
-
-Haack, S. (1993). *Evidence and inquiry: Towards reconstruction in epistemology*. Blackwell Publishers.`
-    },
-    {
-      id: "section-29",
-      title: "Section 29",
-      content: `James, W. (1907). *Pragmatism: A new name for some old ways of thinking*. Longmans, Green, and Company.
-
-Kuhn, T. S. (1962). *The structure of scientiﬁc revolutions*. University of Chicago Press.
-
-Misak, C. (2013). *The American pragmatists*. Oxford University Press.
-
-Nagel, T. (1986). *The view from nowhere*. Oxford University Press.
-
-Peirce, C. S. (1878). How to make our ideas clear. *Popular Science Monthly, 12*, 286-302.
-
-Putnam, H. (1981). *Reason, truth and history*. Cambridge University Press.
-
-Rorty, R. (1979). *Philosophy and the mirror of nature*. Princeton University Press.
-
-Russell, S., & Norvig, P. (2020). *Artiﬁcial intelligence: A modern approach* (4th ed.). Pearson.
-
-Schön, D. A. (1983). *The reﬂective practitioner: How professionals think in action*. Basic Books.
-
-Varela, F. J., Thompson, E., & Rosch, E. (1991). *The embodied mind: Cognitive science and human experience*. MIT Press.`
+2. “BB” is short for “billiard ball.”`
     }
   ]
 };
