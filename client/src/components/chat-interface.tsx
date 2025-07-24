@@ -322,10 +322,9 @@ export default function ChatInterface({ selectedModel, mathMode = true, selected
                     <div className="flex items-start space-x-2">
                       <User className="text-muted-foreground mt-1 w-4 h-4" />
                       <div className="flex-1">
-                        <div 
-                          className="text-base text-foreground"
-                          dangerouslySetInnerHTML={renderMessageContent(chat.message)}
-                        />
+                        <div className="text-base text-foreground">
+                          {chat.message}
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -413,7 +412,7 @@ export default function ChatInterface({ selectedModel, mathMode = true, selected
               onChange={setMessage}
               placeholder={selectedText ? "Ask about the selected text... Press Enter to send or click the calculator icon for math notation" : "Ask a question about the document... Press Enter to send or click the calculator icon for math notation"}
               className="min-h-[80px]"
-              showPreview={mathMode}
+              showPreview={false}
               onSubmit={() => {
                 if (!message.trim()) return;
                 
