@@ -324,7 +324,7 @@ export default function ChatInterface({ selectedModel, mathMode = true, selected
                       <div className="flex-1">
                         <div 
                           className="text-base text-foreground"
-                          dangerouslySetInnerHTML={{ __html: renderMessageContent(chat.message) }}
+                          dangerouslySetInnerHTML={renderMessageContent(chat.message)}
                         />
                       </div>
                     </div>
@@ -407,21 +407,29 @@ export default function ChatInterface({ selectedModel, mathMode = true, selected
             </div>
           )}
           
-          <form onSubmit={handleSubmit} onKeyDown={(e) => {
-            // Only submit on Shift+Enter, not just Enter
-            if (e.key === 'Enter' && !e.shiftKey) {
-              e.preventDefault();
-            } else if (e.key === 'Enter' && e.shiftKey) {
-              e.preventDefault();
-              handleSubmit(e as any);
-            }
-          }} className="space-y-3">
+          <form onSubmit={handleSubmit} className="space-y-3">
             <MathInput
               value={message}
               onChange={setMessage}
-              placeholder={selectedText ? "Ask about the selected text... Click the calculator icon for math notation" : "Ask a question about the document... Click the calculator icon for math notation"}
+              placeholder={selectedText ? "Ask about the selected text... Press Enter to send or click the calculator icon for math notation" : "Ask a question about the document... Press Enter to send or click the calculator icon for math notation"}
               className="min-h-[80px]"
               showPreview={mathMode}
+              onSubmit={() => {
+                if (!message.trim()) return;
+                
+                let finalMessage = message.trim();
+                
+                // If there's selected text, prepend it as context
+                if (selectedText) {
+                  finalMessage = `About this highlighted passage: "${selectedText}"\n\n${finalMessage}`;
+                  onSelectedTextUsed?.();
+                }
+                
+                chatMutation.mutate({
+                  message: finalMessage,
+                  model: selectedModel,
+                });
+              }}
             />
             <div className="flex justify-end">
               <Button 

@@ -289,18 +289,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
       
       const fullResponse = await generateAIResponse(model, message, false, chatHistory);
       
-      // Check if user has access to full features
+      // Always provide full response for admin users - no preview mode for regular chat
       let response = fullResponse;
       let isPreview = false;
       
-      if (!canAccessFeature(user)) {
-        response = getPreviewResponse(fullResponse, !user);
-        isPreview = true;
-      } else {
-        // Deduct 1 credit for full response (skip for admin)
-        if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
-        }
+      // Deduct 1 credit for full response (skip for admin)
+      if (!isAdmin(user) && user) {
+        await storage.updateUserCredits(user.id, user.credits - 1);
       }
       
       await storage.createChatMessage({
@@ -328,18 +323,13 @@ export async function registerRoutes(app: Express): Promise<Server> {
       
       const fullResponse = await generateAIResponse(model, fullPrompt, true);
       
-      // Check if user has access to full features
+      // Always provide full response - only show preview for math input mode
       let response = fullResponse;
       let isPreview = false;
       
-      if (!canAccessFeature(user)) {
-        response = getPreviewResponse(fullResponse, !user);
-        isPreview = true;
-      } else {
-        // Deduct 1 credit for full response (skip for admin)
-        if (!isAdmin(user)) {
-          await storage.updateUserCredits(user!.id, user!.credits - 1);
-        }
+      // Deduct 1 credit for full response (skip for admin)
+      if (!isAdmin(user) && user) {
+        await storage.updateUserCredits(user.id, user.credits - 1);
       }
       
       await storage.createInstruction({
