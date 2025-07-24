@@ -7,36 +7,46 @@ const createTableOfContents = () => {
   
 
 
-  // Create navigation items based on the exact chapter list provided
+  // Create navigation items based on the actual causality document structure
   const mainSections = [
-    { id: 'chapter-1', title: 'AI Logic vs. Classical Logic: Discovery vs. Formalization' },
-    { id: 'chapter-2', title: 'How AI Falsifies the Enumerative Model of Induction' },
-    { id: 'chapter-3', title: 'How AI Falsifies Popper\'s Theory of Scientific Discovery' },
-    { id: 'chapter-4', title: 'Reverse Brain Engineering: A New Philosophy of Science' },
-    { id: 'chapter-5', title: 'How AI Resolves Traditional Epistemological Debates' },
-    { id: 'chapter-6', title: 'How AI Vindicates Classical Theories of Meaning: Evidence from Large Language Models for the Semantics-Pragmatics Distinction' },
-    { id: 'chapter-7', title: 'How AI Vindicates Classical Theories of Grammar: Evidence from Large Language Models for the Syntax-Semantics Interface' },
-    { id: 'chapter-8', title: 'How AI Vindicates the Alignment of Grammar and Logic: Evidence from Large Language Models for the Unity of Form' },
-    { id: 'chapter-9', title: 'The Cognitive Architecture of Music: New Insights from Artificial Intelligence' },
-    { id: 'chapter-10', title: 'From Organization to Generation: Rethinking Formalization in Light of AI' },
-    { id: 'chapter-11', title: 'AI Learning and the Gettier Problem: A Solution Through Artificial Intelligence' },
-    { id: 'chapter-12', title: 'The Chomskyan Challenge to Connectionism' },
-    { id: 'chapter-13', title: 'AI and the Inadequacy of the Computational Theory of Mind' },
-    { id: 'chapter-14', title: 'Rethinking Mind: Neural Architecture, Intelligence, and the Limits of Computational Theory' },
-    { id: 'chapter-15', title: 'Universal Grammar in Language and Music: Reconciling Chomskyan Insights with Connectionism' },
-    { id: 'chapter-16', title: 'The Function of Consciousness and Its Absence in Artificial Intelligence' },
-    { id: 'chapter-17', title: 'AI Architecture and Theories of Self: New Perspectives on an Old Philosophical Problem' },
-    { id: 'chapter-18', title: 'AI and the Nature of Explanation: A Critique of the Deductive-Nomological Model' },
-    { id: 'chapter-19', title: 'Anomaly Minimization in Knowledge and AI: A Convergence' },
-    { id: 'chapter-20', title: 'AI Architecture and the Binary Nature of Truth: A Defense of Continuous Properties over Multi-Valued Logic' },
-    { id: 'chapter-21', title: 'Pragmatism, Interactive Knowledge, and Artificial Intelligence: A New Synthesis' }
+    { id: 'section-1-0', title: '1.0 The basics' },
+    { id: 'section-2-0', title: '2.0 Causation a relation between events, not objects' },
+    { id: 'section-3-0', title: '3.0 Causes as INUS-conditions' },
+    { id: 'section-4-0', title: '4.0 Aristotle on causality' },
+    { id: 'section-4-1', title: '4.1 The importance of the expression "in virtue of" in causal discourse' },
+    { id: 'section-4-2', title: '4.2 Functionalism, content-externalism' },
+    { id: 'section-4-3', title: '4.3 Program-causality' },
+    { id: 'section-5-0', title: '5.0 Hume\'s first analysis of causality: causality = regularity' },
+    { id: 'section-5-1', title: '5.1 Problem #1 with Hume\'s analysis: It doesn\'t distinguish between actual causation and pseudo-causation' },
+    { id: 'section-5-2', title: '5.2 Problem #2: Hume\'s analysis entails that events can\'t be space-time neighbors without one of them causing the other to occur' },
+    { id: 'section-5-3', title: '5.3 Problem #3: Hume\'s analysis is viciously circular' },
+    { id: 'section-5-4', title: '5.4 Hume\'s denial of causality based on a pseudo-empirical, crypto-a priori argument' },
+    { id: 'section-6-0', title: '6.0 Hume\'s second analysis of causality: the counterfactual analysis' },
+    { id: 'section-6-1', title: '6.1 Why, even if it\'s extensionally correct, CF is false' },
+    { id: 'section-6-1-2', title: '6.1.2 The vicious circularity of CF, and an outline of a positive analysis of counterfactual truth' },
+    { id: 'section-6-2', title: '6.2 Why CF isn\'t extensionally correct' },
+    { id: 'section-6-3', title: '6.3 David Lewis\' analysis of counterfactual truth and his concomitant defense of the counterfactual analysis' },
+    { id: 'section-6-3-1', title: '6.3.1 The role of other worlds in Lewis\' analysis' },
+    { id: 'section-6-3-2', title: '6.3.2 Some consequences of modal realism' },
+    { id: 'section-6-3-3', title: '6.3.3 Some consequences of modal realism' },
+    { id: 'section-6-4', title: '6.4 How Lewis\' realism about possible worlds almost saves the day for the Humean' }
   ];
 
   mainSections.forEach(section => {
+    // Determine level based on section numbering
+    let level = 0;
+    if (section.title.match(/^\d+\.\d+\.\d+/)) {
+      level = 2; // e.g., 6.3.1
+    } else if (section.title.match(/^\d+\.\d+/)) {
+      level = 1; // e.g., 4.1, 5.2
+    } else {
+      level = 0; // e.g., 1.0, 2.0
+    }
+    
     tableOfContents.push({
       id: section.id,
       title: section.title,
-      level: 0
+      level: level
     });
   });
   
@@ -61,27 +71,23 @@ export default function NavigationSidebar() {
       console.log(`Found element by data-section-id: ${!!element}`);
     }
     
-    // If still not found, search in the document content area using the section's first few words
+    // If still not found, search for the section title in the document content
     if (!element) {
-      const section = paperContent.sections.find(s => s.id === id);
-      if (section) {
-        // Get the first line or two of the section content as search text
-        const firstLine = section.content.split('\n')[0].substring(0, 50);
-        console.log(`Searching for section content: ${firstLine}`);
-        
-        const contentArea = document.querySelector('[data-document-content]');
-        if (contentArea) {
-          const allElements = contentArea.querySelectorAll('h1, h2, h3, h4, h5, h6, p, div');
-          for (let i = 0; i < allElements.length; i++) {
-            const el = allElements[i];
-            const textContent = el.textContent || '';
-            
-            // Look for elements containing the section content
-            if (textContent.includes(firstLine) && textContent.length > 50) {
-              element = el as HTMLElement;
-              console.log(`Found element by content search: ${el.tagName}`);
-              break;
-            }
+      const sectionTitle = id.replace('section-', '').replace(/-/g, '.'); // Convert section-5-1 to 5.1
+      console.log(`Searching for section title: ${sectionTitle}`);
+      
+      const contentArea = document.querySelector('[data-document-content]');
+      if (contentArea) {
+        const allElements = contentArea.querySelectorAll('h1, h2, h3, h4, h5, h6, p, div, strong');
+        for (let i = 0; i < allElements.length; i++) {
+          const el = allElements[i];
+          const textContent = el.textContent || '';
+          
+          // Look for elements containing the section number
+          if (textContent.includes(sectionTitle) && textContent.length < 200) {
+            element = el as HTMLElement;
+            console.log(`Found element by section title search: ${el.tagName} - ${textContent.substring(0, 50)}`);
+            break;
           }
         }
       }
