@@ -1,0 +1,1 @@
+- [External Neon database](external-neon.md) — user requires their own Neon database; preserve it as the app's target.
